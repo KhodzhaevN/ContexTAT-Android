@@ -6,17 +6,22 @@ package io.github.khodzhaevn.contextat.core
  */
 class Phrasals(lines: Sequence<String>) {
     class Sense(val ru: String, val stems: List<String>, val cues: List<String>)
-    private class Entry(val key: String, val separable: Boolean, val rest: List<String>)
+    private class Entry(val key: String, val flags: String, val rest: List<String>)
     class Group(val key: String, val words: List<Int>)
     class Found(val phrasal: String, val meaning: String, val others: List<String>, val here: String)
 
     private val senses = HashMap<String, List<Sense>>()
     private val byForm = HashMap<String, MutableList<Entry>>()
+    /** Наборы слов для правил: тоже из программы для ПК, чтобы правила не разошлись. */
+    private val sets = HashMap<String, Set<String>>()
+    private fun has(set: String, word: String) = sets[set]?.contains(word) == true
 
     init {
         for (line in lines) {
-            val p = line.split('\t'); if (p.size < 4) continue
-            val e = Entry(p[0], p[1] == "1", p[0].split(' ').drop(1))
+            val p = line.split('\t')
+            if (p.size == 2 && p[0].startsWith("@")) { sets[p[0].drop(1)] = p[1].split(' ').toHashSet(); continue }
+            if (p.size < 4) continue
+            val e = Entry(p[0], p[1], p[0].split(' ').drop(1))
             senses[e.key] = p[3].split(";;").map { s -> s.split('|').let { Sense(it[0], it[1].parts(), it[2].parts()) } }
             for (f in p[2].split(' ')) byForm.getOrPut(f) { ArrayList() }.add(e)
         }
@@ -36,33 +41,48 @@ class Phrasals(lines: Sequence<String>) {
         return Words(w, b)
     }
 
+    /** «a step back», «my hand out»: слово после the/my — существительное, а не глагол. */
+    private fun noun(t: Words, i: Int): Boolean {
+        if (i == 0 || t.breaks[i]) return false
+        val before = t.words[i - 1]; val w = t.words[i]
+        return if (w == "back") !has("BEFORE_BACK", before) else has("BEFORE_NOUN", before) || before == "her" && w in HER
+    }
+
+    private fun match(e: Entry, i: Int, t: Words, gap: Boolean): List<Int>? {
+        val w = t.words; val n = w.size; val first = e.rest[0]; var j = -1
+        if (!gap) { if (i + 1 < n && w[i + 1] == first && !t.breaks[i + 1]) j = i + 1 }
+        else if ('s' in e.flags) for (k in i + 2 until minOf(n, i + 2 + GAP)) {
+            if (t.breaks[k] || has("GAP_STOP", w[k - 1])) break
+            if (w[k] == first) { j = k; break }
+        }
+        if (j < 0) return null
+        val idx = arrayListOf(i, j)
+        for (k in 1 until e.rest.size) { val p = j + k; if (p >= n || w[p] != e.rest[k] || t.breaks[p]) return null; idx.add(p) }
+        val next = w.getOrNull(idx.last() + 1)?.takeIf { !t.breaks[idx.last() + 1] }
+        if (next != null && ('o' in e.flags && !has("NOT_OBJECT", next) || 'n' in e.flags && !gap && has("NOUN_START", next))) return null
+        if (gap) {
+            // «take part in the game», «put it on the table»: дальше идёт место, значит, это предлог
+            if (e.rest.size == 1 && next != null && has("PLACE", first) && (has("NOUN_START", next) || (first == "in" || first == "on") && !has("NOT_OBJECT", next))) return null
+            // «make me come up»: частица принадлежит глаголу, который ближе к ней
+            for (m in i + 1 until j) if (w[m] in byForm && at(m, t)?.words?.contains(j) == true) return null
+        }
+        if ('a' in e.flags && next == "at") return null
+        if ('t' in e.flags && next != null && !has("NOUN_START", next) && !next.endsWith("ing")) return null
+        return idx
+    }
+
+    /** Глагол, который начинается словом [i]: сначала ищутся части, стоящие рядом. */
+    private fun at(i: Int, t: Words): Group? {
+        if (noun(t, i)) return null
+        val all = byForm[t.words[i]] ?: return null
+        for (gap in listOf(false, true)) for (e in all) match(e, i, t, gap)?.let { return Group(e.key, it) }
+        return null
+    }
+
     /** Глаголы по порядку: какой и номера слов, из которых он состоит. */
     fun groups(text: String): List<Group> {
-        val t = words(text); val w = t.words; val n = w.size
-        val taken = HashSet<Int>(); val out = ArrayList<Group>()
-        for (i in 0 until n) {
-            if (i in taken) continue
-            for (e in byForm[w[i]].orEmpty()) {
-                val first = e.rest[0]
-                var j = -1
-                if (i + 1 < n && w[i + 1] == first && !t.breaks[i + 1]) j = i + 1
-                else if (e.separable) for (k in i + 2 until minOf(n, i + 2 + GAP)) {
-                    if (t.breaks[k] || w[k - 1] in GAP_STOP) break
-                    if (w[k] == first) { j = k; break }
-                }
-                if (j < 0) continue
-                val idx = arrayListOf(i, j); var ok = true
-                for (k in 1 until e.rest.size) {
-                    val p = j + k
-                    if (p >= n || w[p] != e.rest[k] || t.breaks[p]) { ok = false; break }
-                    idx.add(p)
-                }
-                if (!ok) continue
-                val after = idx.last() + 1
-                if (e.key in LITERAL_AT && e.rest.size == 1 && after < n && w[after] == "at" && !t.breaks[after]) continue
-                taken.addAll(idx); out.add(Group(e.key, idx)); break
-            }
-        }
+        val t = words(text); val taken = HashSet<Int>(); val out = ArrayList<Group>()
+        for (i in t.words.indices) if (i !in taken) at(i, t)?.let { taken += it.words; out += it }
         return out
     }
 
@@ -73,7 +93,7 @@ class Phrasals(lines: Sequence<String>) {
         val t = words(text)
         val near = words(TextPick.sentenceOf(text, g.words[0])?.second ?: text).words.toHashSet()
         val after = g.words.last() + 1
-        val obj = g.words[1] > g.words[0] + 1 || (after < t.words.size && !t.breaks[after] && t.words[after] !in NOT_OBJECT)
+        val obj = g.words[1] > g.words[0] + 1 || (after < t.words.size && !t.breaks[after] && !has("NOT_OBJECT", t.words[after]))
         val ru = RU.findAll(translation.lowercase()).map { it.value }.toList()
         var best = options[0].ru; var top = 0
         for (o in options) {
@@ -101,11 +121,8 @@ class Phrasals(lines: Sequence<String>) {
 
     private companion object {
         const val GAP = 3
-        val BREAK = Regex("[.!?;:,—–\"“”«»()]")
+        val BREAK = Regex("[.!?;:,—–\"“”«»()/]")
         val RU = Regex("[а-яё]+")
-        val LITERAL_AT = setOf("look up", "look back", "look out", "look around", "turn around", "turn back", "step back")
-        val GAP_STOP = "and but or because when if which who to is was are were will would can could should must not then so".split(' ').toSet()
-        val NOT_OBJECT = ("at from in on to with and but or before after when while as because if for by of into early late again now soon then today " +
-            "tonight here there so until without suddenly already yet just alone").split(' ').toSet()
+        val HER = setOf("hand", "hands", "head", "work", "deal")
     }
 }

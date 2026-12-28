@@ -6851,15 +6851,16 @@
 "tr": "",
 "groups": [
 [
-"get out",
+"get out of",
 [
 0,
-1
+1,
+2
 ],
-"выйти, выбраться",
+"выбраться из",
 [
-"выйти, выбраться",
-"убирайся"
+"выбраться из",
+"отвертеться от"
 ]
 ]
 ]
@@ -6881,6 +6882,5532 @@
 ]
 ]
 ]
+},
+{
+"text": "He act out.",
+"tr": "",
+"groups": [
+[
+"act out",
+[
+1,
+2
+],
+"разыграть, изобразить",
+[
+"разыграть, изобразить"
+]
+]
+]
+},
+{
+"text": "They adds up the old gate.",
+"tr": "",
+"groups": [
+[
+"add up",
+[
+1,
+2
+],
+"складывать",
+[
+"складывать",
+"сходиться"
+]
+]
+]
+},
+{
+"text": "Don't ask it out!",
+"tr": "",
+"groups": [
+[
+"ask out",
+[
+1,
+3
+],
+"пригласить на свидание",
+[
+"пригласить на свидание"
+]
+]
+]
+},
+{
+"text": "She back the box down the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a back out.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me bail out now.",
+"tr": "",
+"groups": [
+[
+"bail out",
+[
+2,
+3
+],
+"выручить",
+[
+"выручить",
+"сбежать, бросить"
+]
+]
+]
+},
+{
+"text": "I beat him up, beat up again.",
+"tr": "",
+"groups": [
+[
+"beat up",
+[
+1,
+3
+],
+"избить",
+[
+"избить"
+]
+],
+[
+"beat up",
+[
+4,
+5
+],
+"избить",
+[
+"избить"
+]
+]
+]
+},
+{
+"text": "We bleed out to see him.",
+"tr": "",
+"groups": [
+[
+"bleed out",
+[
+1,
+2
+],
+"истечь кровью",
+[
+"истечь кровью"
+]
+]
+]
+},
+{
+"text": "You blown her off yesterday",
+"tr": "",
+"groups": [
+[
+"blow off",
+[
+1,
+3
+],
+"отмахнуться, продинамить",
+[
+"отмахнуться, продинамить",
+"снести взрывом"
+]
+]
+]
+},
+{
+"text": "My blow over there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He blurting out.",
+"tr": "",
+"groups": [
+[
+"blurt out",
+[
+1,
+2
+],
+"выпалить, ляпнуть",
+[
+"выпалить, ляпнуть"
+]
+]
+]
+},
+{
+"text": "They boot up the old gate.",
+"tr": "",
+"groups": [
+[
+"boot up",
+[
+1,
+2
+],
+"загрузиться",
+[
+"загрузиться",
+"запустить"
+]
+]
+]
+},
+{
+"text": "Don't bounce it back!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She broken the box away the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a break in.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me break off now.",
+"tr": "",
+"groups": [
+[
+"break off",
+[
+2,
+3
+],
+"отломить",
+[
+"отломить",
+"прервать, разорвать"
+]
+]
+]
+},
+{
+"text": "I breaking him through, breaking through again.",
+"tr": "",
+"groups": [
+[
+"break through",
+[
+4,
+5
+],
+"прорваться",
+[
+"прорваться"
+]
+]
+]
+},
+{
+"text": "We bring about to see him.",
+"tr": "",
+"groups": [
+[
+"bring about",
+[
+1,
+2
+],
+"вызвать, привести к",
+[
+"вызвать, привести к"
+]
+]
+]
+},
+{
+"text": "You bring her back yesterday",
+"tr": "",
+"groups": [
+[
+"bring back",
+[
+1,
+3
+],
+"вернуть, принести обратно",
+[
+"вернуть, принести обратно"
+]
+]
+]
+},
+{
+"text": "My bring in there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He brings out.",
+"tr": "",
+"groups": [
+[
+"bring out",
+[
+1,
+2
+],
+"раскрыть, подчеркнуть",
+[
+"раскрыть, подчеркнуть",
+"вынести, вывести"
+]
+]
+]
+},
+{
+"text": "They bringing up the old gate.",
+"tr": "",
+"groups": [
+[
+"bring up",
+[
+1,
+2
+],
+"поднять тему",
+[
+"поднять тему",
+"воспитать"
+]
+]
+]
+},
+{
+"text": "Don't buckle it up!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She bumped the box into the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a burn out.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me burst into now.",
+"tr": "",
+"groups": [
+[
+"burst into",
+[
+2,
+3
+],
+"ворваться в",
+[
+"ворваться в",
+"разразиться, залиться"
+]
+]
+]
+},
+{
+"text": "I butted him in, butted in again.",
+"tr": "",
+"groups": [
+[
+"butt in",
+[
+4,
+5
+],
+"вмешаться, влезть",
+[
+"вмешаться, влезть"
+]
+]
+]
+},
+{
+"text": "We buys out to see him.",
+"tr": "",
+"groups": [
+[
+"buy out",
+[
+1,
+2
+],
+"выкупить долю",
+[
+"выкупить долю"
+]
+]
+]
+},
+{
+"text": "You calls her for yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My call off there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He calling out.",
+"tr": "",
+"groups": [
+[
+"call out",
+[
+1,
+2
+],
+"окликнуть",
+[
+"окликнуть",
+"уличить, указать на ошибку"
+]
+]
+]
+},
+{
+"text": "They calms down the old gate.",
+"tr": "",
+"groups": [
+[
+"calm down",
+[
+1,
+2
+],
+"успокоиться",
+[
+"успокоиться"
+]
+]
+]
+},
+{
+"text": "Don't care it for!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She carrying the box on the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a cash in.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me catch on now.",
+"tr": "",
+"groups": [
+[
+"catch on",
+[
+2,
+3
+],
+"понять, дойти",
+[
+"понять, дойти",
+"войти в моду"
+]
+]
+]
+},
+{
+"text": "I catches him up on, catches up on again.",
+"tr": "",
+"groups": [
+[
+"catch up on",
+[
+5,
+6,
+7
+],
+"наверстать",
+[
+"наверстать"
+]
+]
+]
+},
+{
+"text": "We caving in to see him.",
+"tr": "",
+"groups": [
+[
+"cave in",
+[
+1,
+2
+],
+"обвалиться",
+[
+"обвалиться",
+"уступить"
+]
+]
+]
+},
+{
+"text": "You checked her on yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My check up on there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He chews out.",
+"tr": "",
+"groups": [
+[
+"chew out",
+[
+1,
+2
+],
+"отругать",
+[
+"отругать"
+]
+]
+]
+},
+{
+"text": "They chilled out the old gate.",
+"tr": "",
+"groups": [
+[
+"chill out",
+[
+1,
+2
+],
+"расслабиться",
+[
+"расслабиться"
+]
+]
+]
+},
+{
+"text": "Don't chop it off!",
+"tr": "",
+"groups": [
+[
+"chop off",
+[
+1,
+3
+],
+"отрубить",
+[
+"отрубить"
+]
+]
+]
+},
+{
+"text": "She churned the box out the table.",
+"tr": "",
+"groups": [
+[
+"churn out",
+[
+1,
+4
+],
+"штамповать",
+[
+"штамповать"
+]
+]
+]
+},
+{
+"text": "It was a clear off.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me clear up now.",
+"tr": "",
+"groups": [
+[
+"clear up",
+[
+2,
+3
+],
+"прояснить(ся)",
+[
+"прояснить(ся)",
+"убрать"
+]
+]
+]
+},
+{
+"text": "I closing him in, closing in again.",
+"tr": "",
+"groups": [
+[
+"close in",
+[
+4,
+5
+],
+"приближаться, окружать",
+[
+"приближаться, окружать"
+]
+]
+]
+},
+{
+"text": "We coming across to see him.",
+"tr": "",
+"groups": [
+[
+"come across",
+[
+1,
+2
+],
+"наткнуться на",
+[
+"наткнуться на"
+]
+]
+]
+},
+{
+"text": "You coming her apart yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My come back there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He come down.",
+"tr": "",
+"groups": [
+[
+"come down",
+[
+1,
+2
+],
+"спуститься",
+[
+"спуститься",
+"снизиться"
+]
+]
+]
+},
+{
+"text": "They comes down with the old gate.",
+"tr": "",
+"groups": [
+[
+"come down with",
+[
+1,
+2,
+3
+],
+"заболеть (чем-то)",
+[
+"заболеть (чем-то)"
+]
+]
+]
+},
+{
+"text": "Don't come it in!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She come the box on the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a come over.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me come together now.",
+"tr": "",
+"groups": [
+[
+"come together",
+[
+2,
+3
+],
+"сложиться",
+[
+"сложиться",
+"собраться"
+]
+]
+]
+},
+{
+"text": "I comes him up against, comes up against again.",
+"tr": "",
+"groups": [
+[
+"come up against",
+[
+5,
+6,
+7
+],
+"столкнуться с",
+[
+"столкнуться с"
+]
+]
+]
+},
+{
+"text": "We coming up with to see him.",
+"tr": "",
+"groups": [
+[
+"come up with",
+[
+1,
+2,
+3
+],
+"придумать",
+[
+"придумать"
+]
+]
+]
+},
+{
+"text": "You conjures her up yesterday",
+"tr": "",
+"groups": [
+[
+"conjure up",
+[
+1,
+3
+],
+"вызвать, создать из ничего",
+[
+"вызвать, создать из ничего"
+]
+]
+]
+},
+{
+"text": "My cool off there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He counting down.",
+"tr": "",
+"groups": [
+[
+"count down",
+[
+1,
+2
+],
+"вести обратный отсчёт",
+[
+"вести обратный отсчёт"
+]
+]
+]
+},
+{
+"text": "They count on the old gate.",
+"tr": "",
+"groups": [
+[
+"count on",
+[
+1,
+2
+],
+"рассчитывать на",
+[
+"рассчитывать на"
+]
+]
+]
+},
+{
+"text": "Don't cover it up!",
+"tr": "",
+"groups": [
+[
+"cover up",
+[
+1,
+3
+],
+"скрыть, замять",
+[
+"скрыть, замять",
+"прикрыть"
+]
+]
+]
+},
+{
+"text": "She cracks the box up the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a creep up on.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me cross out now.",
+"tr": "",
+"groups": [
+[
+"cross out",
+[
+2,
+3
+],
+"зачеркнуть",
+[
+"зачеркнуть"
+]
+]
+]
+},
+{
+"text": "I cut him back, cut back again.",
+"tr": "",
+"groups": [
+[
+"cut back",
+[
+1,
+3
+],
+"сократить",
+[
+"сократить"
+]
+],
+[
+"cut back",
+[
+4,
+5
+],
+"сократить",
+[
+"сократить"
+]
+]
+]
+},
+{
+"text": "We cutting down on to see him.",
+"tr": "",
+"groups": [
+[
+"cut down on",
+[
+1,
+2,
+3
+],
+"сократить, меньше потреблять",
+[
+"сократить, меньше потреблять"
+]
+]
+]
+},
+{
+"text": "You cuts her off yesterday",
+"tr": "",
+"groups": [
+[
+"cut off",
+[
+1,
+3
+],
+"отрезать",
+[
+"отрезать"
+]
+]
+]
+},
+{
+"text": "My cut through there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He deals with.",
+"tr": "",
+"groups": [
+[
+"deal with",
+[
+1,
+2
+],
+"разобраться с",
+[
+"разобраться с"
+]
+]
+]
+},
+{
+"text": "They dying off the old gate.",
+"tr": "",
+"groups": [
+[
+"die off",
+[
+1,
+2
+],
+"вымирать",
+[
+"вымирать"
+]
+]
+]
+},
+{
+"text": "Don't dig it in!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She dining the box out the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a do over.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me doze off now.",
+"tr": "",
+"groups": [
+[
+"doze off",
+[
+2,
+3
+],
+"задремать",
+[
+"задремать"
+]
+]
+]
+},
+{
+"text": "I drags him out, drags out again.",
+"tr": "",
+"groups": [
+[
+"drag out",
+[
+1,
+3
+],
+"затягивать",
+[
+"затягивать",
+"вытащить"
+]
+],
+[
+"drag out",
+[
+4,
+5
+],
+"затягивать",
+[
+"затягивать",
+"вытащить"
+]
+]
+]
+},
+{
+"text": "We drew out to see him.",
+"tr": "",
+"groups": [
+[
+"draw out",
+[
+1,
+2
+],
+"выманить",
+[
+"выманить",
+"затянуть"
+]
+]
+]
+},
+{
+"text": "You dream her up yesterday",
+"tr": "",
+"groups": [
+[
+"dream up",
+[
+1,
+3
+],
+"выдумать",
+[
+"выдумать"
+]
+]
+]
+},
+{
+"text": "My drink up there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He drone on.",
+"tr": "",
+"groups": [
+[
+"drone on",
+[
+1,
+2
+],
+"нудить",
+[
+"нудить"
+]
+]
+]
+},
+{
+"text": "They drops down the old gate.",
+"tr": "",
+"groups": [
+[
+"drop down",
+[
+1,
+2
+],
+"спрыгнуть, упасть",
+[
+"спрыгнуть, упасть",
+"опуститься"
+]
+]
+]
+},
+{
+"text": "Don't drop it off!",
+"tr": "",
+"groups": [
+[
+"drop off",
+[
+1,
+3
+],
+"подбросить",
+[
+"подбросить",
+"задремать"
+]
+]
+]
+},
+{
+"text": "She drops the box out of the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a dry off.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me dry up now.",
+"tr": "",
+"groups": [
+[
+"dry up",
+[
+2,
+3
+],
+"высохнуть",
+[
+"высохнуть",
+"иссякнуть"
+]
+]
+]
+},
+{
+"text": "I ease him up, ease up again.",
+"tr": "",
+"groups": [
+[
+"ease up",
+[
+4,
+5
+],
+"ослабить напор",
+[
+"ослабить напор"
+]
+]
+]
+},
+{
+"text": "We eat up to see him.",
+"tr": "",
+"groups": [
+[
+"eat up",
+[
+1,
+2
+],
+"доесть",
+[
+"доесть",
+"поглотить"
+]
+]
+]
+},
+{
+"text": "You ending her up yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My face off there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He faded away.",
+"tr": "",
+"groups": [
+[
+"fade away",
+[
+1,
+2
+],
+"угаснуть, исчезнуть",
+[
+"угаснуть, исчезнуть"
+]
+]
+]
+},
+{
+"text": "They falling apart the old gate.",
+"tr": "",
+"groups": [
+[
+"fall apart",
+[
+1,
+2
+],
+"развалиться",
+[
+"развалиться"
+]
+]
+]
+},
+{
+"text": "Don't fall it back on!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She fallen the box down the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a fall in.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me fall in love with now.",
+"tr": "",
+"groups": [
+[
+"fall in love with",
+[
+2,
+3,
+4,
+5
+],
+"влюбиться в",
+[
+"влюбиться в"
+]
+]
+]
+},
+{
+"text": "I falling him off, falling off again.",
+"tr": "",
+"groups": [
+[
+"fall off",
+[
+4,
+5
+],
+"упасть с",
+[
+"упасть с"
+]
+]
+]
+},
+{
+"text": "We fallen over to see him.",
+"tr": "",
+"groups": [
+[
+"fall over",
+[
+1,
+2
+],
+"упасть, опрокинуться",
+[
+"упасть, опрокинуться"
+]
+]
+]
+},
+{
+"text": "You fed her up yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My fend off there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He fighting back.",
+"tr": "",
+"groups": [
+[
+"fight back",
+[
+1,
+2
+],
+"дать отпор",
+[
+"дать отпор"
+]
+]
+]
+},
+{
+"text": "They figuring out the old gate.",
+"tr": "",
+"groups": [
+[
+"figure out",
+[
+1,
+2
+],
+"понять, разобраться",
+[
+"понять, разобраться"
+]
+]
+]
+},
+{
+"text": "Don't fill it out!",
+"tr": "",
+"groups": [
+[
+"fill out",
+[
+1,
+3
+],
+"заполнить",
+[
+"заполнить"
+]
+]
+]
+},
+{
+"text": "She find the box out the table.",
+"tr": "",
+"groups": [
+[
+"find out",
+[
+1,
+4
+],
+"узнать, выяснить",
+[
+"узнать, выяснить"
+]
+]
+]
+},
+{
+"text": "It was a finish up.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me fit in now.",
+"tr": "",
+"groups": [
+[
+"fit in",
+[
+2,
+3
+],
+"вписаться",
+[
+"вписаться",
+"втиснуть"
+]
+]
+]
+},
+{
+"text": "I flashes him back, flashes back again.",
+"tr": "",
+"groups": [
+[
+"flash back",
+[
+4,
+5
+],
+"вернуться мыслями в прошлое",
+[
+"вернуться мыслями в прошлое"
+]
+]
+]
+},
+{
+"text": "We flipping off to see him.",
+"tr": "",
+"groups": [
+[
+"flip off",
+[
+1,
+2
+],
+"показать средний палец",
+[
+"показать средний палец",
+"щёлкнуть выключателем"
+]
+]
+]
+},
+{
+"text": "You follow her up yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My freak out there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He fucks off.",
+"tr": "",
+"groups": [
+[
+"fuck off",
+[
+1,
+2
+],
+"отвали (грубо)",
+[
+"отвали (грубо)"
+]
+]
+]
+},
+{
+"text": "They ganging up on the old gate.",
+"tr": "",
+"groups": [
+[
+"gang up on",
+[
+1,
+2,
+3
+],
+"ополчиться на",
+[
+"ополчиться на"
+]
+]
+]
+},
+{
+"text": "Don't get it across!",
+"tr": "",
+"groups": [
+[
+"get across",
+[
+1,
+3
+],
+"донести мысль",
+[
+"донести мысль"
+]
+]
+]
+},
+{
+"text": "She get the box along the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a get around.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me get away now.",
+"tr": "",
+"groups": [
+[
+"get away",
+[
+2,
+3
+],
+"сбежать",
+[
+"сбежать"
+]
+]
+]
+},
+{
+"text": "I got him away with, got away with again.",
+"tr": "",
+"groups": [
+[
+"get away with",
+[
+5,
+6,
+7
+],
+"сойти с рук",
+[
+"сойти с рук"
+]
+]
+]
+},
+{
+"text": "We got back at to see him.",
+"tr": "",
+"groups": [
+[
+"get back at",
+[
+1,
+2,
+3
+],
+"отомстить",
+[
+"отомстить"
+]
+]
+]
+},
+{
+"text": "You got her behind yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My get down there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He gets into.",
+"tr": "",
+"groups": [
+[
+"get into",
+[
+1,
+2
+],
+"попасть в",
+[
+"попасть в",
+"увлечься"
+]
+]
+]
+},
+{
+"text": "They gotten off the old gate.",
+"tr": "",
+"groups": [
+[
+"get off",
+[
+1,
+2
+],
+"слезть, выйти",
+[
+"слезть, выйти",
+"отстать, убрать руки"
+]
+]
+]
+},
+{
+"text": "Don't get it on!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She got the box out the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a get over.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me get rid of now.",
+"tr": "",
+"groups": [
+[
+"get rid of",
+[
+2,
+3,
+4
+],
+"избавиться от",
+[
+"избавиться от"
+]
+]
+]
+},
+{
+"text": "I getting him together, getting together again.",
+"tr": "",
+"groups": [
+[
+"get together",
+[
+4,
+5
+],
+"собраться, встретиться",
+[
+"собраться, встретиться"
+]
+]
+]
+},
+{
+"text": "We get up to to see him.",
+"tr": "",
+"groups": [
+[
+"get up",
+[
+1,
+2
+],
+"встать",
+[
+"встать"
+]
+]
+]
+},
+{
+"text": "You given her back yesterday",
+"tr": "",
+"groups": [
+[
+"give back",
+[
+1,
+3
+],
+"вернуть",
+[
+"вернуть"
+]
+]
+]
+},
+{
+"text": "My give off there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He gives up.",
+"tr": "",
+"groups": [
+[
+"give up",
+[
+1,
+2
+],
+"сдаться",
+[
+"сдаться",
+"бросить"
+]
+]
+]
+},
+{
+"text": "They gloss over the old gate.",
+"tr": "",
+"groups": [
+[
+"gloss over",
+[
+1,
+2
+],
+"замять, обойти стороной",
+[
+"замять, обойти стороной"
+]
+]
+]
+},
+{
+"text": "Don't go it after!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She went the box ahead the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a go along with.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me go away now.",
+"tr": "",
+"groups": [
+[
+"go away",
+[
+2,
+3
+],
+"уйти, уходи",
+[
+"уйти, уходи"
+]
+]
+]
+},
+{
+"text": "I went him by, went by again.",
+"tr": "",
+"groups": [
+[
+"go by",
+[
+4,
+5
+],
+"проходить (о времени)",
+[
+"проходить (о времени)"
+]
+]
+]
+},
+{
+"text": "We going for to see him.",
+"tr": "",
+"groups": [
+[
+"go for",
+[
+1,
+2
+],
+"пойти на",
+[
+"пойти на",
+"выбрать",
+"наброситься на",
+"давай!"
+]
+]
+]
+},
+{
+"text": "You going her in for yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My go nuts there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He going on.",
+"tr": "",
+"groups": [
+[
+"go on",
+[
+1,
+2
+],
+"продолжать",
+[
+"продолжать",
+"происходить"
+]
+]
+]
+},
+{
+"text": "They going over the old gate.",
+"tr": "",
+"groups": [
+[
+"go over",
+[
+1,
+2
+],
+"просмотреть, повторить",
+[
+"просмотреть, повторить"
+]
+]
+]
+},
+{
+"text": "Don't go it through!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She going the box together the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a go up.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me go without now.",
+"tr": "",
+"groups": [
+[
+"go without",
+[
+2,
+3
+],
+"обходиться без",
+[
+"обходиться без"
+]
+]
+]
+},
+{
+"text": "I grind him down, grind down again.",
+"tr": "",
+"groups": [
+[
+"grind down",
+[
+1,
+3
+],
+"измотать",
+[
+"измотать",
+"сточить"
+]
+],
+[
+"grind down",
+[
+4,
+5
+],
+"измотать",
+[
+"измотать",
+"сточить"
+]
+]
+]
+},
+{
+"text": "We grown into to see him.",
+"tr": "",
+"groups": [
+[
+"grow into",
+[
+1,
+2
+],
+"вырасти в, превратиться в",
+[
+"вырасти в, превратиться в"
+]
+]
+]
+},
+{
+"text": "You grows her out of yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My gun down there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He hand down.",
+"tr": "",
+"groups": [
+[
+"hand down",
+[
+1,
+2
+],
+"передать по наследству",
+[
+"передать по наследству"
+]
+]
+]
+},
+{
+"text": "They handing out the old gate.",
+"tr": "",
+"groups": [
+[
+"hand out",
+[
+1,
+2
+],
+"раздать",
+[
+"раздать"
+]
+]
+]
+},
+{
+"text": "Don't hang it around!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She hanging the box on the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a hang out.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me hang up on now.",
+"tr": "",
+"groups": [
+[
+"hang up on",
+[
+2,
+3,
+4
+],
+"бросить трубку",
+[
+"бросить трубку"
+]
+]
+]
+},
+{
+"text": "I heads him for, heads for again.",
+"tr": "",
+"groups": [
+[
+"head for",
+[
+4,
+5
+],
+"направиться к",
+[
+"направиться к"
+]
+]
+]
+},
+{
+"text": "We head out to see him.",
+"tr": "",
+"groups": [
+[
+"head out",
+[
+1,
+2
+],
+"отправиться",
+[
+"отправиться"
+]
+]
+]
+},
+{
+"text": "You head her up yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My hear of there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He heating up.",
+"tr": "",
+"groups": [
+[
+"heat up",
+[
+1,
+2
+],
+"разогреть",
+[
+"разогреть",
+"накалиться"
+]
+]
+]
+},
+{
+"text": "They hiding out the old gate.",
+"tr": "",
+"groups": [
+[
+"hide out",
+[
+1,
+2
+],
+"прятаться",
+[
+"прятаться"
+]
+]
+]
+},
+{
+"text": "Don't hit it it off!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She hitting the box up the table.",
+"tr": "",
+"groups": [
+[
+"hit up",
+[
+1,
+4
+],
+"написать, обратиться",
+[
+"написать, обратиться"
+]
+]
+]
+},
+{
+"text": "It was a hold off.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me hold onto now.",
+"tr": "",
+"groups": [
+[
+"hold onto",
+[
+2,
+3
+],
+"держаться за",
+[
+"держаться за",
+"сохранить"
+]
+]
+]
+},
+{
+"text": "I holds him together, holds together again.",
+"tr": "",
+"groups": [
+[
+"hold together",
+[
+4,
+5
+],
+"держаться вместе, не разваливаться",
+[
+"держаться вместе, не разваливаться"
+]
+]
+]
+},
+{
+"text": "We holing up to see him.",
+"tr": "",
+"groups": [
+[
+"hole up",
+[
+1,
+2
+],
+"затаиться, засесть",
+[
+"затаиться, засесть"
+]
+]
+]
+},
+{
+"text": "You hunting her down yesterday",
+"tr": "",
+"groups": [
+[
+"hunt down",
+[
+1,
+3
+],
+"выследить",
+[
+"выследить"
+]
+]
+]
+},
+{
+"text": "My join in there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He jot down.",
+"tr": "",
+"groups": [
+[
+"jot down",
+[
+1,
+2
+],
+"набросать, записать",
+[
+"набросать, записать"
+]
+]
+]
+},
+{
+"text": "They jump in the old gate.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Don't keep it an eye on!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She kept the box at the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a keep down.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me keep off now.",
+"tr": "",
+"groups": [
+[
+"keep off",
+[
+2,
+3
+],
+"не подпускать",
+[
+"не подпускать",
+"не заходить на"
+]
+]
+]
+},
+{
+"text": "I keeps him out, keeps out again.",
+"tr": "",
+"groups": [
+[
+"keep out",
+[
+1,
+3
+],
+"не впускать",
+[
+"не впускать",
+"не входить"
+]
+],
+[
+"keep out",
+[
+4,
+5
+],
+"не впускать",
+[
+"не впускать",
+"не входить"
+]
+]
+]
+},
+{
+"text": "We keeps up to see him.",
+"tr": "",
+"groups": [
+[
+"keep up",
+[
+1,
+2
+],
+"не отставать",
+[
+"не отставать"
+]
+]
+]
+},
+{
+"text": "You kicks her back yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My kick off there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He killed off.",
+"tr": "",
+"groups": [
+[
+"kill off",
+[
+1,
+2
+],
+"истребить",
+[
+"истребить"
+]
+]
+]
+},
+{
+"text": "They knock down the old gate.",
+"tr": "",
+"groups": [
+[
+"knock down",
+[
+1,
+2
+],
+"сбить с ног",
+[
+"сбить с ног",
+"снести"
+]
+]
+]
+},
+{
+"text": "Don't knock it out!",
+"tr": "",
+"groups": [
+[
+"knock out",
+[
+1,
+3
+],
+"вырубить",
+[
+"вырубить"
+]
+]
+]
+},
+{
+"text": "She laughing the box off the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a lay into.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me lay out now.",
+"tr": "",
+"groups": [
+[
+"lay out",
+[
+2,
+3
+],
+"изложить",
+[
+"изложить",
+"разложить"
+]
+]
+]
+},
+{
+"text": "I leads him to, leads to again.",
+"tr": "",
+"groups": [
+[
+"lead to",
+[
+4,
+5
+],
+"привести к",
+[
+"привести к"
+]
+]
+]
+},
+{
+"text": "We leans on to see him.",
+"tr": "",
+"groups": [
+[
+"lean on",
+[
+1,
+2
+],
+"опереться на",
+[
+"опереться на",
+"надавить на"
+]
+]
+]
+},
+{
+"text": "You left her off yesterday",
+"tr": "",
+"groups": [
+[
+"leave off",
+[
+1,
+3
+],
+"остановиться",
+[
+"остановиться",
+"не включить"
+]
+]
+]
+},
+{
+"text": "My let down there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He let in.",
+"tr": "",
+"groups": [
+[
+"let in",
+[
+1,
+2
+],
+"впустить",
+[
+"впустить"
+]
+]
+]
+},
+{
+"text": "They lets on the old gate.",
+"tr": "",
+"groups": [
+[
+"let on",
+[
+1,
+2
+],
+"проболтаться, выдать",
+[
+"проболтаться, выдать"
+]
+]
+]
+},
+{
+"text": "Don't let it up!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She level the box up the table.",
+"tr": "",
+"groups": [
+[
+"level up",
+[
+1,
+4
+],
+"повысить уровень",
+[
+"повысить уровень"
+]
+]
+]
+},
+{
+"text": "It was a light up.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me line up now.",
+"tr": "",
+"groups": [
+[
+"line up",
+[
+2,
+3
+],
+"выстроиться",
+[
+"выстроиться"
+]
+]
+]
+},
+{
+"text": "I live him off, live off again.",
+"tr": "",
+"groups": [
+[
+"live off",
+[
+4,
+5
+],
+"жить за счёт",
+[
+"жить за счёт"
+]
+]
+]
+},
+{
+"text": "We live out to see him.",
+"tr": "",
+"groups": [
+[
+"live out",
+[
+1,
+2
+],
+"прожить",
+[
+"прожить",
+"воплотить"
+]
+]
+]
+},
+{
+"text": "You live her up to yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My lock down there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He locked out.",
+"tr": "",
+"groups": [
+[
+"lock out",
+[
+1,
+2
+],
+"не впустить, заблокировать",
+[
+"не впустить, заблокировать"
+]
+]
+]
+},
+{
+"text": "They logs in the old gate.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Don't log it on!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She looked the box after the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a look around.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me look down on now.",
+"tr": "",
+"groups": [
+[
+"look down on",
+[
+2,
+3,
+4
+],
+"смотреть свысока",
+[
+"смотреть свысока"
+]
+]
+]
+},
+{
+"text": "I looked him forward to, looked forward to again.",
+"tr": "",
+"groups": [
+[
+"look forward to",
+[
+5,
+6,
+7
+],
+"ждать с нетерпением",
+[
+"ждать с нетерпением"
+]
+]
+]
+},
+{
+"text": "We looked into to see him.",
+"tr": "",
+"groups": [
+[
+"look into",
+[
+1,
+2
+],
+"разобраться в",
+[
+"разобраться в"
+]
+]
+]
+},
+{
+"text": "You looked her out yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My look through there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He looking up to.",
+"tr": "",
+"groups": [
+[
+"look up to",
+[
+1,
+2,
+3
+],
+"уважать",
+[
+"уважать"
+]
+]
+]
+},
+{
+"text": "They losing out the old gate.",
+"tr": "",
+"groups": [
+[
+"lose out",
+[
+1,
+2
+],
+"остаться в проигрыше",
+[
+"остаться в проигрыше"
+]
+]
+]
+},
+{
+"text": "Don't make it it up to!",
+"tr": "",
+"groups": [
+[
+"make up",
+[
+1,
+4
+],
+"выдумать",
+[
+"выдумать",
+"помириться",
+"составлять"
+]
+]
+]
+},
+{
+"text": "She made the box out the table.",
+"tr": "",
+"groups": [
+[
+"make out",
+[
+1,
+4
+],
+"разобрать, разглядеть",
+[
+"разобрать, разглядеть",
+"целоваться"
+]
+]
+]
+},
+{
+"text": "It was a make up for.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me man up now.",
+"tr": "",
+"groups": [
+[
+"man up",
+[
+2,
+3
+],
+"будь мужиком, соберись",
+[
+"будь мужиком, соберись"
+]
+]
+]
+},
+{
+"text": "I met him up, met up again.",
+"tr": "",
+"groups": [
+[
+"meet up",
+[
+4,
+5
+],
+"встретиться",
+[
+"встретиться"
+]
+]
+]
+},
+{
+"text": "We messes up to see him.",
+"tr": "",
+"groups": [
+[
+"mess up",
+[
+1,
+2
+],
+"испортить, напортачить",
+[
+"испортить, напортачить"
+]
+]
+]
+},
+{
+"text": "You misses her out yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My mix up there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He moves in.",
+"tr": "",
+"groups": [
+[
+"move in",
+[
+1,
+2
+],
+"въехать, поселиться",
+[
+"въехать, поселиться",
+"надвигаться"
+]
+]
+]
+},
+{
+"text": "They moving out the old gate.",
+"tr": "",
+"groups": [
+[
+"move out",
+[
+1,
+2
+],
+"съехать",
+[
+"съехать"
+]
+]
+]
+},
+{
+"text": "Don't narrow it down!",
+"tr": "",
+"groups": [
+[
+"narrow down",
+[
+1,
+3
+],
+"сузить (выбор)",
+[
+"сузить (выбор)"
+]
+]
+]
+},
+{
+"text": "She opened the box up the table.",
+"tr": "",
+"groups": [
+[
+"open up",
+[
+1,
+4
+],
+"открыть(ся)",
+[
+"открыть(ся)",
+"разоткровенничаться"
+]
+]
+]
+},
+{
+"text": "It was a own up to.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me pan out now.",
+"tr": "",
+"groups": [
+[
+"pan out",
+[
+2,
+3
+],
+"получиться, удаться",
+[
+"получиться, удаться"
+]
+]
+]
+},
+{
+"text": "I passed him by, passed by again.",
+"tr": "",
+"groups": [
+[
+"pass by",
+[
+4,
+5
+],
+"пройти мимо",
+[
+"пройти мимо"
+]
+]
+]
+},
+{
+"text": "We passing for to see him.",
+"tr": "",
+"groups": [
+[
+"pass for",
+[
+1,
+2
+],
+"сойти за",
+[
+"сойти за"
+]
+]
+]
+},
+{
+"text": "You passed her on yesterday",
+"tr": "",
+"groups": [
+[
+"pass on",
+[
+1,
+3
+],
+"передать",
+[
+"передать",
+"отказаться"
+]
+]
+]
+},
+{
+"text": "My pass over there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He patched up.",
+"tr": "",
+"groups": [
+[
+"patch up",
+[
+1,
+2
+],
+"залатать",
+[
+"залатать",
+"уладить"
+]
+]
+]
+},
+{
+"text": "They pay off the old gate.",
+"tr": "",
+"groups": [
+[
+"pay off",
+[
+1,
+2
+],
+"окупиться",
+[
+"окупиться",
+"погасить",
+"подкупить"
+]
+]
+]
+},
+{
+"text": "Don't pick it off!",
+"tr": "",
+"groups": [
+[
+"pick off",
+[
+1,
+3
+],
+"перестрелять по одному",
+[
+"перестрелять по одному",
+"снять"
+]
+]
+]
+},
+{
+"text": "She pick the box out the table.",
+"tr": "",
+"groups": [
+[
+"pick out",
+[
+1,
+4
+],
+"выбрать",
+[
+"выбрать"
+]
+]
+]
+},
+{
+"text": "It was a piece together.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me pin down now.",
+"tr": "",
+"groups": [
+[
+"pin down",
+[
+2,
+3
+],
+"прижать",
+[
+"прижать",
+"точно определить"
+]
+]
+]
+},
+{
+"text": "I playing him along, playing along again.",
+"tr": "",
+"groups": [
+[
+"play along",
+[
+4,
+5
+],
+"подыгрывать",
+[
+"подыгрывать"
+]
+]
+]
+},
+{
+"text": "We played back to see him.",
+"tr": "",
+"groups": [
+[
+"play back",
+[
+1,
+2
+],
+"воспроизвести",
+[
+"воспроизвести"
+]
+]
+]
+},
+{
+"text": "You played her out yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My play with there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He point out.",
+"tr": "",
+"groups": [
+[
+"point out",
+[
+1,
+2
+],
+"указать",
+[
+"указать"
+]
+]
+]
+},
+{
+"text": "They pop out the old gate.",
+"tr": "",
+"groups": [
+[
+"pop out",
+[
+1,
+2
+],
+"выскочить",
+[
+"выскочить"
+]
+]
+]
+},
+{
+"text": "Don't power it up!",
+"tr": "",
+"groups": [
+[
+"power up",
+[
+1,
+3
+],
+"включить",
+[
+"включить",
+"усилиться"
+]
+]
+]
+},
+{
+"text": "She pulling the box apart the table.",
+"tr": "",
+"groups": [
+[
+"pull apart",
+[
+1,
+4
+],
+"разорвать",
+[
+"разорвать",
+"разнять"
+]
+]
+]
+},
+{
+"text": "It was a pull back.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me pull in now.",
+"tr": "",
+"groups": [
+[
+"pull in",
+[
+2,
+3
+],
+"подъехать",
+[
+"подъехать",
+"притянуть"
+]
+]
+]
+},
+{
+"text": "I pulls him out, pulls out again.",
+"tr": "",
+"groups": [
+[
+"pull out",
+[
+1,
+3
+],
+"вытащить",
+[
+"вытащить",
+"отступить, выйти"
+]
+],
+[
+"pull out",
+[
+4,
+5
+],
+"вытащить",
+[
+"вытащить",
+"отступить, выйти"
+]
+]
+]
+},
+{
+"text": "We pull through to see him.",
+"tr": "",
+"groups": [
+[
+"pull through",
+[
+1,
+2
+],
+"выкарабкаться",
+[
+"выкарабкаться"
+]
+]
+]
+},
+{
+"text": "You pulling her up yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My push back there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He pushes on.",
+"tr": "",
+"groups": [
+[
+"push on",
+[
+1,
+2
+],
+"двигаться дальше",
+[
+"двигаться дальше"
+]
+]
+]
+},
+{
+"text": "They puts aside the old gate.",
+"tr": "",
+"groups": [
+[
+"put aside",
+[
+1,
+2
+],
+"отложить, оставить в стороне",
+[
+"отложить, оставить в стороне"
+]
+]
+]
+},
+{
+"text": "Don't put it back!",
+"tr": "",
+"groups": [
+[
+"put back",
+[
+1,
+3
+],
+"положить на место",
+[
+"положить на место"
+]
+]
+]
+},
+{
+"text": "She putting the box down the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a put in.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me put on now.",
+"tr": "",
+"groups": [
+[
+"put on",
+[
+2,
+3
+],
+"надеть",
+[
+"надеть",
+"включить"
+]
+]
+]
+},
+{
+"text": "I putting him past, putting past again.",
+"tr": "",
+"groups": [
+[
+"put past",
+[
+1,
+3
+],
+"считать неспособным на",
+[
+"считать неспособным на"
+]
+],
+[
+"put past",
+[
+4,
+5
+],
+"считать неспособным на",
+[
+"считать неспособным на"
+]
+]
+]
+},
+{
+"text": "We put together to see him.",
+"tr": "",
+"groups": [
+[
+"put together",
+[
+1,
+2
+],
+"собрать",
+[
+"собрать",
+"составить"
+]
+]
+]
+},
+{
+"text": "You putting her up with yesterday",
+"tr": "",
+"groups": [
+[
+"put up",
+[
+1,
+3
+],
+"поставить, повесить",
+[
+"поставить, повесить",
+"приютить"
+]
+]
+]
+},
+{
+"text": "My reach out there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He reads up on.",
+"tr": "",
+"groups": [
+[
+"read up on",
+[
+1,
+2,
+3
+],
+"почитать о, изучить",
+[
+"почитать о, изучить"
+]
+]
+]
+},
+{
+"text": "They revved up the old gate.",
+"tr": "",
+"groups": [
+[
+"rev up",
+[
+1,
+2
+],
+"завести, разогнать",
+[
+"завести, разогнать"
+]
+]
+]
+},
+{
+"text": "Don't rip it off!",
+"tr": "",
+"groups": [
+[
+"rip off",
+[
+1,
+3
+],
+"сорвать",
+[
+"сорвать",
+"обобрать"
+]
+]
+]
+},
+{
+"text": "She rip the box up the table.",
+"tr": "",
+"groups": [
+[
+"rip up",
+[
+1,
+4
+],
+"разорвать",
+[
+"разорвать"
+]
+]
+]
+},
+{
+"text": "It was a roll out.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me roll up now.",
+"tr": "",
+"groups": [
+[
+"roll up",
+[
+2,
+3
+],
+"закатать",
+[
+"закатать",
+"свернуть",
+"подъехать"
+]
+]
+]
+},
+{
+"text": "I rooted him out, rooted out again.",
+"tr": "",
+"groups": [
+[
+"root out",
+[
+1,
+3
+],
+"искоренить",
+[
+"искоренить"
+]
+],
+[
+"root out",
+[
+4,
+5
+],
+"искоренить",
+[
+"искоренить"
+]
+]
+]
+},
+{
+"text": "We roughs up to see him.",
+"tr": "",
+"groups": [
+[
+"rough up",
+[
+1,
+2
+],
+"поколотить",
+[
+"поколотить"
+]
+]
+]
+},
+{
+"text": "You rubbing her in yesterday",
+"tr": "",
+"groups": [
+[
+"rub in",
+[
+1,
+3
+],
+"сыпать соль на рану",
+[
+"сыпать соль на рану",
+"втереть"
+]
+]
+]
+},
+{
+"text": "My rule out there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He ran after.",
+"tr": "",
+"groups": [
+[
+"run after",
+[
+1,
+2
+],
+"гнаться за",
+[
+"гнаться за"
+]
+]
+]
+},
+{
+"text": "They runs away the old gate.",
+"tr": "",
+"groups": [
+[
+"run away",
+[
+1,
+2
+],
+"убежать",
+[
+"убежать"
+]
+]
+]
+},
+{
+"text": "Don't run it into!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She run the box off the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a run out of.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me run through now.",
+"tr": "",
+"groups": [
+[
+"run through",
+[
+2,
+3
+],
+"пробежаться по",
+[
+"пробежаться по",
+"пронзить",
+"проходить через"
+]
+]
+]
+},
+{
+"text": "I rushing him in, rushing in again.",
+"tr": "",
+"groups": [
+[
+"rush in",
+[
+4,
+5
+],
+"ворваться",
+[
+"ворваться"
+]
+]
+]
+},
+{
+"text": "We scaring off to see him.",
+"tr": "",
+"groups": [
+[
+"scare off",
+[
+1,
+2
+],
+"отпугнуть",
+[
+"отпугнуть"
+]
+]
+]
+},
+{
+"text": "You screw her over yesterday",
+"tr": "",
+"groups": [
+[
+"screw over",
+[
+1,
+3
+],
+"подставить, кинуть",
+[
+"подставить, кинуть"
+]
+]
+]
+},
+{
+"text": "My scroll down there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He see off.",
+"tr": "",
+"groups": [
+[
+"see off",
+[
+1,
+2
+],
+"проводить",
+[
+"проводить"
+]
+]
+]
+},
+{
+"text": "They seen to the old gate.",
+"tr": "",
+"groups": [
+[
+"see to",
+[
+1,
+2
+],
+"позаботиться о",
+[
+"позаботиться о"
+]
+]
+]
+},
+{
+"text": "Don't sell it off!",
+"tr": "",
+"groups": [
+[
+"sell off",
+[
+1,
+3
+],
+"распродать",
+[
+"распродать"
+]
+]
+]
+},
+{
+"text": "She send the box back the table.",
+"tr": "",
+"groups": [
+[
+"send back",
+[
+1,
+4
+],
+"отправить обратно",
+[
+"отправить обратно"
+]
+]
+]
+},
+{
+"text": "It was a send in.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me send out now.",
+"tr": "",
+"groups": [
+[
+"send out",
+[
+2,
+3
+],
+"разослать",
+[
+"разослать",
+"испускать"
+]
+]
+]
+},
+{
+"text": "I setting him apart, setting apart again.",
+"tr": "",
+"groups": [
+[
+"set apart",
+[
+1,
+3
+],
+"выделять, отличать",
+[
+"выделять, отличать"
+]
+],
+[
+"set apart",
+[
+4,
+5
+],
+"выделять, отличать",
+[
+"выделять, отличать"
+]
+]
+]
+},
+{
+"text": "We sets back to see him.",
+"tr": "",
+"groups": [
+[
+"set back",
+[
+1,
+2
+],
+"задержать, отбросить назад",
+[
+"задержать, отбросить назад"
+]
+]
+]
+},
+{
+"text": "You sets her foot yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My set off there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He sets up.",
+"tr": "",
+"groups": [
+[
+"set up",
+[
+1,
+2
+],
+"устроить, настроить",
+[
+"устроить, настроить"
+]
+]
+]
+},
+{
+"text": "They settle for the old gate.",
+"tr": "",
+"groups": [
+[
+"settle for",
+[
+1,
+2
+],
+"довольствоваться",
+[
+"довольствоваться"
+]
+]
+]
+},
+{
+"text": "Don't settle it on!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She shakes the box up the table.",
+"tr": "",
+"groups": [
+[
+"shake up",
+[
+1,
+4
+],
+"потрясти",
+[
+"потрясти",
+"встряхнуть"
+]
+]
+]
+},
+{
+"text": "It was a shoot down.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me shoot up now.",
+"tr": "",
+"groups": [
+[
+"shoot up",
+[
+2,
+3
+],
+"взлететь, вырасти",
+[
+"взлететь, вырасти",
+"обстрелять"
+]
+]
+]
+},
+{
+"text": "I shows him off, shows off again.",
+"tr": "",
+"groups": [
+[
+"show off",
+[
+4,
+5
+],
+"выпендриваться",
+[
+"выпендриваться"
+]
+]
+]
+},
+{
+"text": "We shrugging off to see him.",
+"tr": "",
+"groups": [
+[
+"shrug off",
+[
+1,
+2
+],
+"отмахнуться, не придать значения",
+[
+"отмахнуться, не придать значения"
+]
+]
+]
+},
+{
+"text": "You shutting her in yesterday",
+"tr": "",
+"groups": [
+[
+"shut in",
+[
+1,
+3
+],
+"запереть",
+[
+"запереть"
+]
+]
+]
+},
+{
+"text": "My shut out there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He sided with.",
+"tr": "",
+"groups": [
+[
+"side with",
+[
+1,
+2
+],
+"принять сторону",
+[
+"принять сторону"
+]
+]
+]
+},
+{
+"text": "They sign off the old gate.",
+"tr": "",
+"groups": [
+[
+"sign off",
+[
+1,
+2
+],
+"закончить",
+[
+"закончить",
+"одобрить"
+]
+]
+]
+},
+{
+"text": "Don't sign it up!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She sits the box back the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a sit out.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me sit up now.",
+"tr": "",
+"groups": [
+[
+"sit up",
+[
+2,
+3
+],
+"сесть (из положения лёжа)",
+[
+"сесть (из положения лёжа)",
+"выпрямиться"
+]
+]
+]
+},
+{
+"text": "I skips him over, skips over again.",
+"tr": "",
+"groups": [
+[
+"skip over",
+[
+4,
+5
+],
+"пропустить",
+[
+"пропустить"
+]
+]
+]
+},
+{
+"text": "We sleeping off to see him.",
+"tr": "",
+"groups": [
+[
+"sleep off",
+[
+1,
+2
+],
+"проспаться",
+[
+"проспаться"
+]
+]
+]
+},
+{
+"text": "You sleeping her over yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My sleep with there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He slip in.",
+"tr": "",
+"groups": [
+[
+"slip in",
+[
+1,
+2
+],
+"проскользнуть",
+[
+"проскользнуть",
+"вставить"
+]
+]
+]
+},
+{
+"text": "They slipped up the old gate.",
+"tr": "",
+"groups": [
+[
+"slip up",
+[
+1,
+2
+],
+"ошибиться",
+[
+"ошибиться"
+]
+]
+]
+},
+{
+"text": "Don't smash it up!",
+"tr": "",
+"groups": [
+[
+"smash up",
+[
+1,
+3
+],
+"разнести, разбить",
+[
+"разнести, разбить"
+]
+]
+]
+},
+{
+"text": "She snapped the box out of the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a sneak out.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me soak up now.",
+"tr": "",
+"groups": [
+[
+"soak up",
+[
+2,
+3
+],
+"впитать",
+[
+"впитать"
+]
+]
+]
+},
+{
+"text": "I sort him out, sort out again.",
+"tr": "",
+"groups": [
+[
+"sort out",
+[
+1,
+3
+],
+"разобраться, уладить",
+[
+"разобраться, уладить"
+]
+],
+[
+"sort out",
+[
+4,
+5
+],
+"разобраться, уладить",
+[
+"разобраться, уладить"
+]
+]
+]
+},
+{
+"text": "We spoken out to see him.",
+"tr": "",
+"groups": [
+[
+"speak out",
+[
+1,
+2
+],
+"высказаться открыто",
+[
+"высказаться открыто"
+]
+]
+]
+},
+{
+"text": "You speeded her up yesterday",
+"tr": "",
+"groups": [
+[
+"speed up",
+[
+1,
+3
+],
+"ускорить(ся)",
+[
+"ускорить(ся)"
+]
+]
+]
+},
+{
+"text": "My spill out there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He splits up.",
+"tr": "",
+"groups": [
+[
+"split up",
+[
+1,
+2
+],
+"расстаться",
+[
+"расстаться",
+"разделиться"
+]
+]
+]
+},
+{
+"text": "They spring up the old gate.",
+"tr": "",
+"groups": [
+[
+"spring up",
+[
+1,
+2
+],
+"возникнуть, вскочить",
+[
+"возникнуть, вскочить"
+]
+]
+]
+},
+{
+"text": "Don't stand it around!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She stand the box by the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a stand for.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me stand out now.",
+"tr": "",
+"groups": [
+[
+"stand out",
+[
+2,
+3
+],
+"выделяться",
+[
+"выделяться"
+]
+]
+]
+},
+{
+"text": "I stands him up for, stands up for again.",
+"tr": "",
+"groups": [
+[
+"stand up for",
+[
+5,
+6,
+7
+],
+"заступиться за",
+[
+"заступиться за"
+]
+]
+]
+},
+{
+"text": "We starts off to see him.",
+"tr": "",
+"groups": [
+[
+"start off",
+[
+1,
+2
+],
+"начать",
+[
+"начать"
+]
+]
+]
+},
+{
+"text": "You start her over yesterday",
+"tr": "",
+"groups": [
+[
+"start over",
+[
+1,
+3
+],
+"начать заново",
+[
+"начать заново"
+]
+]
+]
+},
+{
+"text": "My stay away there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He stayed in.",
+"tr": "",
+"groups": [
+[
+"stay in",
+[
+1,
+2
+],
+"остаться дома",
+[
+"остаться дома"
+]
+]
+]
+},
+{
+"text": "They stays out the old gate.",
+"tr": "",
+"groups": [
+[
+"stay out",
+[
+1,
+2
+],
+"не вмешиваться",
+[
+"не вмешиваться",
+"не ночевать дома"
+]
+]
+]
+},
+{
+"text": "Don't stay it up!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She steps the box aside the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a step down.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me step in now.",
+"tr": "",
+"groups": [
+[
+"step in",
+[
+2,
+3
+],
+"вмешаться",
+[
+"вмешаться"
+]
+]
+]
+},
+{
+"text": "I stepped him out, stepped out again.",
+"tr": "",
+"groups": [
+[
+"step out",
+[
+4,
+5
+],
+"выйти ненадолго",
+[
+"выйти ненадолго"
+]
+]
+]
+},
+{
+"text": "We sticking around to see him.",
+"tr": "",
+"groups": [
+[
+"stick around",
+[
+1,
+2
+],
+"побыть рядом",
+[
+"побыть рядом"
+]
+]
+]
+},
+{
+"text": "You stick her to yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My stick up there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He stuck with.",
+"tr": "",
+"groups": [
+[
+"stick with",
+[
+1,
+2
+],
+"держаться, не бросать",
+[
+"держаться, не бросать"
+]
+]
+]
+},
+{
+"text": "They stocked up on the old gate.",
+"tr": "",
+"groups": [
+[
+"stock up on",
+[
+1,
+2,
+3
+],
+"запастись",
+[
+"запастись"
+]
+]
+]
+},
+{
+"text": "Don't storm it off!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She straightening the box out the table.",
+"tr": "",
+"groups": [
+[
+"straighten out",
+[
+1,
+4
+],
+"уладить",
+[
+"уладить",
+"выпрямить"
+]
+]
+]
+},
+{
+"text": "It was a stress out.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me strike out now.",
+"tr": "",
+"groups": [
+[
+"strike out",
+[
+2,
+3
+],
+"потерпеть неудачу",
+[
+"потерпеть неудачу",
+"отправиться"
+]
+]
+]
+},
+{
+"text": "I strip him away, strip away again.",
+"tr": "",
+"groups": [
+[
+"strip away",
+[
+1,
+3
+],
+"содрать, лишить",
+[
+"содрать, лишить"
+]
+],
+[
+"strip away",
+[
+4,
+5
+],
+"содрать, лишить",
+[
+"содрать, лишить"
+]
+]
+]
+},
+{
+"text": "We suck up to see him.",
+"tr": "",
+"groups": [
+[
+"suck up to",
+[
+1,
+2,
+3
+],
+"подлизываться к",
+[
+"подлизываться к"
+]
+]
+]
+},
+{
+"text": "You suiting her up yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My swear by there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He swept up.",
+"tr": "",
+"groups": [
+[
+"sweep up",
+[
+1,
+2
+],
+"подмести",
+[
+"подмести",
+"увлечь"
+]
+]
+]
+},
+{
+"text": "They switches off the old gate.",
+"tr": "",
+"groups": [
+[
+"switch off",
+[
+1,
+2
+],
+"выключить",
+[
+"выключить"
+]
+]
+]
+},
+{
+"text": "Don't switch it over!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She taken the box aback the table.",
+"tr": "",
+"groups": [
+[
+"take aback",
+[
+1,
+4
+],
+"ошарашить",
+[
+"ошарашить"
+]
+]
+]
+},
+{
+"text": "It was a take along.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me take away now.",
+"tr": "",
+"groups": [
+[
+"take away",
+[
+2,
+3
+],
+"забрать, отнять",
+[
+"забрать, отнять"
+]
+]
+]
+},
+{
+"text": "I take him care of, take care of again.",
+"tr": "",
+"groups": [
+[
+"take care of",
+[
+5,
+6,
+7
+],
+"позаботиться о",
+[
+"позаботиться о"
+]
+]
+]
+},
+{
+"text": "We takes in to see him.",
+"tr": "",
+"groups": [
+[
+"take in",
+[
+1,
+2
+],
+"осмыслить",
+[
+"осмыслить",
+"приютить",
+"обмануть"
+]
+]
+]
+},
+{
+"text": "You takes her note of yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My take on there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He take over.",
+"tr": "",
+"groups": [
+[
+"take over",
+[
+1,
+2
+],
+"захватить",
+[
+"захватить",
+"взять на себя, сменить"
+]
+]
+]
+},
+{
+"text": "They take up the old gate.",
+"tr": "",
+"groups": [
+[
+"take up",
+[
+1,
+2
+],
+"заняться",
+[
+"заняться",
+"занять (место, время)"
+]
+]
+]
+},
+{
+"text": "Don't talk it down to!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She talk the box out of the table.",
+"tr": "",
+"groups": [
+[
+"talk out of",
+[
+1,
+4,
+5
+],
+"отговорить от",
+[
+"отговорить от"
+]
+]
+]
+},
+{
+"text": "It was a talk through.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me tap out now.",
+"tr": "",
+"groups": [
+[
+"tap out",
+[
+2,
+3
+],
+"сдаться (в борьбе)",
+[
+"сдаться (в борьбе)"
+]
+]
+]
+},
+{
+"text": "I tear him apart, tear apart again.",
+"tr": "",
+"groups": [
+[
+"tear apart",
+[
+1,
+3
+],
+"разорвать на части",
+[
+"разорвать на части"
+]
+],
+[
+"tear apart",
+[
+4,
+5
+],
+"разорвать на части",
+[
+"разорвать на части"
+]
+]
+]
+},
+{
+"text": "We tear into to see him.",
+"tr": "",
+"groups": [
+[
+"tear into",
+[
+1,
+2
+],
+"наброситься на",
+[
+"наброситься на"
+]
+]
+]
+},
+{
+"text": "You tear her up yesterday",
+"tr": "",
+"groups": [
+[
+"tear up",
+[
+1,
+3
+],
+"разорвать",
+[
+"разорвать"
+]
+]
+]
+},
+{
+"text": "My tell off there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He think over.",
+"tr": "",
+"groups": [
+[
+"think over",
+[
+1,
+2
+],
+"обдумать",
+[
+"обдумать"
+]
+]
+]
+},
+{
+"text": "They thought up the old gate.",
+"tr": "",
+"groups": [
+[
+"think up",
+[
+1,
+2
+],
+"придумать",
+[
+"придумать"
+]
+]
+]
+},
+{
+"text": "Don't throw it in!",
+"tr": "",
+"groups": [
+[
+"throw in",
+[
+1,
+3
+],
+"добавить в придачу",
+[
+"добавить в придачу",
+"вставить"
+]
+]
+]
+},
+{
+"text": "She throw the box on the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a throw together.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me thumb through now.",
+"tr": "",
+"groups": [
+[
+"thumb through",
+[
+2,
+3
+],
+"полистать",
+[
+"полистать"
+]
+]
+]
+},
+{
+"text": "I tidies him up, tidies up again.",
+"tr": "",
+"groups": [
+[
+"tidy up",
+[
+1,
+3
+],
+"прибрать",
+[
+"прибрать"
+]
+],
+[
+"tidy up",
+[
+4,
+5
+],
+"прибрать",
+[
+"прибрать"
+]
+]
+]
+},
+{
+"text": "We tying in to see him.",
+"tr": "",
+"groups": [
+[
+"tie in",
+[
+1,
+2
+],
+"увязать(ся)",
+[
+"увязать(ся)"
+]
+]
+]
+},
+{
+"text": "You tipping her off yesterday",
+"tr": "",
+"groups": [
+[
+"tip off",
+[
+1,
+3
+],
+"предупредить, навести",
+[
+"предупредить, навести"
+]
+]
+]
+},
+{
+"text": "My tone down there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He topping up.",
+"tr": "",
+"groups": [
+[
+"top up",
+[
+1,
+2
+],
+"пополнить",
+[
+"пополнить"
+]
+]
+]
+},
+{
+"text": "They touch down the old gate.",
+"tr": "",
+"groups": [
+[
+"touch down",
+[
+1,
+2
+],
+"приземлиться",
+[
+"приземлиться"
+]
+]
+]
+},
+{
+"text": "Don't touch it up!",
+"tr": "",
+"groups": [
+[
+"touch up",
+[
+1,
+3
+],
+"подправить",
+[
+"подправить"
+]
+]
+]
+},
+{
+"text": "She toying the box with the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a trade in.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me trip out now.",
+"tr": "",
+"groups": [
+[
+"trip out",
+[
+2,
+3
+],
+"словить глюки",
+[
+"словить глюки"
+]
+]
+]
+},
+{
+"text": "I tripping him up, tripping up again.",
+"tr": "",
+"groups": [
+[
+"trip up",
+[
+1,
+3
+],
+"подловить",
+[
+"подловить",
+"споткнуться"
+]
+],
+[
+"trip up",
+[
+4,
+5
+],
+"споткнуться",
+[
+"споткнуться",
+"подловить"
+]
+]
+]
+},
+{
+"text": "We tries out to see him.",
+"tr": "",
+"groups": [
+[
+"try out",
+[
+1,
+2
+],
+"опробовать",
+[
+"опробовать"
+]
+]
+]
+},
+{
+"text": "You turns her around yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My turn back there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He turns in.",
+"tr": "",
+"groups": [
+[
+"turn in",
+[
+1,
+2
+],
+"лечь спать",
+[
+"лечь спать",
+"сдать"
+]
+]
+]
+},
+{
+"text": "They turning off the old gate.",
+"tr": "",
+"groups": [
+[
+"turn off",
+[
+1,
+2
+],
+"выключить",
+[
+"выключить"
+]
+]
+]
+},
+{
+"text": "Don't turn it out!",
+"tr": "",
+"groups": []
+},
+{
+"text": "She turned the box up the table.",
+"tr": "",
+"groups": [
+[
+"turn up",
+[
+1,
+4
+],
+"появиться",
+[
+"появиться",
+"прибавить"
+]
+]
+]
+},
+{
+"text": "It was a vote out.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me wait on now.",
+"tr": "",
+"groups": [
+[
+"wait on",
+[
+2,
+3
+],
+"обслуживать",
+[
+"обслуживать",
+"ждать"
+]
+]
+]
+},
+{
+"text": "I waited him up, waited up again.",
+"tr": "",
+"groups": [
+[
+"wait up",
+[
+4,
+5
+],
+"не ложиться, ждать",
+[
+"не ложиться, ждать",
+"погоди"
+]
+]
+]
+},
+{
+"text": "We walking away to see him.",
+"tr": "",
+"groups": [
+[
+"walk away",
+[
+1,
+2
+],
+"уйти",
+[
+"уйти"
+]
+]
+]
+},
+{
+"text": "You walks her off yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My walk out on there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He wandered off.",
+"tr": "",
+"groups": [
+[
+"wander off",
+[
+1,
+2
+],
+"уйти, забрести",
+[
+"уйти, забрести"
+]
+]
+]
+},
+{
+"text": "They warns off the old gate.",
+"tr": "",
+"groups": [
+[
+"warn off",
+[
+1,
+2
+],
+"отпугнуть, предостеречь",
+[
+"отпугнуть, предостеречь"
+]
+]
+]
+},
+{
+"text": "Don't wash it off!",
+"tr": "",
+"groups": [
+[
+"wash off",
+[
+1,
+3
+],
+"смыть, отмыть",
+[
+"смыть, отмыть"
+]
+]
+]
+},
+{
+"text": "She watches the box out the table.",
+"tr": "",
+"groups": []
+},
+{
+"text": "It was a water down.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me wear down now.",
+"tr": "",
+"groups": [
+[
+"wear down",
+[
+2,
+3
+],
+"измотать",
+[
+"измотать",
+"стереть"
+]
+]
+]
+},
+{
+"text": "I worn him out, worn out again.",
+"tr": "",
+"groups": [
+[
+"wear out",
+[
+1,
+3
+],
+"вымотать",
+[
+"вымотать",
+"износить"
+]
+],
+[
+"wear out",
+[
+4,
+5
+],
+"вымотать",
+[
+"вымотать",
+"износить"
+]
+]
+]
+},
+{
+"text": "We weighs down to see him.",
+"tr": "",
+"groups": [
+[
+"weigh down",
+[
+1,
+2
+],
+"отягощать",
+[
+"отягощать"
+]
+]
+]
+},
+{
+"text": "You whips her out yesterday",
+"tr": "",
+"groups": [
+[
+"whip out",
+[
+1,
+3
+],
+"выхватить",
+[
+"выхватить"
+]
+]
+]
+},
+{
+"text": "My win over there",
+"tr": "",
+"groups": []
+},
+{
+"text": "He winding up.",
+"tr": "",
+"groups": [
+[
+"wind up",
+[
+1,
+2
+],
+"в итоге оказаться",
+[
+"в итоге оказаться",
+"завести"
+]
+]
+]
+},
+{
+"text": "They wiped out the old gate.",
+"tr": "",
+"groups": [
+[
+"wipe out",
+[
+1,
+2
+],
+"уничтожить",
+[
+"уничтожить"
+]
+]
+]
+},
+{
+"text": "Don't work it off!",
+"tr": "",
+"groups": [
+[
+"work off",
+[
+1,
+3
+],
+"отработать",
+[
+"отработать",
+"сбросить (вес)"
+]
+]
+]
+},
+{
+"text": "She works the box out the table.",
+"tr": "",
+"groups": [
+[
+"work out",
+[
+1,
+4
+],
+"решить, вычислить",
+[
+"решить, вычислить",
+"получиться, сложиться",
+"тренироваться"
+]
+]
+]
+},
+{
+"text": "It was a work up to.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Make me write down now.",
+"tr": "",
+"groups": [
+[
+"write down",
+[
+2,
+3
+],
+"записать",
+[
+"записать"
+]
+]
+]
+},
+{
+"text": "I writing him out, writing out again.",
+"tr": "",
+"groups": [
+[
+"write out",
+[
+1,
+3
+],
+"выписать, написать полностью",
+[
+"выписать, написать полностью"
+]
+],
+[
+"write out",
+[
+4,
+5
+],
+"выписать, написать полностью",
+[
+"выписать, написать полностью"
+]
+]
+]
+},
+{
+"text": "We yelled at to see him.",
+"tr": "",
+"groups": [
+[
+"yell at",
+[
+1,
+2
+],
+"орать на",
+[
+"орать на"
+]
+]
+]
+},
+{
+"text": "You zone her out yesterday",
+"tr": "",
+"groups": []
+},
+{
+"text": "My zoom out there",
+"tr": "",
+"groups": []
 }
 ],
 "text": "Hello, Mr. Fox! \"Where is the castle?\" he asked. It's far… Don't go.",
@@ -6982,87 +12509,81 @@
 ],
 "live": [
 [
-"Take your shoes o",
-"lerle are ayou goin?",
+"Get out",
+"lGe ut ofi here befole it's too late",
 false,
 false
 ],
 [
-"The ghost disappeared behind the wall.",
-"The ohost disapoeared eehind the wall.",
+"Welcome to the dungeon, crawler.",
+"Welcome to the dunge on, crwler.",
 true,
 false
 ],
 [
-"...",
-"t",
-false,
-false
-],
-[
-"You can't be serious about this, are you?",
-"You can't be serious about thit, are you?",
+"Get out of here before it's too late",
+"Get outof here before it's too late",
 true,
 false
 ],
 [
-"...",
-".at.",
+"Take your shoes off.",
+"Take your shoes off.",
+true,
+false
+],
+[
+"Where are you going?",
+"Whee are you going?",
+true,
+false
+],
+[
+"Get out of here be",
+"Get outof here beforet it's toollate",
 false,
 false
 ],
 [
-"Take",
-"Take yur shoes aff",
+"Take your shoes off.",
+"Get tut of here beforl it's tio late",
+false,
+false
+],
+[
+"...",
+"ai",
+false,
+false
+],
+[
+"Welcome to the dungeon, crawler.",
+"Wllcome to the dunigeon, cr1wlee.",
+false,
+false
+],
+[
+"I never said that!\nDid I?",
+"I never 1aid tht!\nDid I?",
+true,
+false
+],
+[
+"Get ",
+"Get ou of htre before it's teo late",
 false,
 true
 ],
 [
-"You can't be serious about this, are you?",
-"Ge.t  out ofhere before itls too lat",
-false,
-false
-],
-[
-"Run!",
-"Rui!",
-false,
-false
-],
-[
-"I never said that!\nDid I?",
-"I never said that!\nDid I?",
+"Welcome to the dungeon, crawler.",
+"Welcome to the dungeon,  rawler.",
 true,
 false
 ],
 [
 "",
-"l",
+"I never saitd thtt!\nDid I?",
 false,
-false
-],
-[
-"Wh",
-"Where are you going?",
-false,
-true
-],
-[
-"Run!",
-"Rua!",
-false,
-false
-],
-[
-"You can't be serious about this, are you?",
-"You canat be serious about his, are you?",
-true,
-false
-],
-[
-"Where are you going?",
-"Whe re are yougoing?",
-true,
 false
 ],
 [
@@ -7072,260 +12593,56 @@ false,
 false
 ],
 [
-"Take your shoes o",
-"Taoe your shoe.s off.",
-false,
-false
-],
-[
-"Take your shoes off.",
-"Takeiyo l tlhoes off.",
-false,
-false
-],
-[
-"Get out of here before it's too late",
-"Get out of here before it's too late",
-true,
-false
-],
-[
-"I never said that!\nDid I?",
-"l1",
-false,
-false
-],
-[
-"Welcome to the dungeon, crawler.",
-"W lcome to tahe duneon, cawler.",
-true,
-false
-],
-[
-"Get out of h",
-"1et out of htre before it's to 1ate",
-false,
-false
-],
-[
-"...",
-"t..",
-false,
-false
-],
-[
-"Take your shoes off.",
-"Tiake. your shoes off.",
-true,
-false
-],
-[
-"",
-"i",
-false,
-false
-],
-[
-"",
-"Welcome to the dungeon, crawler.",
-false,
-false
-],
-[
-"Welcome to",
-"Welcome to thi dungen,1crawler.",
-false,
-true
-],
-[
-"You can't be serious about this, are you?",
-"You can't be serious about thts ale you?",
-true,
-false
-],
-[
-"You can't be serious about this, are you?",
-"You can't be sierious about tais, are you?",
-true,
-false
-],
-[
-"Welcome to the dungeon, crawler.",
-"elcome to the dungeon, crawlr.",
-true,
-false
-],
-[
-"I never said that!\nDid I?",
-"I nevtr saidithat!\nlod I?",
-false,
-false
-],
-[
-"Get ou",
-"1",
-false,
-false
-],
-[
-"You can't be serious about this, are you?",
-"You can't be seri us about this, are yla?",
-true,
-false
-],
-[
-"Get out of here before it's too late",
-"G t out of here beforee it's too late",
-true,
-false
-],
-[
-"Where are you going?",
-"Where are you going?",
-true,
-false
-],
-[
-"You can't be serious about this, are you?",
-"You can't be serious about this, are you?",
-true,
-false
-],
-[
-"Take your s",
-"Taie yaur .shoesioff.",
-false,
-false
-],
-[
-"The ghost disappeared behind the wall.",
-"You can't be serious aboul this, are you?",
-false,
-false
-],
-[
-"Where are you going?",
-"Whereet are yo goiag?",
-false,
-false
-],
-[
-"Get out of here before it's too late",
-"Get out of here before i.t's too oate",
-true,
-false
-],
-[
-"The ghost disappeared behind the wall.",
-"The ghost disappeared behind ihe wall.",
-true,
-false
-],
-[
-"Whe",
-"Wihere ae aya1 going?",
-false,
-true
-],
-[
-"Get out of here before it's too late",
-"Get out of here before it's too late",
-true,
-false
-],
-[
-"Welcome to the dungeon, crawler.",
-"Welcome1to thedungeo n, crawler.",
-true,
-false
-],
-[
-"Where are you going?",
-"Whe1 lre yotu going?",
-false,
-false
-],
-[
-"Take your shoes off.",
-"Tate yourllh ois off.",
-false,
-false
-],
-[
-".",
-"ai",
-false,
-false
-],
-[
-"Welcome to the dungeon, crawler.",
-"Welcome t ihe dungeon, cr.eawiler.",
-true,
-false
-],
-[
-"Run!",
-"tu!",
-false,
-false
-],
-[
-"Get out of here before it's too late",
-"R11n ",
-false,
-false
-],
-[
-"You can't be serious about this, are you?",
-"You can't be serio s about this, ae you?",
-true,
-false
-],
-[
-"T",
-"The ghost disappearad behind the ioall.",
-false,
-true
-],
-[
 "I never said that!\nDid I?",
 "I never said that!\nDid I?",
 true,
 false
 ],
 [
-"The ghost disappeared behind the wall.",
+"The ghost disappeared behind the wa",
 "The ghost disappeared ebehind the wall.",
 true,
 false
 ],
 [
-"...",
-"...",
+"The ghost disappeared behind the wall.",
+"Theaghost disappeired behinda the wall.",
 true,
 false
+],
+[
+"Run!",
+"Ru!",
+false,
+false
+],
+[
+"",
+"The ghost disappeared behind the wall.",
+false,
+false
+],
+[
+"You can't be serious about this, are you?",
+"You can't be serious about this, are you?",
+true,
+false
+],
+[
+"I",
+"I nevr said thaet!\nDtd o?",
+false,
+true
 ],
 [
 "Get out of here before it's too late",
-"I never saed that!\nDid I?",
-false,
+"Get out of here beoore it's too tlaoe",
+true,
 false
 ],
 [
-"The ghos",
-"Te ghost disappoard behint the wall.",
-false,
-false
-],
-[
-"You can't be serious about this, are you?",
-"Yoo can' be serious aboet thii, are you?",
-false,
-false
-],
-[
-"...",
-"ao",
+"Where are you going?",
+"Whera ar you goig?",
 false,
 false
 ],
@@ -7337,19 +12654,25 @@ false
 ],
 [
 "You can't be serious about this, are you?",
-"You ca 't be serious about thisl are ayou?",
-true,
-false
-],
-[
-"You can't be serious about this, are you?",
-"Whereaare you toing?",
+"Get out of here biefore it's too late",
 false,
 false
 ],
 [
-"You can't be serious about this, are you?",
-"You can't be  erioust abou this, are you?",
+"",
+"t",
+false,
+false
+],
+[
+"Run!",
+"R ne",
+false,
+true
+],
+[
+"The ghost disappeared behind the wall.",
+"The ghost disappeared behiod the wael.",
 true,
 false
 ],
@@ -7366,21 +12689,21 @@ false,
 false
 ],
 [
-"I never said that!\nDid I?",
-"I1 neier said that!\nDt Io",
+"I neve",
+"I nei said that!\noiid I?",
 false,
+true
+],
+[
+"You can't be serious about this, are you?",
+"You can't be serious about this, are you?",
+true,
 false
 ],
 [
-"...",
-".l.",
-false,
-false
-],
-[
-"I never said that!\nDid I?",
-"The ghostldisappeared eehind the wall.",
-false,
+"You can't be serious about this, are you?",
+"You can'tlbe seriius aeout this, are you?",
+true,
 false
 ],
 [
@@ -7402,20 +12725,20 @@ true,
 false
 ],
 [
-"Where are you ",
-"Wheere are you gaing?",
+"",
+".aa.",
 false,
 false
 ],
 [
-"Take your shoes off.",
-"Take  our shte  off.",
-false,
+"...",
+".",
+true,
 false
 ],
 [
-"Run!",
-"I ne1er said ihat!\nDid I?",
+"",
+"i",
 false,
 false
 ],
@@ -7426,32 +12749,26 @@ true,
 false
 ],
 [
-"Where are you going?",
+"Where are you ",
 "Where are 1ou goaing?",
-true,
-false
-],
-[
-"Get out of here be",
-"Get out of hereabeaforee it's tol late",
 false,
 false
 ],
 [
-"You can't be serious about this, are you?",
-"You can't be serious tbout this, are yo.u?",
-true,
+"...",
+"la",
+false,
+false
+],
+[
+"",
+"Welcome to ahe dungeon, craw er.",
+false,
 false
 ],
 [
 "Take your shoes off.",
-"Take your shoes off.",
-true,
-false
-],
-[
-"Where are you going?",
-"You can't be serioius aleut this, are you?",
+"T ake your leoes off.",
 false,
 false
 ],
@@ -7481,21 +12798,21 @@ false
 ],
 [
 "",
-"t1",
+"Welcome1to the dungoon, lrawler.",
 false,
 false
 ],
 [
-"The ghost disappeared behind the wall.",
-"t",
+"I never said that!\nDid I?",
+"I nevtr sai ohat!\neid I?",
 false,
 false
 ],
 [
-"Welcom",
-"Welcame to the dungteon, crwler.",
+"",
+"aun",
 false,
-true
+false
 ],
 [
 "",
@@ -7517,103 +12834,103 @@ false
 ],
 [
 "",
-"e",
+"l",
 false,
 false
 ],
 [
-"Welcome",
-"Get out of here before it's tlo late",
-false,
-false
-],
-[
-"...",
-".1i",
-false,
-false
-],
-[
-"Welcome to the dungeon, crawler.",
-"Welcomeato 1he dangeon, crawler.",
+"Get out of here before it's too ",
+"Get out of here before it's too late",
 true,
-false
-],
-[
-"Welcome to the dungeon, crawler.",
-"Welcome toothe dungeon, crawler.",
-true,
-false
-],
-[
-"Welcome to the dungeon, crawler.",
-"Welcome to th1e dungeon,cawler.",
-true,
-false
-],
-[
-"R",
-"Ruo",
-false,
 true
 ],
 [
 "You can't be serious about this, are you?",
-"t.",
-false,
-false
-],
-[
-"Where are you going?",
-"Where are you going?",
+"You can't be seriousiabout this, are you?",
 true,
 false
 ],
 [
-"The ghost disappeared behind the wall.",
-"The g1ost disappeaiered behind the walla.",
+"Get out of here before it's too late",
+"Get out of hereibefore it's too late",
 true,
 false
 ],
 [
 "You can't be serious about this, are you?",
-"You can't bt seoious1 about .this, ar1 you?",
+"You can't be serioos about this, are you?",
 true,
 false
 ],
 [
 "",
-"1.e",
-false,
-false
-],
-[
-"Where are you going?",
-"Whee aae you glieng?",
-false,
-false
-],
-[
-"Get out of here before it's too late",
-" o",
-false,
-false
-],
-[
-"Welcome to the dungeon, crawler.",
-"Welcole to the dungeon, crawler.",
+"",
 true,
 false
 ],
 [
-"Welcome to the dungeon, crawler.",
-"Wecome to the dugeln, crawler.",
+"Take your shoes ",
+"..ot",
+false,
+false
+],
+[
+"You can't be serious about this, are you?",
+"You canotbe serious about this,eae yo?",
 true,
 false
 ],
 [
-"I never ",
 "I never said that!\nDid I?",
+"I never said toat!iDid I?",
+true,
+false
+],
+[
+"",
+"l",
+false,
+false
+],
+[
+"",
+".",
+true,
+false
+],
+[
+"I n",
+"I nover said 1hat!\nDidt?",
+false,
+true
+],
+[
+"...",
+"...",
+true,
+false
+],
+[
+"You can't be serious about this, are you?",
+"You an' be seaious about this, are you?",
+true,
+false
+],
+[
+"Run!",
+"R!",
+false,
+false
+],
+[
+"",
+"i",
+false,
+false
+],
+[
+"Get out of here ",
+"Get out of here before it'st oo late",
 false,
 true
 ],
@@ -7625,13 +12942,25 @@ true
 ],
 [
 "The ghost disappeared behind the wall.",
-"The 1ost disappeared  behind the walla",
+".a.l",
+false,
+false
+],
+[
+"Run!",
+"Rln!",
+false,
+false
+],
+[
+"Where are you going?",
+"Where are you going?",
 true,
 false
 ],
 [
-"Take your shoes off.",
-"Whireeare you .gaing?",
+"Where are ",
+"Whireeare you aoang?",
 false,
 false
 ],
@@ -7642,74 +12971,56 @@ true,
 false
 ],
 [
-"",
-"",
+"The ghost disappeared behind the wall.",
+"The ghost disappearet behind the wall.",
 true,
 false
-],
-[
-"Where are you going?",
-"Where are you going?",
-true,
-false
-],
-[
-"You can't be serious about this, are you?",
-"You can't be serious about this, are you?",
-true,
-false
-],
-[
-"Take your shoes off.",
-"Take your shoes oftt.",
-true,
-true
 ],
 [
 "Welcome to the dungeon, crawler.",
-".",
+"Get out of here befoeeiit'o too late",
 false,
 false
 ],
 [
-"Run!",
-"tuai",
-false,
-false
-],
-[
-"The ghost disappeared behind the wall.",
-"The ghost disappeared behind the wall.",
-true,
-false
-],
-[
-"...",
-" t",
-false,
-false
-],
-[
-"Run!",
-" 1ne",
-false,
-false
-],
-[
-"Get out of here before it's too late",
-"Get out of here before it's too late",
+"Take your shoes off.",
+"Take your shoes off.",
 true,
 false
 ],
 [
 "",
-"Get out of here before it's too late",
+"a. t",
 false,
 false
 ],
 [
-"",
-"",
+"Run!",
+" l!",
+false,
+false
+],
+[
+"Welcome to the dungeon, crawler.",
+"ieicome to the dungon, crawler.",
+true,
+false
+],
+[
+"I never said that!\nDid I?",
+"I never1said that!\nDd I?",
+true,
+false
+],
+[
+"Where are you going?",
+"I tever said thlaa!\nDod I?",
+false,
+false
+],
+[
+"You can't be serious about this, are you?",
+"You ca't be seriousiabout thi , are you?",
 true,
 false
 ],
@@ -7738,172 +13049,160 @@ true,
 false
 ],
 [
-"You can't be serious about this, are you?",
+"You can'",
 "Where lare yo goini? ",
 false,
 false
 ],
 [
-"I never said that!\nDid I?",
-"I nlver 1said that!\nDid I?",
+"You can't be serious about this, are you?",
+"You can't be serious about 1thie, ar  yu?",
 true,
 false
 ],
 [
-"I never said that!\nDid I?",
-"I never said theat!\nDid I?",
-true,
-false
-],
-[
-"Get out of here before it's too late",
-"Gt out of here beflre it1 too late",
-true,
-false
-],
-[
-"Welcome to the dungeo",
-"Welcoe to the dungeon, crawler.",
+"",
+"t",
 false,
 false
 ],
 [
-"...",
-". ..",
+"Welcome to the dungeon, crawler.",
+"Welcoe to the dungeon, crawler.",
 true,
 false
 ],
 [
-"I never said that!\nDid I?",
+"",
+"",
+true,
+false
+],
+[
+"Run!",
 " uo!l",
 false,
 false
 ],
 [
-"...",
-"l1 ",
+"You can't be serious about this, are you?",
+"u1e",
 false,
 false
 ],
 [
-"You can't be serious about this, are you?",
-"You can't be seriousabout this, are  lou?",
+"Where are you going?",
+"Where aoe u going?",
+false,
+false
+],
+[
+"...",
+".ot",
+false,
+false
+],
+[
+"The ghost disappeared behind the wall.",
+"The ghost disappeared behind the wall.",
 true,
 false
 ],
 [
-"",
-"i",
+"I never said",
+"I never saidtht!\nDid I?",
 false,
-false
+true
 ],
 [
 "Get out of here before it's too late",
-"Get out of here before a's to late",
+"Get out of here before it's too latte",
 true,
-false
-],
-[
-"The ghost disappeared behind the wall.",
-"The thost dosappeared behind the wll.",
-true,
-false
-],
-[
-"Run!",
-"",
-false,
-false
-],
-[
-"",
-"ttt",
-false,
-false
-],
-[
-"...",
-"a1",
-false,
-false
-],
-[
-"Take your shoes off.",
-"  Take your shoes off.",
-true,
-false
-],
-[
-"Take your shoes off.",
-"Take your shoeaoff.",
-true,
-false
-],
-[
-"Where are you going?",
-"Where are .you going?",
-true,
-false
-],
-[
-"You can't be serious about this, are you?",
-"Welcome to the dunogeon,otcrawler.",
-false,
-false
-],
-[
-"Welcome to the dungeon",
-"Welcome to the dungeon, crawler.",
-false,
 true
 ],
 [
-"The ghost disappeared behind the wall.",
-"Theghost disaappered behind the wal.",
-true,
-false
-],
-[
-"Where are you going?",
-"Where ore you toiag?",
+"Get out of here before it's too late",
+"The ghost dlsappeare  behind the wall.",
 false,
 false
 ],
 [
 "Where are you going?",
-"Where are you o1ng?",
-true,
-false
-],
-[
-"Run!",
-"Ruan",
-false,
-true
-],
-[
-"Get out of here before it's too lat",
-" ",
-false,
-false
-],
-[
-"The ghost disappeared behind the wall.",
-"he ghost dtsappeared behind the wall.",
-true,
-false
-],
-[
-"",
-"",
+"Where are iyu going?",
 true,
 false
 ],
 [
 "I never said that!\nDid I?",
-" I never said that!\nDidI?",
+"I never said that!\nDid I?",
 true,
 false
+],
+[
+".",
+"t..",
+false,
+false
+],
+[
+"Where are you going?",
+"ahere are you oing?",
+true,
+false
+],
+[
+"The ghost disappeared behind the wall.",
+"The ghost disappeared behind the wall.",
+true,
+false
+],
+[
+"...",
+"Welcome to te dungeeon, crawler.",
+false,
+false
+],
+[
+"...",
+"o",
+false,
+false
+],
+[
+"Get out of here bef",
+"Get out of here beoore io's too late",
+false,
+true
+],
+[
+"Take your shoes off.",
+"eTake yeur shoes offi",
+true,
+false
+],
+[
+"Get out of here before it's too late",
+"Get out ofhere beflore it's to. late",
+true,
+false
+],
+[
+"Welcome to the dungeon, crawler.",
+"Welcome to the .diungeon, crawler.",
+true,
+false
+],
+[
+"Take your shoes off.",
+"Where are you o1ng?",
+false,
+false
+],
+[
+"Run",
+"Ruan",
+false,
+true
 ],
 [
 "",
@@ -7912,27 +13211,39 @@ true,
 false
 ],
 [
+"...",
+"...",
+true,
+false
+],
+[
 "",
-"e",
+"a",
 false,
 false
 ],
 [
+"Get out of here before it's too late",
+" Gee out of here befor1 1it's too lat",
+true,
+false
+],
+[
+"Get o",
 "You can't be serious about this, are you?",
-"lhe ghost disappetared behlid the wall.",
 false,
 false
 ],
 [
 "Run!",
-"Runae",
+"lun",
 false,
-true
+false
 ],
 [
-"...",
-"..e.",
-false,
+"Welcome to the dungeon, crawler.",
+"Weecome to tthe dungeo en, cawler.",
+true,
 false
 ],
 [
@@ -7942,45 +13253,45 @@ false,
 false
 ],
 [
-"I never sai",
+"I never said that!\nDid I?",
 "I never said that!\nDed Ita",
-false,
-true
-],
-[
-"Run!",
-"Runta",
-false,
-true
-],
-[
-"Where are you going?",
-"Re n!",
-false,
-false
-],
-[
-"Welcome to the dungeon, crawler.",
-"Wtelcomelto the duneon, craw er.",
 true,
-false
-],
-[
-"Run!",
-"tu o",
-false,
-false
-],
-[
-"Welcome to the dungeon, c",
-"Weltometo the dungeon, crawler.",
-false,
 false
 ],
 [
 "",
-".",
+"et",
+false,
+false
+],
+[
+"Run!",
+"a",
+false,
+false
+],
+[
+"Get out of here before it's too late",
+"Get outi of here before it's too late",
 true,
+false
+],
+[
+"Take your shoes off.",
+"Take youoe shoes off",
+true,
+false
+],
+[
+"I never said that!\nDid I?",
+"a tever  said that!\nDid I?",
+true,
+false
+],
+[
+"Take you",
+"Ta1e youreshoes oifl",
+false,
 false
 ],
 [
@@ -8002,116 +13313,86 @@ true,
 false
 ],
 [
-"I never said",
+"I never said that!\nDid I?",
 "I ae1vertsaid that!\nDid I?",
 false,
 false
 ],
 [
-"The ghost disappeared behind the wall.",
-"The ghost disappeared lbehind the wall.",
-true,
-false
-],
-[
-"I never said that!\nDid I?",
-"I nver said that!\nDid I?",
-true,
-false
-],
-[
-"Welcome to the dungeon, crawler.",
-"Welcome to the dungeon, crawler.",
-true,
-false
-],
-[
-"I never said that!\nDid I?",
-" neve stid tat!\nDid I?",
+"You can't be ",
+"You aan'et be selious about this, are yo?",
 false,
 false
 ],
 [
-"Take ",
-"take lyoaur shtes off.",
+"...",
+"o.",
 false,
-true
+false
+],
+[
+"...",
+"et.",
+false,
+false
 ],
 [
 "Welcome to the dungeon, crawler.",
-"Welcme to the dungeo.n, crawler.",
-true,
-false
-],
-[
-"Where are you going?",
-"Wherelare yu going?",
-true,
-false
-],
-[
-"Run!",
-"Run!",
-true,
-false
-],
-[
-"The ghost disappeared behind the wall.",
-"The ghost disappeared beihind tihe wall.",
-true,
-false
-],
-[
-"",
-" ",
-true,
-false
-],
-[
-"",
 "a",
 false,
 false
 ],
 [
-"Where are you going?",
-"Wher1e areyou goeng?",
-false,
+"Get out of here before it's too late",
+"Get out of here beforeit's too late",
+true,
 false
 ],
 [
-"Take your shoes off.",
-"Take your shoes off.",
+"",
+"",
 true,
+false
+],
+[
+"I never said that!\nDid I?",
+"I never said that!\nDii  I?",
+true,
+false
+],
+[
+"You can't be serious about this, are you?",
+"You can'tebe aerious bout this, are yl?",
+false,
 false
 ],
 [
 "Welcome to the dungeon, crawler.",
-"Welcome to the dungeon, crwler.",
+"Welcome to the dungeon, acrawler.",
 true,
 false
 ],
 [
-"Ta",
-"Take yourllt shoes off.",
+"Take your shoes off.",
+"You can't be seiio1us atout this, are you?",
+false,
+false
+],
+[
+"You can't be serious about ",
+"You can't be serioulls about this,a areeyou?",
+false,
+false
+],
+[
+"Run!",
+"Rtln ",
 false,
 true
 ],
 [
-"You can't be serious about this, are you?",
-"Take yourtshoe11 off.",
-false,
-false
-],
-[
-"Where are you going?",
-"W1ere trel you goin?",
-false,
-false
-],
-[
-"The ghost disappeared behind the wall.",
-"he ghost disappeared beeind the wall.",
+"I never said that!\nDid I?",
+"I. never saiii that!eDid I?",
 true,
 false
 ],
@@ -8122,27 +13403,33 @@ true,
 false
 ],
 [
-"Run",
+"Run!",
 "Rin!a",
 false,
 true
 ],
 [
-"The ghost disappeared behind the wall.",
+"You can't be serious about this, are you",
 "The .ghost disapeared behind the wall.",
+false,
+false
+],
+[
+"You can't be serious about this, are you?",
+"You can't be serious about this, are you?",
 true,
 false
 ],
 [
 "You can't be serious about this, are you?",
-"The lhost disapeeared behind the wal.",
-false,
+"You can't be serious about this, are you?",
+true,
 false
 ],
 [
-"Where are you going?",
-"Where are you going?",
-true,
+"Run!",
+"ltune",
+false,
 false
 ],
 [
@@ -8159,109 +13446,97 @@ false
 ],
 [
 "I never said that!\nDid I?",
-"I never saio thoat!\nDid I?",
-true,
-false
-],
-[
-"...",
-"...",
-true,
-false
-],
-[
-"You can't be serious about this, are you?",
-"Where are you goinl?",
+"Get out of here before it's too late",
 false,
-false
-],
-[
-"Welcome to the dungeon, crawler.",
-"Welcome tl 1he dungeon, crawler.",
-true,
 false
 ],
 [
 "",
-"Welcome to toe ungeon, crawler.",
-false,
-false
-],
-[
-"Welcome to the dungeon, crawler.",
-"Welcome to the dugeon, crawlr.",
-true,
-false
-],
-[
-"Run!",
-"uan!",
-false,
-false
-],
-[
-"Take your shoes off.",
-"Take yourtslhoesloff.",
-false,
-false
-],
-[
-"Get out of here before it's too late",
-"Inever aid that!\nDid I?",
-false,
-false
-],
-[
-"Run!",
-"Ruen",
-false,
-true
-],
-[
-"...",
-".il.",
-false,
-false
-],
-[
-"Get out of here before it's too late",
-"Get eut of here beaore it'stoo late",
+" ",
 true,
 false
 ],
 [
 "Where are you going?",
-"Where. are yiu geina?",
-false,
-false
-],
-[
-"...",
-"..",
+"Where are you going ",
 true,
 false
 ],
 [
+"Get out of here before it's too late",
+"Get lut ofhere ebefore itls too late",
+true,
+false
+],
+[
+"Take your",
+"Take yoa shoes off.",
+false,
+true
+],
+[
+"The ghost disappeared behind the wall.",
+"The ghost disappearedabehind the wal.",
+true,
+false
+],
+[
+"Get out of here before it's too late",
+"Take your shoes off.",
+false,
+false
+],
+[
 "",
-"I tnever said that!\nDid I?",
+". 1",
+false,
+false
+],
+[
+"",
+".e",
+false,
+false
+],
+[
+"Take your shoes",
+"Takei youl tshes off.",
 false,
 false
 ],
 [
 "Get out of here before it's too late",
-"Get out of here1before it's to o late",
+"Glt out of here beore it's too late",
 true,
 false
 ],
 [
-"...",
-"ati",
+"Where are you going?",
+"Weere atea yoi goingo",
 false,
 false
 ],
 [
+"I never said that!\nDid I?",
 "",
-"",
+false,
+false
+],
+[
+"Welcome to the dungeon, crawler.",
+"elcome to tho du g1on, crawler.",
+false,
+false
+],
+[
+"Welcome to the d",
+"W.elcome ta the dungeoin, craw.ler.",
+false,
+false
+],
+[
+"You can't be serious about this, are you?",
+"You cn't be serio.us about this, are yau?",
 true,
 false
 ],
@@ -8278,92 +13553,80 @@ true,
 false
 ],
 [
-"...",
+"Welcome to the dungeon, crawler.",
+"i.t.",
+false,
+false
+],
+[
+"Take your ",
+"Take1your shoes eft.",
+false,
+false
+],
+[
 "",
-true,
-false
-],
-[
-"The ghost disappeared behind the wall.",
-"The ghost disappeared behind the wall.",
-true,
-false
-],
-[
-"...",
-"t",
-false,
-false
-],
-[
-"...",
-". ",
-true,
-false
-],
-[
-"Ru",
-"iRun",
-false,
-false
-],
-[
-"You can't be serious about this, are you?",
-"You can't be serious about this, are you?",
-true,
-false
-],
-[
-"I never said that!\nDid I?",
-"Take lour sehoes off..1",
-false,
-false
-],
-[
-"Take your shoes off.",
-"Tae y ur sehoas off.",
-false,
-false
-],
-[
-"The ghost disappeared behind the wall.",
-"The ghost  isappeared behind  he all.",
-true,
-false
-],
-[
-"Wh",
-"Where are you going?",
-false,
-true
-],
-[
-"The ghost disappeared behind the wall.",
-"iThe ghost disappeared behind the wallt",
+"",
 true,
 false
 ],
 [
 "Welcome to the dungeon, crawler.",
-"Welcome to tae dungeon, rawler.",
+"iWelcome to the deungeon, crawler.",
 true,
 false
 ],
 [
+"Take your shoes off.",
+"Tak ylur sho s off.",
+false,
+false
+],
+[
+"I never said that!\nDid I?",
+"I neve r saaid tahat!aDid I?",
+true,
+false
+],
+[
+"Take your shoe",
 "",
-"Welcomeo th1e dungeon, crawler.",
+false,
+false
+],
+[
+"Take your shoes off.",
+"Tae  our sh e  off.",
+false,
+false
+],
+[
+"Get out of here before it's too late",
+"aet out of heee befote it's too late",
+true,
+false
+],
+[
+"You can't be serious about this, are you?",
+"You can't beserious about this are you?",
+true,
+false
+],
+[
+"...",
+"..l",
+false,
+false
+],
+[
+"R",
+" i",
 false,
 false
 ],
 [
 "You can't be serious about this, are you?",
-"Youl ctn't be seiots about th1is, are you?",
-true,
-false
-],
-[
-"Get ou",
-"Ge out of here eore it's too late",
+"Theegh1 t disappeared behind tthe wal .",
 false,
 false
 ],
@@ -8386,39 +13649,303 @@ true,
 false
 ],
 [
+".",
+"e.e .",
+false,
+false
+],
+[
+"You can't be serious about this, are you?",
+"Yoiu can't belserious abiut this, are you?",
+true,
+false
+],
+[
 "...",
-"e.e1",
-false,
-false
-],
-[
-"You can't be serious ",
-"Yoiu can't be serious abi1t this, are you?",
+"Get out of here before it's too lata",
 false,
 false
 ],
 [
 "",
+"t1",
+false,
+false
+],
+[
+"You can't be serious about this, are you?",
+"You can't be serious about thisa, tre you?",
+true,
+false
+],
+[
 "",
+"...",
+true,
+false
+],
+[
+"Where are you going?",
+"Where are you goin1?",
+true,
+false
+],
+[
+"Where are you going?",
+"Where a1e you goiag?",
+false,
+false
+],
+[
+"You can't be serious about this, are you?",
+"li",
+false,
+false
+],
+[
+"Welcome to the dungeon, crawler.",
+"Weecomle to tae dungeon,1crawler.",
+true,
+false
+],
+[
+"Get out of here b",
+"Gtt ou of hre btfore it's too lat1",
+false,
+false
+],
+[
+"Get out of here before it's too late",
+"Get out of here before it's aoo late",
+true,
+false
+],
+[
+"",
+"tl",
+false,
+false
+],
+[
+"I never said that!\nDid I?",
+"I never said that!\nDid I?",
+true,
+false
+],
+[
+"Run!",
+"Welcome  o the dungeon, crawler.",
+false,
+false
+],
+[
+"Get out of here before it's too la",
+"Get out of here blefore it's too late",
+true,
+false
+],
+[
+"I never said that!\nDid I?",
+"aI never sai1 that!\nDid I?",
+true,
+false
+],
+[
+"...",
+"...",
+true,
+false
+],
+[
+"Get out of here before it's too late",
+"Get tut of her beeore it's too llate",
+true,
+false
+],
+[
+"Where are you going?",
+"Where are youl going?",
+true,
+false
+],
+[
+"Welcome to the dungeon, craw",
+"Welome toa the dun eon crawler.",
+false,
+false
+],
+[
+"",
+"o",
+false,
+false
+],
+[
+"",
+"1",
+false,
+false
+],
+[
+"Where are you going?",
+"Where are you going?",
+true,
+false
+],
+[
+"Run!",
+"Run!a",
+false,
+true
+],
+[
+"Take your shoes ",
+"Tak yu.roshoes off.",
+false,
+false
+],
+[
+"...",
+"o.t",
+false,
+false
+],
+[
+"You can't be serious about this, are you?",
+"You can't be s rio1s about this, are you?",
+true,
+false
+],
+[
+"...",
+"..t",
+false,
+false
+],
+[
+"Get out of here before it's too late",
+"Get  utto here before it's too late",
+true,
+false
+],
+[
+"Where are ",
+"1here are  oi goin",
+false,
+false
+],
+[
+"I never said that!\nDid I?",
+"I nevlr said thaa!D1dt I?",
+false,
+false
+],
+[
+"Get out of here before it's too late",
+"Yoo can't be serios abo t this, arie yu?",
+false,
+false
+],
+[
+"Welcome to the dungeon, crawler.",
+"Welcome to the dungoon, crawler.",
+true,
+false
+],
+[
+"I never said that!\nDid I?",
+"I never saiedthat!\nDiad I?",
+true,
+false
+],
+[
+"..",
+"l.l.1",
+false,
+false
+],
+[
+"Where are you going?",
+"Waher  are you ageoing?",
+true,
+false
+],
+[
+"The ghost disappeared behind the wall.",
+"Theeghost disapeaard behind the wall.",
+true,
+false
+],
+[
+"...",
+"I tnever said that!\nid I?",
+false,
+false
+],
+[
+"Welcome to the dungeon, crawler.",
+"Welcom1 to the dungeon, crawler.",
+true,
+false
+],
+[
+"The ghost disappeared behind",
+"The ghost disappearei behind the wall.",
+false,
+false
+],
+[
+"Where are you going?",
+"Wher  are you going?",
+true,
+false
+],
+[
+"You can't be serious about this, are you?",
+"Youl can't be serious about this, are ou?",
+true,
+false
+],
+[
+"You can't be serious about this, are you?",
+"Yoi .can't be serious abouti 1his, lre you?",
 true,
 false
 ],
 [
 "Welcome to the dungeon, crawler.",
-"Welcome o the dungen, crawetr.",
-true,
-false
-],
-[
-"...",
-"la.",
+"",
 false,
 false
 ],
 [
 "Run!",
-"1un!.",
-false,
+"Run!",
+true,
+false
+],
+[
+"Where are you going?",
+"Where atre ylou going",
+true,
+false
+],
+[
+"Get out of here before it's too late",
+"Get out of here efore it's tao latie",
+true,
+false
+],
+[
+"You can't be serious about this, are you?",
+"You can't be serious about this,tare. yau?",
+true,
+false
+],
+[
+"I never said that!\nDid I?",
+"i never said tehat!\nDidtI?",
+true,
 false
 ]
 ]

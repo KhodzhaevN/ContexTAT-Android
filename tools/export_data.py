@@ -17,11 +17,18 @@ tests = os.path.join(here, "app", "src", "test", "resources")
 from contextat import phrasal, srs, textpick, translate  # noqa: E402
 
 with open(os.path.join(assets, "phrasals.tsv"), "w", encoding="utf-8", newline="\n") as f:
-    # глагол целиком · разделяемый · формы глагола · значения: перевод|корни|соседи, через «;;»
+    # наборы слов для правил поиска: «@имя · слова»; правила — phrasal._match и _is_noun
+    for name in ("GAP_STOP", "PLACE", "NOUN_START", "NOT_OBJECT", "BEFORE_NOUN", "BEFORE_BACK"):
+        f.write(f"@{name}\t" + " ".join(sorted(getattr(phrasal, name if name != "NOT_OBJECT" else "_NOT_OBJECT"))) + "\n")
+    # глагол целиком · признаки · формы глагола · значения: перевод|корни|соседи, через «;;»
+    # признаки: s — разделяемый, a — «at» после него значит направление, t — «to» перед дополнением,
+    # o — после него нет дополнения, n — после него не бывает the/my…
     for key, ru in phrasal.PHRASALS.items():
         forms = " ".join(sorted(phrasal._forms(key.split()[0])))
         senses = ";;".join("|".join(s) for s in phrasal._senses(key))
-        f.write("\t".join((key, "1" if ru.startswith("*") else "0", forms, senses)) + "\n")
+        flags = "".join(c for c, yes in (("s", ru.startswith("*")), ("a", key in phrasal.LITERAL_AT), ("t", key in phrasal.TO_NOUN),
+                                         ("o", key in phrasal.NO_OBJECT), ("n", key in phrasal.NO_NOUN)) if yes)
+        f.write("\t".join((key, flags or "-", forms, senses)) + "\n")
 
 from wordfreq import top_n_list, zipf_frequency  # noqa: E402
 
@@ -49,6 +56,14 @@ lines = ["He gave up smoking.", "Give up now!", "The plane took off at noon.", "
          "We ran out of food.", "I look forward to it.", "She looked up at the sky.", "Turn it down, please.", "Come on!", "They broke up last year",
          "He ran into the old castle.", "Wake up early.", "don't put up with this", "Get out of here!", "The bomb went off."]
 trs = {"The plane took off at noon.": "Самолёт взлетел в полдень.", "Take your shoes off.": "Снимите обувь.", "He gave up smoking.": "Он бросил курить."}
+# те же правила на глаголах из всего словаря: рядом, с дополнением, перед местом, существительным и «to»
+shapes = ["He {f} {r}.", "They {f} {r} the old gate.", "Don't {v} it {r}!", "She {f} the box {r} the table.", "It was a {v} {r}.",
+          "Make me {v} {r} now.", "I {f} him {r}, {f} {r} again.", "We {f} {r} to see him.", "You {f} her {r} yesterday", "My {v} {r} there"]
+keys = sorted(phrasal.PHRASALS)
+for i in range(420):
+    key = keys[i * 2 % len(keys)]
+    v, rest = key.split(" ", 1)
+    lines.append(shapes[i % len(shapes)].format(v=v, r=rest, f=rng.choice(sorted(phrasal._forms(v)))))
 ph = [{"text": t, "tr": trs.get(t, ""), "groups": [[k, idx, phrasal.sense(t, idx[0], trs.get(t, "")), phrasal.ordered(t, idx[0], trs.get(t, ""))]
                                                    for k, idx in phrasal.groups(t)]} for t in lines]
 text = "Hello, Mr. Fox! \"Where is the castle?\" he asked. It's far… Don't go."
