@@ -16,7 +16,7 @@ class ConsentActivity : ComponentActivity() {
         val data = r.data
         if (r.resultCode == Activity.RESULT_OK && data != null)
             ContextCompat.startForegroundService(this, Intent(this, BubbleService::class.java).setAction(BubbleService.START)
-                .putExtra("code", r.resultCode).putExtra("data", data).putExtra("grab", intent.getBooleanExtra("grab", false)))
+                .putExtra("code", r.resultCode).putExtra("data", data).putExtra("then", intent.getStringExtra("then")))
         finish()
     }
 

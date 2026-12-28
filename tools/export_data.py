@@ -54,5 +54,24 @@ ph = [{"text": t, "tr": trs.get(t, ""), "groups": [[k, idx, phrasal.sense(t, idx
 text = "Hello, Mr. Fox! \"Where is the castle?\" he asked. It's far… Don't go."
 sent = [[i, *textpick.sentence_of_token(text, i)] for i in range(12)]
 norm = [[s, textpick.normalize(s)] for s in ("Castles", "don't", "give up", "co-op!", "Éclair", "  Two  words ", "It’s", "42 cats")]
+# живые субтитры: та же фраза с шумом распознавания или уже другая, печатается ли текст
+phrases = ["The ghost disappeared behind the wall.", "Where are you going?", "I never said that!\nDid I?", "Welcome to the dungeon, crawler.", "Run!", "",
+           "You can't be serious about this, are you?", "Get out of here before it's too late", "...", "Take your shoes off."]
+live = []
+for i in range(240):
+    a = rng.choice(phrases)
+    b = list(rng.choice(phrases) if i % 6 == 0 else a)
+    for _ in range(rng.randint(0, 5)):
+        if b and rng.random() < 0.5:
+            b[rng.randrange(len(b))] = rng.choice("ilo1 aet")
+        elif b and rng.random() < 0.5:
+            del b[rng.randrange(len(b))]
+        else:
+            b.insert(rng.randint(0, len(b)), rng.choice("il1 aet."))
+    b = "".join(b)
+    if i % 5 == 0:
+        a = a[:rng.randint(0, len(a))]
+    live.append([a, b, textpick.same_text(a, b), textpick.is_growing(a, b)])
+
 with open(os.path.join(tests, "core_cases.json"), "w", encoding="utf-8", newline="\n") as f:
-    json.dump({"srs": cards, "phrasal": ph, "text": text, "sentences": sent, "normalize": norm}, f, ensure_ascii=False, indent=0)
+    json.dump({"srs": cards, "phrasal": ph, "text": text, "sentences": sent, "normalize": norm, "live": live}, f, ensure_ascii=False, indent=0)

@@ -117,8 +117,12 @@ private fun BubbleCard() {
             Text("Кнопка перевода", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(horizontal = 14.dp).weight(1f))
             Switch(checked = on, onCheckedChange = { toggle(it) })
         }
-        Text(if (on) "Откройте игру или программу и нажмите на кнопку: экран замрёт, любого слова можно коснуться. Чтобы убрать кнопку, перетащите её вниз."
-            else "Плавает поверх игр, книг и видео. Нажали — экран замер, коснулись слова — увидели перевод в этой фразе.",
+        if (on) Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            How("Нажмите", "экран замрёт, любого слова можно коснуться")
+            How("Удерживайте", "живые субтитры: обвели место — перевод идёт сам")
+            How("Перетащите вниз", "кнопка уберётся")
+            if (BubbleService.subtitles) Text("Живые субтитры сейчас включены", style = MaterialTheme.typography.bodyMedium, color = C.good)
+        } else Text("Плавает поверх игр, книг и видео: перевод любого слова на экране и живые субтитры.",
             style = MaterialTheme.typography.bodyMedium, color = C.muted, modifier = Modifier.padding(top = 12.dp))
     }
     if (why) AlertDialog(onDismissRequest = { why = false }, containerColor = C.panel,
@@ -126,6 +130,12 @@ private fun BubbleCard() {
         text = { Text("Android откроет настройки. Найдите ContexTAT, включите переключатель и вернитесь назад.", style = MaterialTheme.typography.bodyLarge) },
         confirmButton = { TextButton(onClick = { why = false; overlay.launch(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:${c.packageName}"))) }) { Text("Открыть настройки") } },
         dismissButton = { TextButton(onClick = { why = false }) { Text("Не сейчас") } })
+}
+
+@Composable
+private fun How(what: String, then: String) = Column {
+    Text(what, style = MaterialTheme.typography.bodyMedium, color = C.text)
+    Text(then, style = MaterialTheme.typography.bodyMedium, color = C.muted)
 }
 
 /** Вышла новая сборка на GitHub. */

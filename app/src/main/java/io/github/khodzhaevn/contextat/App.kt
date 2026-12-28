@@ -53,6 +53,12 @@ class App : Application() {
             context = info.context, contextTr = info.contextTr, source = source)
         else store.add(info.word, info.base, info.short(), info.ipa, info.pos, info.definition, info.context, info.contextTr, source, info.audioUrl)
 
+    /** Фраза целиком — как на компьютере, с частью речи «фраза». */
+    fun savePhrase(text: String, translation: String, source: String = "Телефон"): Boolean {
+        val t = text.replace(Regex("\\s+"), " ").trim(); val tr = translation.replace(Regex("\\s+"), " ").trim()
+        return store.add(t, translation = tr, pos = "фраза", context = t, contextTr = tr, source = source)
+    }
+
     companion object {
         const val CH_BUBBLE = "bubble"; const val CH_REMIND = "remind"
         val LEVELS = listOf("A1", "A2", "B1", "B2", "C1", "C2")

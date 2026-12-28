@@ -44,7 +44,7 @@ class WordsOverlay(c: Context, private val shot: Bitmap, blocks: List<ScreenBloc
     init {
         setWillNotDraw(false)
         isFocusableInTouchMode = true
-        val app = c.app; val have = app.store.norms(); val my = io.github.khodzhaevn.contextat.App.LEVELS.indexOf(app.prefs.level)
+        val app = c.app; val have = app.store.norms()
         for (b in blocks) {
             // какие слова экрана — части фразового глагола: номера слов в тексте абзаца
             val starts = TextPick.WORD.findAll(b.text).map { it.range.first }.toList()
@@ -56,11 +56,7 @@ class WordsOverlay(c: Context, private val shot: Bitmap, blocks: List<ScreenBloc
                 if (TextPick.normalize(g.key) !in have) for (p in parts) marks += Mark(around(p.box), 0x59C89CF4)
             }
             for (w in b.words) {
-                if (w in phrasals || w.clean.length < 4) continue
-                val lv = app.level(w.clean)
-                // имена и опечатки распознавания не подсвечиваем: с большой буквы внутри фразы, без известного уровня
-                val name = w.clean[0].isUpperCase() && w.offset > 0 && !b.text.substring(0, w.offset).trimEnd().let { it.isEmpty() || it.last() in ".!?…" }
-                if (io.github.khodzhaevn.contextat.App.LEVELS.indexOf(lv) > my && lv != "C2" && !name && TextPick.normalize(w.clean) !in have) marks += Mark(around(w.box), 0x4D7CB7F0)
+                if (w !in phrasals && app.hard(w.clean, b.text, w.offset, have)) marks += Mark(around(w.box), 0x4D7CB7F0)
             }
         }
         setOnApplyWindowInsetsListener { _, i ->
@@ -117,7 +113,7 @@ class WordsOverlay(c: Context, private val shot: Bitmap, blocks: List<ScreenBloc
         load = scope.launch { v.load(w.sentence) }
     }
 
-    override fun onAttachedToWindow() { super.onAttachedToWindow(); requestFocus(); alpha = 0f; animate().alpha(1f).setDuration(120).start() }
+    override fun onAttachedToWindow() { super.onAttachedToWindow(); requestFocus(); onBack { if (card != null) hideCard() else close() }; alpha = 0f; animate().alpha(1f).setDuration(120).start() }
     override fun onDetachedFromWindow() { super.onDetachedFromWindow(); load?.cancel() }
 }
 

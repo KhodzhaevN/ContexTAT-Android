@@ -1,5 +1,6 @@
 package io.github.khodzhaevn.contextat
 
+import io.github.khodzhaevn.contextat.core.LiveText
 import io.github.khodzhaevn.contextat.core.Phrasals
 import io.github.khodzhaevn.contextat.core.Progress
 import io.github.khodzhaevn.contextat.core.Srs
@@ -64,5 +65,12 @@ class SameAsPcTest {
             assertEquals(w.getString(1) to w.getString(2), TextPick.sentenceOf(core.getString("text"), w.getInt(0))) }
         val n = core.getJSONArray("normalize")
         for (i in 0 until n.length()) assertEquals(n.getJSONArray(i).getString(1), TextPick.normalize(n.getJSONArray(i).getString(0)))
+    }
+
+    @Test fun liveSubtitlesCompare() {
+        val a = core.getJSONArray("live")
+        for (i in 0 until a.length()) { val c = a.getJSONArray(i); val x = c.getString(0); val y = c.getString(1)
+            assertEquals("та же? «$x» — «$y»", c.getBoolean(2), LiveText.same(x, y)); assertEquals("печатается? «$x» — «$y»", c.getBoolean(3), LiveText.growing(x, y)) }
+        assertTrue(a.length() > 200)
     }
 }

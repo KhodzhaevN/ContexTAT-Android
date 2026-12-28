@@ -40,6 +40,10 @@ fun SettingsScreen() {
             SwitchRow("Произносить слово", "в карточке и в повторении", p.autoSpeak) { p.autoSpeak = it }
         }
         Panel(pad = 0.dp) {
+            Pick("Живые субтитры", "размер текста на панели; применится при следующем включении", listOf("Мелкий" to 15, "Обычный" to 17, "Крупный" to 20, "Огромный" to 24), p.liveSize) { p.liveSize = it }
+            SwitchRow("Сначала без перевода", "перевод фразы открывается касанием — так запоминается лучше", p.liveTrain) { p.liveTrain = it }
+        }
+        Panel(pad = 0.dp) {
             Pick("Новых слов в день", "сколько новых карточек давать в повторении", listOf(5, 10, 20, 30, 50).map { "$it" to it }, p.dailyNew) { p.dailyNew = it }
             SwitchRow("Напоминать о повторении", "раз в день, если карточки ждут, а вы ещё не повторяли", p.remind) { p.remind = it; Reminder.schedule(c) }
             if (p.remind) Pick("", "", listOf(9, 13, 17, 19, 21).map { "$it:00" to it }, p.remindHour) { p.remindHour = it; Reminder.schedule(c) }

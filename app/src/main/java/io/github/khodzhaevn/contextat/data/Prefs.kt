@@ -42,4 +42,13 @@ class Prefs(context: Context) {
 
     var bubbleX by int("bubble_x", -1)
     var bubbleY by int("bubble_y", -1)
+
+    // живые субтитры: область и место панели — свои для книжного и альбомного положения
+    var zonePort by str("zone_port", "")
+    var zoneLand by str("zone_land", "")
+    var panelPort by str("panel_port", "")
+    var panelLand by str("panel_land", "")
+    var liveTrain by bool("live_train", false)    // перевод скрыт, пока его не откроют
+    var liveSize by int("live_size", 17)
+    var tips by int("tips", 0)                    // сколько раз показали подсказку про кнопку
 }
