@@ -31,6 +31,7 @@ import io.github.khodzhaevn.contextat.ui.SettingsScreen
 import io.github.khodzhaevn.contextat.ui.SyncScreen
 import io.github.khodzhaevn.contextat.ui.TodayScreen
 import io.github.khodzhaevn.contextat.ui.WordsScreen
+import io.github.khodzhaevn.contextat.update.Updater
 
 class MainActivity : ComponentActivity() {
     private var page by mutableIntStateOf(0)
@@ -67,6 +68,7 @@ class MainActivity : ComponentActivity() {
 
     private fun open(i: Intent?) {
         if (i?.getBooleanExtra("review", false) == true) reviewing = true
+        if (i?.getBooleanExtra("update", false) == true) { page = 0; reviewing = false; Updater.installNow(this) }     // из уведомления «готов к установке»
         i?.data?.toString()?.let { pair(it) }
     }
 

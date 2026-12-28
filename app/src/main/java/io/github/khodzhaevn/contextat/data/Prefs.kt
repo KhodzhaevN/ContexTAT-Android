@@ -43,6 +43,14 @@ class Prefs(context: Context) {
     var bubbleX by int("bubble_x", -1)
     var bubbleY by int("bubble_y", -1)
 
+    // обновление приложения
+    var autoUpdate by bool("auto_update", true)
+    var updateAt by long("update_at")             // когда последний раз спрашивали GitHub
+    var updateKnown by str("update_known", "")    // самая новая версия, о которой знаем
+    var updateTried by str("update_tried", "")    // какую версию и когда пробовали поставить сами
+    var updateTriedAt by long("update_tried_at")
+    var updateAsked by str("update_asked", "")    // о какой версии уже напомнили
+
     // живые субтитры: область и место панели — свои для книжного и альбомного положения
     var zonePort by str("zone_port", "")
     var zoneLand by str("zone_land", "")

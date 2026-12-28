@@ -49,6 +49,7 @@ fun SettingsScreen() {
             if (p.remind) Pick("", "", listOf(9, 13, 17, 19, 21).map { "$it:00" to it }, p.remindHour) { p.remindHour = it; Reminder.schedule(c) }
         }
         Offline()
+        UpdateSettings()
         Text("ContexTAT ${BuildConfig.VERSION_NAME}. Снимки экрана не сохраняются и никуда не отправляются: текст распознаётся на телефоне. В переводчик уходят только слово и фраза.",
             style = MaterialTheme.typography.bodySmall, color = C.dim, modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp))
     }

@@ -42,7 +42,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
-import io.github.khodzhaevn.contextat.BuildConfig
 import io.github.khodzhaevn.contextat.R
 import io.github.khodzhaevn.contextat.app
 import io.github.khodzhaevn.contextat.capture.BubbleService
@@ -51,8 +50,6 @@ import io.github.khodzhaevn.contextat.days
 import io.github.khodzhaevn.contextat.plural
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import org.json.JSONObject
-import java.net.URL
 
 @Composable
 fun TodayScreen(onReview: () -> Unit, onSync: () -> Unit) {
@@ -88,7 +85,7 @@ fun TodayScreen(onReview: () -> Unit, onSync: () -> Unit) {
             Text(if (app.sync.busy) "Обмениваюсь с компьютером" else if (bad) "Обмен с компьютером не прошёл" else "Словарь общий с компьютером, ${ago(maxOf(app.prefs.cloudAt, app.prefs.pcAt))}",
                 style = MaterialTheme.typography.bodyMedium, color = C.muted)
         }
-        NewVersion()
+        UpdateCard()
     }
 }
 
@@ -137,23 +134,3 @@ private fun How(what: String, then: String) = Column {
     Text(what, style = MaterialTheme.typography.bodyMedium, color = C.text)
     Text(then, style = MaterialTheme.typography.bodyMedium, color = C.muted)
 }
-
-/** Вышла новая сборка на GitHub. */
-@Composable
-private fun NewVersion() {
-    val c = LocalContext.current
-    var tag by remember { mutableStateOf("") }
-    LaunchedEffect(Unit) {
-        val t = withContext(Dispatchers.IO) { try { (URL("https://api.github.com/repos/$REPO/releases/latest").openConnection().apply { connectTimeout = 5000; readTimeout = 5000 })
-            .getInputStream().bufferedReader().use { JSONObject(it.readText()).optString("tag_name") } } catch (_: Exception) { "" } }
-        fun n(v: String) = v.removePrefix("v").split('.').map { it.toIntOrNull() ?: 0 }.let { p -> p.getOrElse(0) { 0 } * 1_000_000L + p.getOrElse(1) { 0 } * 10_000L + p.getOrElse(2) { 0 } }
-        if (t.isNotEmpty() && n(t) > n(BuildConfig.VERSION_NAME) && !BuildConfig.VERSION_NAME.endsWith(".0")) tag = t
-    }
-    if (tag.isNotEmpty()) Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp)).background(C.card)
-        .clickable { c.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/$REPO/releases/latest"))) }.heightIn(min = 56.dp).padding(horizontal = 20.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text("Вышла версия ${tag.removePrefix("v")}", style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-        Text("Скачать", style = MaterialTheme.typography.labelLarge, color = C.accent)
-    }
-}
-
-private const val REPO = "KhodzhaevN/ContexTAT-Android"

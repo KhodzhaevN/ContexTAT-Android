@@ -1,5 +1,6 @@
 package io.github.khodzhaevn.contextat
 
+import android.app.Activity
 import android.app.AlarmManager
 import android.app.Application
 import android.app.NotificationChannel
@@ -8,6 +9,7 @@ import android.app.PendingIntent
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import android.os.Bundle
 import android.speech.tts.TextToSpeech
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
@@ -18,6 +20,7 @@ import io.github.khodzhaevn.contextat.data.Store
 import io.github.khodzhaevn.contextat.data.Translator
 import io.github.khodzhaevn.contextat.data.WordInfo
 import io.github.khodzhaevn.contextat.sync.SyncHub
+import io.github.khodzhaevn.contextat.update.Updater
 import java.util.Calendar
 import java.util.Locale
 
@@ -36,8 +39,21 @@ class App : Application() {
         val nm = getSystemService(NotificationManager::class.java)
         nm.createNotificationChannel(NotificationChannel(CH_BUBBLE, "Кнопка перевода", NotificationManager.IMPORTANCE_LOW).apply { setShowBadge(false) })
         nm.createNotificationChannel(NotificationChannel(CH_REMIND, "Напоминание о повторении", NotificationManager.IMPORTANCE_DEFAULT))
+        nm.createNotificationChannel(NotificationChannel(CH_UPDATE, "Обновления", NotificationManager.IMPORTANCE_LOW).apply { setShowBadge(false) })
         sync                     // начинает следить за правками словаря
         Reminder.schedule(this)
+        Updater.schedule(this)
+        // обновление ставится, только когда на экране нет ни одного нашего окна
+        registerActivityLifecycleCallbacks(object : ActivityLifecycleCallbacks {
+            private var n = 0
+            override fun onActivityStarted(a: Activity) { if (n++ == 0) Updater.opened(a) }
+            override fun onActivityStopped(a: Activity) { if (--n == 0) Updater.left(a) }
+            override fun onActivityCreated(a: Activity, s: Bundle?) {}
+            override fun onActivityResumed(a: Activity) = Updater.refresh(a)
+            override fun onActivityPaused(a: Activity) {}
+            override fun onActivitySaveInstanceState(a: Activity, s: Bundle) {}
+            override fun onActivityDestroyed(a: Activity) {}
+        })
     }
 
     /** Уровень слова A1…C2; "" — неизвестно (имя, опечатка). */
@@ -60,7 +76,7 @@ class App : Application() {
     }
 
     companion object {
-        const val CH_BUBBLE = "bubble"; const val CH_REMIND = "remind"
+        const val CH_BUBBLE = "bubble"; const val CH_REMIND = "remind"; const val CH_UPDATE = "update"
         val LEVELS = listOf("A1", "A2", "B1", "B2", "C1", "C2")
     }
 }
@@ -85,6 +101,7 @@ class Speaker(c: Context) {
 class Reminder : BroadcastReceiver() {
     override fun onReceive(c: Context, i: Intent) {
         val app = c.app
+        if (i.action == Intent.ACTION_MY_PACKAGE_REPLACED) Updater.updated(c)
         if (i.action == ACTION && app.prefs.remind) {
             val n = app.store.due(app.prefs.dailyNew).size
             if (n > 0 && app.store.reviewedToday() == 0) {

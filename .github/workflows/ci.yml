@@ -58,4 +58,6 @@ jobs:
           cp app/build/outputs/apk/debug/app-arm64-v8a-debug.apk ContexTAT.apk
           cp app/build/outputs/apk/debug/app-armeabi-v7a-debug.apk ContexTAT-old-phones.apk
           gh release create "$TAG" ContexTAT.apk ContexTAT-old-phones.apk --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
-            --title "ContexTAT для Android $TAG" --notes "Скачайте ContexTAT.apk и откройте на телефоне. $(git log -1 --pretty=%s)"
+            --title "ContexTAT для Android $TAG" --notes "Что нового: $(git log -1 --pretty=%s)
+
+          Если ContexTAT уже стоит, он обновится сам. Для первой установки скачайте ContexTAT.apk и откройте на телефоне."

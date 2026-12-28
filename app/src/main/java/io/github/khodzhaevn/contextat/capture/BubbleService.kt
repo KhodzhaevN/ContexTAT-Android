@@ -38,6 +38,7 @@ import io.github.khodzhaevn.contextat.App
 import io.github.khodzhaevn.contextat.MainActivity
 import io.github.khodzhaevn.contextat.R
 import io.github.khodzhaevn.contextat.app
+import io.github.khodzhaevn.contextat.update.Updater
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -105,6 +106,7 @@ class BubbleService : Service(), LiveSubtitles.Host {
     override fun onDestroy() {
         mark(false); release(); scope.cancel()
         for (v in listOf(button, overlay, trash)) remove(v)
+        Updater.soon(this)             // кнопка мешала обновлению
         super.onDestroy()
     }
 
