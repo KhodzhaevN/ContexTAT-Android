@@ -13948,5 +13948,6852 @@ false
 true,
 false
 ]
+],
+"ingame": [
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"give up",
+"",
+"review"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"wander",
+"",
+"learning"
+],
+[
+2,
+"save",
+"",
+"learning"
+]
+],
+"asked": {
+"wander": 782.0,
+"save": 808.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"save",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"stop",
+"",
+"review"
+],
+[
+2,
+"shoe",
+"",
+"new"
+],
+[
+3,
+"went",
+"go",
+"new"
+]
+],
+"asked": {
+"stop": 246.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"save",
+"",
+"relearning"
+],
+[
+2,
+"by the way",
+"",
+"new"
+],
+[
+3,
+"went",
+"go",
+"learning"
+],
+[
+4,
+"pick up",
+"",
+"relearning"
+]
+],
+"asked": {
+"by the way": 133.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "They buried him at dawn.",
+"cards": [
+[
+1,
+"by the way",
+"",
+"new"
+],
+[
+2,
+"shoe",
+"",
+"learning"
+],
+[
+3,
+"siege",
+"",
+"relearning"
+],
+[
+4,
+"went",
+"go",
+"new"
+],
+[
+5,
+"run",
+"",
+"learning"
+],
+[
+6,
+"give up",
+"",
+"relearning"
+],
+[
+7,
+"wander",
+"",
+"review"
+],
+[
+8,
+"pick up",
+"",
+"learning"
+]
+],
+"asked": {
+"by the way": 409.0,
+"run": 844.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"pick up",
+"",
+"relearning"
+],
+[
+2,
+"stop",
+"",
+"relearning"
+]
+],
+"asked": {
+"pick up": 401.0,
+"stop": 365.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"went",
+"go",
+"review"
+],
+[
+2,
+"by the way",
+"",
+"review"
+],
+[
+3,
+"bury",
+"",
+"relearning"
+],
+[
+4,
+"wander",
+"",
+"review"
+],
+[
+5,
+"stop",
+"",
+"new"
+],
+[
+6,
+"save",
+"",
+"relearning"
+],
+[
+7,
+"pick up",
+"",
+"learning"
+]
+],
+"asked": {
+"by the way": 352.0,
+"bury": 260.0,
+"wander": 277.0,
+"pick up": 781.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 6
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"shoe",
+"",
+"learning"
+]
+],
+"asked": {
+"shoe": 558.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"siege",
+"",
+"learning"
+],
+[
+2,
+"went",
+"go",
+"new"
+],
+[
+3,
+"stop",
+"",
+"relearning"
+],
+[
+4,
+"run",
+"",
+"new"
+],
+[
+5,
+"wander",
+"",
+"new"
+],
+[
+6,
+"save",
+"",
+"review"
+],
+[
+7,
+"shoe",
+"",
+"new"
+],
+[
+8,
+"bury",
+"",
+"new"
+]
+],
+"asked": {
+"save": 211.0,
+"bury": 456.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"shoe",
+"",
+"new"
+],
+[
+2,
+"save",
+"",
+"review"
+],
+[
+3,
+"give up",
+"",
+"relearning"
+],
+[
+4,
+"stop",
+"",
+"relearning"
+],
+[
+5,
+"run",
+"",
+"relearning"
+],
+[
+6,
+"pick up",
+"",
+"new"
+],
+[
+7,
+"bury",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"give up",
+"",
+"review"
+],
+[
+2,
+"shoe",
+"",
+"learning"
+],
+[
+3,
+"run",
+"",
+"review"
+],
+[
+4,
+"by the way",
+"",
+"new"
+],
+[
+5,
+"wander",
+"",
+"learning"
+]
+],
+"asked": {
+"shoe": 428.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"bury",
+"",
+"learning"
+],
+[
+2,
+"pick up",
+"",
+"review"
+],
+[
+3,
+"run",
+"",
+"new"
+],
+[
+4,
+"stop",
+"",
+"learning"
+]
+],
+"asked": {
+"run": 689.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"pick up",
+"",
+"relearning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"save",
+"",
+"new"
+],
+[
+2,
+"by the way",
+"",
+"review"
+],
+[
+3,
+"went",
+"go",
+"learning"
+],
+[
+4,
+"wander",
+"",
+"relearning"
+],
+[
+5,
+"siege",
+"",
+"learning"
+],
+[
+6,
+"bury",
+"",
+"new"
+],
+[
+7,
+"stop",
+"",
+"review"
+]
+],
+"asked": {
+"save": 244.0,
+"by the way": 369.0,
+"went": 245.0,
+"wander": 954.0,
+"stop": 774.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 5
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"pick up",
+"",
+"relearning"
+],
+[
+2,
+"give up",
+"",
+"review"
+]
+],
+"asked": {
+"give up": 231.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"siege",
+"",
+"learning"
+],
+[
+2,
+"run",
+"",
+"new"
+],
+[
+3,
+"save",
+"",
+"relearning"
+]
+],
+"asked": {
+"run": 365.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 1
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"wander",
+"",
+"learning"
+],
+[
+2,
+"siege",
+"",
+"review"
+],
+[
+3,
+"by the way",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"run",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"went",
+"go",
+"learning"
+]
+],
+"asked": {
+"went": 835.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"pick up",
+"",
+"review"
+],
+[
+2,
+"went",
+"go",
+"relearning"
+],
+[
+3,
+"run",
+"",
+"learning"
+]
+],
+"asked": {
+"went": 713.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"shoe",
+"",
+"learning"
+],
+[
+2,
+"wander",
+"",
+"review"
+],
+[
+3,
+"stop",
+"",
+"new"
+],
+[
+4,
+"give up",
+"",
+"learning"
+],
+[
+5,
+"run",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"by the way",
+"",
+"review"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"run",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [
+[
+1,
+"pick up",
+"",
+"new"
+],
+[
+2,
+"went",
+"go",
+"new"
+],
+[
+3,
+"by the way",
+"",
+"new"
+],
+[
+4,
+"give up",
+"",
+"learning"
+]
+],
+"asked": {
+"pick up": 681.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"save",
+"",
+"review"
+],
+[
+2,
+"pick up",
+"",
+"new"
+],
+[
+3,
+"by the way",
+"",
+"relearning"
+],
+[
+4,
+"shoe",
+"",
+"review"
+]
+],
+"asked": {
+"save": 544.0,
+"pick up": 290.0,
+"shoe": 373.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 4
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"stop",
+"",
+"review"
+],
+[
+2,
+"went",
+"go",
+"new"
+],
+[
+3,
+"save",
+"",
+"relearning"
+],
+[
+4,
+"pick up",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"shoe",
+"",
+"learning"
+],
+[
+2,
+"bury",
+"",
+"relearning"
+],
+[
+3,
+"pick up",
+"",
+"learning"
+]
+],
+"asked": {
+"shoe": 294.0,
+"pick up": 737.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"wander",
+"",
+"new"
+],
+[
+2,
+"stop",
+"",
+"new"
+],
+[
+3,
+"pick up",
+"",
+"review"
+],
+[
+4,
+"siege",
+"",
+"learning"
+],
+[
+5,
+"give up",
+"",
+"new"
+],
+[
+6,
+"shoe",
+"",
+"review"
+]
+],
+"asked": {
+"give up": 198.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Let's go now!",
+"cards": [
+[
+1,
+"shoe",
+"",
+"review"
+],
+[
+2,
+"pick up",
+"",
+"learning"
+]
+],
+"asked": {
+"shoe": 339.0,
+"pick up": 26.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"bury",
+"",
+"relearning"
+],
+[
+2,
+"run",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"bury",
+"",
+"relearning"
+],
+[
+2,
+"stop",
+"",
+"relearning"
+],
+[
+3,
+"wander",
+"",
+"new"
+],
+[
+4,
+"by the way",
+"",
+"review"
+],
+[
+5,
+"give up",
+"",
+"relearning"
+]
+],
+"asked": {
+"stop": 898.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 3
+},
+{
+"text": "She picked it up and left.",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"save",
+"",
+"relearning"
+],
+[
+2,
+"went",
+"go",
+"review"
+],
+[
+3,
+"bury",
+"",
+"review"
+],
+[
+4,
+"pick up",
+"",
+"learning"
+],
+[
+5,
+"wander",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"stop",
+"",
+"new"
+],
+[
+2,
+"pick up",
+"",
+"review"
+],
+[
+3,
+"save",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"went",
+"go",
+"relearning"
+],
+[
+2,
+"pick up",
+"",
+"review"
+],
+[
+3,
+"run",
+"",
+"relearning"
+],
+[
+4,
+"save",
+"",
+"learning"
+]
+],
+"asked": {
+"went": 902.0,
+"run": 790.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [
+[
+1,
+"save",
+"",
+"learning"
+],
+[
+2,
+"give up",
+"",
+"relearning"
+]
+],
+"asked": {
+"save": 92.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"bury",
+"",
+"review"
+],
+[
+2,
+"save",
+"",
+"learning"
+],
+[
+3,
+"give up",
+"",
+"review"
+],
+[
+4,
+"by the way",
+"",
+"learning"
+],
+[
+5,
+"went",
+"go",
+"new"
+],
+[
+6,
+"siege",
+"",
+"review"
+],
+[
+7,
+"run",
+"",
+"review"
+],
+[
+8,
+"stop",
+"",
+"new"
+]
+],
+"asked": {
+"give up": 374.0,
+"went": 192.0,
+"stop": 853.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"siege",
+"",
+"learning"
+],
+[
+2,
+"pick up",
+"",
+"learning"
+],
+[
+3,
+"run",
+"",
+"review"
+],
+[
+4,
+"by the way",
+"",
+"learning"
+],
+[
+5,
+"went",
+"go",
+"review"
+],
+[
+6,
+"bury",
+"",
+"review"
+],
+[
+7,
+"shoe",
+"",
+"learning"
+]
+],
+"asked": {
+"by the way": 909.0,
+"went": 791.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"give up",
+"",
+"review"
+],
+[
+2,
+"run",
+"",
+"review"
+],
+[
+3,
+"siege",
+"",
+"relearning"
+]
+],
+"asked": {
+"siege": 373.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 3
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"bury",
+"",
+"review"
+],
+[
+2,
+"wander",
+"",
+"review"
+],
+[
+3,
+"by the way",
+"",
+"learning"
+],
+[
+4,
+"pick up",
+"",
+"relearning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Let's go now!",
+"cards": [
+[
+1,
+"save",
+"",
+"relearning"
+],
+[
+2,
+"run",
+"",
+"new"
+],
+[
+3,
+"by the way",
+"",
+"learning"
+],
+[
+4,
+"bury",
+"",
+"review"
+]
+],
+"asked": {
+"save": 871.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"went",
+"go",
+"relearning"
+],
+[
+2,
+"give up",
+"",
+"learning"
+],
+[
+3,
+"shoe",
+"",
+"review"
+],
+[
+4,
+"stop",
+"",
+"new"
+],
+[
+5,
+"wander",
+"",
+"relearning"
+],
+[
+6,
+"siege",
+"",
+"review"
+],
+[
+7,
+"bury",
+"",
+"relearning"
+]
+],
+"asked": {
+"stop": 582.0,
+"wander": 519.0,
+"siege": 346.0,
+"bury": 951.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"give up",
+"",
+"review"
+],
+[
+2,
+"save",
+"",
+"learning"
+],
+[
+3,
+"siege",
+"",
+"new"
+],
+[
+4,
+"wander",
+"",
+"relearning"
+],
+[
+5,
+"bury",
+"",
+"new"
+],
+[
+6,
+"pick up",
+"",
+"new"
+]
+],
+"asked": {
+"give up": 794.0,
+"save": 772.0,
+"siege": 827.0,
+"pick up": 673.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"give up",
+"",
+"relearning"
+],
+[
+2,
+"shoe",
+"",
+"relearning"
+],
+[
+3,
+"by the way",
+"",
+"relearning"
+]
+],
+"asked": {
+"give up": 876.0,
+"shoe": 711.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"stop",
+"",
+"relearning"
+],
+[
+2,
+"by the way",
+"",
+"new"
+],
+[
+3,
+"went",
+"go",
+"learning"
+],
+[
+4,
+"shoe",
+"",
+"review"
+],
+[
+5,
+"wander",
+"",
+"new"
+],
+[
+6,
+"siege",
+"",
+"review"
+]
+],
+"asked": {
+"by the way": 10.0,
+"shoe": 590.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"save",
+"",
+"new"
+],
+[
+2,
+"pick up",
+"",
+"relearning"
+],
+[
+3,
+"by the way",
+"",
+"learning"
+],
+[
+4,
+"bury",
+"",
+"relearning"
+],
+[
+5,
+"stop",
+"",
+"relearning"
+],
+[
+6,
+"siege",
+"",
+"review"
+],
+[
+7,
+"went",
+"go",
+"relearning"
+]
+],
+"asked": {
+"pick up": 276.0,
+"by the way": 959.0,
+"bury": 492.0,
+"siege": 224.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Let's go now!",
+"cards": [
+[
+1,
+"siege",
+"",
+"learning"
+],
+[
+2,
+"stop",
+"",
+"new"
+],
+[
+3,
+"wander",
+"",
+"review"
+],
+[
+4,
+"went",
+"go",
+"review"
+],
+[
+5,
+"save",
+"",
+"learning"
+],
+[
+6,
+"run",
+"",
+"learning"
+]
+],
+"asked": {
+"stop": 689.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Let's go now!",
+"cards": [
+[
+1,
+"run",
+"",
+"relearning"
+]
+],
+"asked": {
+"run": 268.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"wander",
+"",
+"new"
+],
+[
+2,
+"stop",
+"",
+"relearning"
+],
+[
+3,
+"save",
+"",
+"relearning"
+],
+[
+4,
+"siege",
+"",
+"learning"
+],
+[
+5,
+"run",
+"",
+"review"
+]
+],
+"asked": {
+"stop": 138.0,
+"save": 177.0,
+"run": 337.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Let's go now!",
+"cards": [
+[
+1,
+"shoe",
+"",
+"learning"
+],
+[
+2,
+"pick up",
+"",
+"new"
+],
+[
+3,
+"give up",
+"",
+"relearning"
+],
+[
+4,
+"wander",
+"",
+"learning"
+],
+[
+5,
+"stop",
+"",
+"new"
+],
+[
+6,
+"save",
+"",
+"relearning"
+]
+],
+"asked": {
+"give up": 957.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"give up",
+"",
+"review"
+],
+[
+2,
+"siege",
+"",
+"review"
+],
+[
+3,
+"run",
+"",
+"learning"
+],
+[
+4,
+"wander",
+"",
+"review"
+],
+[
+5,
+"pick up",
+"",
+"review"
+],
+[
+6,
+"save",
+"",
+"review"
+],
+[
+7,
+"went",
+"go",
+"relearning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"wander",
+"",
+"learning"
+],
+[
+2,
+"siege",
+"",
+"review"
+],
+[
+3,
+"shoe",
+"",
+"new"
+],
+[
+4,
+"give up",
+"",
+"relearning"
+],
+[
+5,
+"stop",
+"",
+"new"
+],
+[
+6,
+"run",
+"",
+"new"
+]
+],
+"asked": {
+"wander": 138.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 4
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"bury",
+"",
+"learning"
+],
+[
+2,
+"save",
+"",
+"review"
+],
+[
+3,
+"shoe",
+"",
+"learning"
+],
+[
+4,
+"wander",
+"",
+"review"
+]
+],
+"asked": {
+"bury": 651.0,
+"wander": 720.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"went",
+"go",
+"review"
+],
+[
+2,
+"wander",
+"",
+"relearning"
+],
+[
+3,
+"stop",
+"",
+"review"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"run",
+"",
+"learning"
+],
+[
+2,
+"shoe",
+"",
+"review"
+],
+[
+3,
+"by the way",
+"",
+"new"
+],
+[
+4,
+"bury",
+"",
+"relearning"
+],
+[
+5,
+"wander",
+"",
+"learning"
+],
+[
+6,
+"pick up",
+"",
+"learning"
+],
+[
+7,
+"siege",
+"",
+"learning"
+],
+[
+8,
+"stop",
+"",
+"new"
+]
+],
+"asked": {
+"by the way": 233.0,
+"stop": 712.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 5
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"shoe",
+"",
+"review"
+],
+[
+2,
+"save",
+"",
+"learning"
+],
+[
+3,
+"pick up",
+"",
+"relearning"
+],
+[
+4,
+"siege",
+"",
+"new"
+],
+[
+5,
+"give up",
+"",
+"relearning"
+],
+[
+6,
+"by the way",
+"",
+"new"
+],
+[
+7,
+"wander",
+"",
+"review"
+],
+[
+8,
+"bury",
+"",
+"new"
+]
+],
+"asked": {
+"shoe": 892.0,
+"by the way": 495.0,
+"wander": 493.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"siege",
+"",
+"relearning"
+],
+[
+2,
+"pick up",
+"",
+"review"
+],
+[
+3,
+"stop",
+"",
+"relearning"
+]
+],
+"asked": {
+"siege": 261.0,
+"stop": 33.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "They buried him at dawn.",
+"cards": [
+[
+1,
+"by the way",
+"",
+"relearning"
+],
+[
+2,
+"pick up",
+"",
+"review"
+]
+],
+"asked": {
+"by the way": 316.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"by the way",
+"",
+"relearning"
+],
+[
+2,
+"pick up",
+"",
+"relearning"
+],
+[
+3,
+"siege",
+"",
+"relearning"
+],
+[
+4,
+"went",
+"go",
+"learning"
+],
+[
+5,
+"give up",
+"",
+"new"
+],
+[
+6,
+"save",
+"",
+"relearning"
+]
+],
+"asked": {
+"by the way": 400.0,
+"save": 50.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"pick up",
+"",
+"relearning"
+]
+],
+"asked": {
+"pick up": 29.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"save",
+"",
+"review"
+],
+[
+2,
+"by the way",
+"",
+"learning"
+],
+[
+3,
+"give up",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"shoe",
+"",
+"review"
+],
+[
+2,
+"pick up",
+"",
+"learning"
+],
+[
+3,
+"run",
+"",
+"relearning"
+],
+[
+4,
+"wander",
+"",
+"learning"
+]
+],
+"asked": {
+"shoe": 466.0,
+"run": 903.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"save",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [
+[
+1,
+"shoe",
+"",
+"learning"
+],
+[
+2,
+"siege",
+"",
+"review"
+],
+[
+3,
+"pick up",
+"",
+"new"
+],
+[
+4,
+"give up",
+"",
+"review"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 3
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"bury",
+"",
+"new"
+],
+[
+2,
+"run",
+"",
+"learning"
+],
+[
+3,
+"give up",
+"",
+"new"
+]
+],
+"asked": {
+"give up": 717.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"save",
+"",
+"relearning"
+],
+[
+2,
+"bury",
+"",
+"review"
+],
+[
+3,
+"shoe",
+"",
+"new"
+],
+[
+4,
+"stop",
+"",
+"relearning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"wander",
+"",
+"learning"
+],
+[
+2,
+"by the way",
+"",
+"relearning"
+]
+],
+"asked": {
+"by the way": 265.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"shoe",
+"",
+"review"
+],
+[
+2,
+"siege",
+"",
+"learning"
+],
+[
+3,
+"wander",
+"",
+"learning"
+],
+[
+4,
+"bury",
+"",
+"review"
+],
+[
+5,
+"pick up",
+"",
+"review"
+],
+[
+6,
+"by the way",
+"",
+"relearning"
+],
+[
+7,
+"give up",
+"",
+"learning"
+],
+[
+8,
+"went",
+"go",
+"new"
+]
+],
+"asked": {
+"pick up": 561.0,
+"give up": 16.0,
+"went": 519.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"pick up",
+"",
+"relearning"
+],
+[
+2,
+"by the way",
+"",
+"review"
+],
+[
+3,
+"siege",
+"",
+"relearning"
+],
+[
+4,
+"run",
+"",
+"review"
+],
+[
+5,
+"stop",
+"",
+"new"
+]
+],
+"asked": {
+"siege": 483.0,
+"stop": 576.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [
+[
+1,
+"bury",
+"",
+"relearning"
+],
+[
+2,
+"siege",
+"",
+"relearning"
+],
+[
+3,
+"went",
+"go",
+"learning"
+],
+[
+4,
+"run",
+"",
+"review"
+],
+[
+5,
+"pick up",
+"",
+"relearning"
+],
+[
+6,
+"give up",
+"",
+"learning"
+],
+[
+7,
+"by the way",
+"",
+"review"
+],
+[
+8,
+"shoe",
+"",
+"learning"
+]
+],
+"asked": {
+"went": 986.0,
+"pick up": 633.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"stop",
+"",
+"learning"
+],
+[
+2,
+"went",
+"go",
+"new"
+],
+[
+3,
+"bury",
+"",
+"new"
+]
+],
+"asked": {
+"went": 676.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "They buried him at dawn.",
+"cards": [
+[
+1,
+"siege",
+"",
+"relearning"
+],
+[
+2,
+"bury",
+"",
+"review"
+],
+[
+3,
+"wander",
+"",
+"relearning"
+],
+[
+4,
+"give up",
+"",
+"learning"
+],
+[
+5,
+"pick up",
+"",
+"new"
+]
+],
+"asked": {
+"siege": 519.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"shoe",
+"",
+"learning"
+]
+],
+"asked": {
+"shoe": 863.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [
+[
+1,
+"went",
+"go",
+"relearning"
+],
+[
+2,
+"shoe",
+"",
+"review"
+],
+[
+3,
+"siege",
+"",
+"review"
+],
+[
+4,
+"stop",
+"",
+"review"
+],
+[
+5,
+"bury",
+"",
+"learning"
+],
+[
+6,
+"pick up",
+"",
+"learning"
+],
+[
+7,
+"give up",
+"",
+"review"
+]
+],
+"asked": {
+"stop": 907.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"shoe",
+"",
+"learning"
+],
+[
+2,
+"give up",
+"",
+"relearning"
+],
+[
+3,
+"save",
+"",
+"review"
+],
+[
+4,
+"bury",
+"",
+"learning"
+],
+[
+5,
+"by the way",
+"",
+"new"
+],
+[
+6,
+"stop",
+"",
+"review"
+],
+[
+7,
+"siege",
+"",
+"learning"
+]
+],
+"asked": {
+"give up": 9.0,
+"save": 809.0,
+"bury": 772.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"shoe",
+"",
+"learning"
+],
+[
+2,
+"run",
+"",
+"learning"
+],
+[
+3,
+"went",
+"go",
+"relearning"
+],
+[
+4,
+"bury",
+"",
+"relearning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"run",
+"",
+"new"
+],
+[
+2,
+"give up",
+"",
+"learning"
+],
+[
+3,
+"siege",
+"",
+"relearning"
+]
+],
+"asked": {
+"run": 491.0,
+"siege": 297.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"run",
+"",
+"new"
+],
+[
+2,
+"save",
+"",
+"review"
+],
+[
+3,
+"shoe",
+"",
+"learning"
+],
+[
+4,
+"went",
+"go",
+"review"
+]
+],
+"asked": {
+"run": 500.0,
+"save": 927.0,
+"went": 125.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"siege",
+"",
+"review"
+],
+[
+2,
+"bury",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"save",
+"",
+"review"
+],
+[
+2,
+"give up",
+"",
+"learning"
+],
+[
+3,
+"by the way",
+"",
+"learning"
+]
+],
+"asked": {
+"give up": 427.0,
+"by the way": 316.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"by the way",
+"",
+"new"
+],
+[
+2,
+"shoe",
+"",
+"review"
+],
+[
+3,
+"wander",
+"",
+"new"
+],
+[
+4,
+"went",
+"go",
+"relearning"
+],
+[
+5,
+"pick up",
+"",
+"new"
+],
+[
+6,
+"save",
+"",
+"learning"
+],
+[
+7,
+"stop",
+"",
+"review"
+],
+[
+8,
+"run",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 1
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"stop",
+"",
+"learning"
+],
+[
+2,
+"run",
+"",
+"learning"
+],
+[
+3,
+"shoe",
+"",
+"review"
+],
+[
+4,
+"give up",
+"",
+"learning"
+],
+[
+5,
+"wander",
+"",
+"new"
+],
+[
+6,
+"went",
+"go",
+"relearning"
+],
+[
+7,
+"by the way",
+"",
+"learning"
+]
+],
+"asked": {
+"give up": 479.0,
+"wander": 41.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 1
+},
+{
+"text": "He runs fast",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"stop",
+"",
+"relearning"
+],
+[
+2,
+"went",
+"go",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"siege",
+"",
+"relearning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"save",
+"",
+"learning"
+],
+[
+2,
+"shoe",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"run",
+"",
+"review"
+],
+[
+2,
+"wander",
+"",
+"relearning"
+],
+[
+3,
+"went",
+"go",
+"new"
+],
+[
+4,
+"give up",
+"",
+"learning"
+],
+[
+5,
+"siege",
+"",
+"learning"
+],
+[
+6,
+"shoe",
+"",
+"new"
+]
+],
+"asked": {
+"run": 683.0,
+"went": 871.0,
+"shoe": 387.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "They buried him at dawn.",
+"cards": [
+[
+1,
+"siege",
+"",
+"relearning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [
+[
+1,
+"shoe",
+"",
+"learning"
+],
+[
+2,
+"siege",
+"",
+"learning"
+],
+[
+3,
+"by the way",
+"",
+"relearning"
+],
+[
+4,
+"pick up",
+"",
+"learning"
+],
+[
+5,
+"wander",
+"",
+"review"
+],
+[
+6,
+"went",
+"go",
+"review"
+],
+[
+7,
+"bury",
+"",
+"relearning"
+]
+],
+"asked": {
+"pick up": 27.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 4
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"siege",
+"",
+"relearning"
+],
+[
+2,
+"give up",
+"",
+"review"
+],
+[
+3,
+"stop",
+"",
+"learning"
+],
+[
+4,
+"by the way",
+"",
+"review"
+],
+[
+5,
+"pick up",
+"",
+"review"
+],
+[
+6,
+"run",
+"",
+"review"
+],
+[
+7,
+"wander",
+"",
+"new"
+],
+[
+8,
+"save",
+"",
+"review"
+]
+],
+"asked": {
+"give up": 357.0,
+"stop": 666.0,
+"pick up": 895.0,
+"wander": 54.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"siege",
+"",
+"relearning"
+],
+[
+2,
+"by the way",
+"",
+"review"
+],
+[
+3,
+"save",
+"",
+"review"
+],
+[
+4,
+"bury",
+"",
+"relearning"
+],
+[
+5,
+"went",
+"go",
+"relearning"
+],
+[
+6,
+"give up",
+"",
+"review"
+],
+[
+7,
+"stop",
+"",
+"learning"
+]
+],
+"asked": {
+"went": 724.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"siege",
+"",
+"learning"
+],
+[
+2,
+"give up",
+"",
+"new"
+],
+[
+3,
+"shoe",
+"",
+"new"
+],
+[
+4,
+"by the way",
+"",
+"relearning"
+]
+],
+"asked": {
+"give up": 317.0,
+"by the way": 310.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"run",
+"",
+"review"
+],
+[
+2,
+"pick up",
+"",
+"learning"
+],
+[
+3,
+"bury",
+"",
+"learning"
+],
+[
+4,
+"wander",
+"",
+"relearning"
+],
+[
+5,
+"shoe",
+"",
+"review"
+]
+],
+"asked": {
+"pick up": 167.0,
+"bury": 559.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"by the way",
+"",
+"learning"
+],
+[
+2,
+"went",
+"go",
+"review"
+],
+[
+3,
+"stop",
+"",
+"review"
+]
+],
+"asked": {
+"by the way": 169.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 3
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"stop",
+"",
+"learning"
+],
+[
+2,
+"went",
+"go",
+"new"
+],
+[
+3,
+"wander",
+"",
+"new"
+]
+],
+"asked": {
+"went": 197.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"bury",
+"",
+"new"
+],
+[
+2,
+"went",
+"go",
+"new"
+],
+[
+3,
+"pick up",
+"",
+"new"
+],
+[
+4,
+"by the way",
+"",
+"learning"
+],
+[
+5,
+"save",
+"",
+"relearning"
+],
+[
+6,
+"siege",
+"",
+"learning"
+],
+[
+7,
+"run",
+"",
+"new"
+]
+],
+"asked": {
+"bury": 787.0,
+"pick up": 695.0,
+"save": 59.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"bury",
+"",
+"review"
+],
+[
+2,
+"give up",
+"",
+"new"
+],
+[
+3,
+"siege",
+"",
+"new"
+],
+[
+4,
+"went",
+"go",
+"review"
+],
+[
+5,
+"stop",
+"",
+"learning"
+],
+[
+6,
+"run",
+"",
+"relearning"
+],
+[
+7,
+"by the way",
+"",
+"relearning"
+]
+],
+"asked": {
+"give up": 178.0,
+"by the way": 505.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"pick up",
+"",
+"review"
+],
+[
+2,
+"wander",
+"",
+"learning"
+],
+[
+3,
+"stop",
+"",
+"learning"
+],
+[
+4,
+"give up",
+"",
+"relearning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"stop",
+"",
+"new"
+],
+[
+2,
+"by the way",
+"",
+"review"
+],
+[
+3,
+"run",
+"",
+"review"
+],
+[
+4,
+"went",
+"go",
+"new"
+],
+[
+5,
+"siege",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"siege",
+"",
+"new"
+],
+[
+2,
+"run",
+"",
+"relearning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"pick up",
+"",
+"learning"
+],
+[
+2,
+"save",
+"",
+"relearning"
+],
+[
+3,
+"stop",
+"",
+"review"
+],
+[
+4,
+"wander",
+"",
+"review"
+],
+[
+5,
+"by the way",
+"",
+"new"
+],
+[
+6,
+"run",
+"",
+"review"
+],
+[
+7,
+"went",
+"go",
+"learning"
+],
+[
+8,
+"give up",
+"",
+"review"
+]
+],
+"asked": {
+"pick up": 511.0,
+"went": 223.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"went",
+"go",
+"review"
+],
+[
+2,
+"bury",
+"",
+"relearning"
+]
+],
+"asked": {
+"went": 399.0,
+"bury": 221.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Let's go now!",
+"cards": [
+[
+1,
+"save",
+"",
+"relearning"
+],
+[
+2,
+"went",
+"go",
+"learning"
+],
+[
+3,
+"wander",
+"",
+"new"
+],
+[
+4,
+"shoe",
+"",
+"review"
+],
+[
+5,
+"give up",
+"",
+"review"
+],
+[
+6,
+"pick up",
+"",
+"learning"
+],
+[
+7,
+"siege",
+"",
+"review"
+]
+],
+"asked": {
+"shoe": 873.0,
+"give up": 814.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [
+[
+1,
+"went",
+"go",
+"relearning"
+],
+[
+2,
+"by the way",
+"",
+"learning"
+],
+[
+3,
+"save",
+"",
+"new"
+],
+[
+4,
+"stop",
+"",
+"relearning"
+]
+],
+"asked": {
+"went": 487.0,
+"by the way": 49.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"wander",
+"",
+"learning"
+],
+[
+2,
+"siege",
+"",
+"review"
+],
+[
+3,
+"give up",
+"",
+"relearning"
+],
+[
+4,
+"save",
+"",
+"new"
+],
+[
+5,
+"pick up",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 3
+},
+{
+"text": "Don’t stop!",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"stop",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"save",
+"",
+"learning"
+],
+[
+2,
+"by the way",
+"",
+"new"
+]
+],
+"asked": {
+"by the way": 277.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"bury",
+"",
+"learning"
+],
+[
+2,
+"went",
+"go",
+"review"
+],
+[
+3,
+"shoe",
+"",
+"new"
+],
+[
+4,
+"give up",
+"",
+"review"
+],
+[
+5,
+"stop",
+"",
+"review"
+],
+[
+6,
+"siege",
+"",
+"new"
+]
+],
+"asked": {
+"bury": 726.0,
+"went": 780.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"went",
+"go",
+"relearning"
+],
+[
+2,
+"run",
+"",
+"learning"
+],
+[
+3,
+"bury",
+"",
+"learning"
+],
+[
+4,
+"by the way",
+"",
+"relearning"
+],
+[
+5,
+"save",
+"",
+"learning"
+],
+[
+6,
+"wander",
+"",
+"review"
+]
+],
+"asked": {
+"wander": 559.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 2
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"by the way",
+"",
+"new"
+],
+[
+2,
+"bury",
+"",
+"new"
+],
+[
+3,
+"give up",
+"",
+"learning"
+],
+[
+4,
+"run",
+"",
+"learning"
+],
+[
+5,
+"went",
+"go",
+"relearning"
+],
+[
+6,
+"siege",
+"",
+"relearning"
+]
+],
+"asked": {
+"by the way": 972.0,
+"bury": 702.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"siege",
+"",
+"learning"
+],
+[
+2,
+"run",
+"",
+"learning"
+]
+],
+"asked": {
+"siege": 3.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"bury",
+"",
+"learning"
+],
+[
+2,
+"wander",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"bury",
+"",
+"relearning"
+],
+[
+2,
+"by the way",
+"",
+"learning"
+],
+[
+3,
+"save",
+"",
+"review"
+],
+[
+4,
+"pick up",
+"",
+"learning"
+],
+[
+5,
+"stop",
+"",
+"relearning"
+]
+],
+"asked": {
+"save": 1000.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"bury",
+"",
+"review"
+],
+[
+2,
+"give up",
+"",
+"review"
+],
+[
+3,
+"wander",
+"",
+"learning"
+],
+[
+4,
+"stop",
+"",
+"new"
+],
+[
+5,
+"went",
+"go",
+"learning"
+],
+[
+6,
+"run",
+"",
+"review"
+]
+],
+"asked": {
+"wander": 626.0,
+"stop": 529.0,
+"went": 116.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"went",
+"go",
+"review"
+],
+[
+2,
+"stop",
+"",
+"relearning"
+],
+[
+3,
+"wander",
+"",
+"learning"
+],
+[
+4,
+"by the way",
+"",
+"learning"
+],
+[
+5,
+"give up",
+"",
+"new"
+],
+[
+6,
+"pick up",
+"",
+"review"
+]
+],
+"asked": {
+"went": 791.0,
+"pick up": 546.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"give up",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"bury",
+"",
+"learning"
+],
+[
+2,
+"save",
+"",
+"learning"
+],
+[
+3,
+"by the way",
+"",
+"review"
+],
+[
+4,
+"went",
+"go",
+"review"
+],
+[
+5,
+"stop",
+"",
+"learning"
+]
+],
+"asked": {
+"bury": 132.0,
+"save": 469.0,
+"by the way": 198.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 5
+},
+{
+"text": "Let's go now!",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"stop",
+"",
+"relearning"
+],
+[
+2,
+"went",
+"go",
+"relearning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "They buried him at dawn.",
+"cards": [
+[
+1,
+"by the way",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"run",
+"",
+"learning"
+],
+[
+2,
+"shoe",
+"",
+"relearning"
+],
+[
+3,
+"went",
+"go",
+"new"
+]
+],
+"asked": {
+"run": 539.0,
+"shoe": 932.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"siege",
+"",
+"new"
+],
+[
+2,
+"pick up",
+"",
+"relearning"
+],
+[
+3,
+"save",
+"",
+"relearning"
+],
+[
+4,
+"shoe",
+"",
+"relearning"
+],
+[
+5,
+"run",
+"",
+"learning"
+]
+],
+"asked": {
+"shoe": 228.0,
+"run": 345.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"went",
+"go",
+"learning"
+],
+[
+2,
+"give up",
+"",
+"review"
+],
+[
+3,
+"save",
+"",
+"new"
+],
+[
+4,
+"by the way",
+"",
+"new"
+]
+],
+"asked": {
+"save": 881.0,
+"by the way": 736.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [
+[
+1,
+"wander",
+"",
+"new"
+],
+[
+2,
+"shoe",
+"",
+"learning"
+],
+[
+3,
+"save",
+"",
+"relearning"
+],
+[
+4,
+"bury",
+"",
+"learning"
+],
+[
+5,
+"run",
+"",
+"relearning"
+],
+[
+6,
+"by the way",
+"",
+"review"
+],
+[
+7,
+"siege",
+"",
+"relearning"
+]
+],
+"asked": {
+"save": 337.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Let's go now!",
+"cards": [
+[
+1,
+"went",
+"go",
+"relearning"
+],
+[
+2,
+"shoe",
+"",
+"learning"
+],
+[
+3,
+"wander",
+"",
+"relearning"
+],
+[
+4,
+"pick up",
+"",
+"review"
+],
+[
+5,
+"save",
+"",
+"relearning"
+],
+[
+6,
+"give up",
+"",
+"review"
+]
+],
+"asked": {
+"went": 501.0,
+"shoe": 905.0,
+"pick up": 273.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"by the way",
+"",
+"relearning"
+],
+[
+2,
+"wander",
+"",
+"relearning"
+],
+[
+3,
+"went",
+"go",
+"learning"
+],
+[
+4,
+"siege",
+"",
+"learning"
+],
+[
+5,
+"bury",
+"",
+"learning"
+],
+[
+6,
+"run",
+"",
+"learning"
+],
+[
+7,
+"give up",
+"",
+"relearning"
+]
+],
+"asked": {
+"siege": 111.0,
+"bury": 75.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"by the way",
+"",
+"new"
+],
+[
+2,
+"bury",
+"",
+"relearning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"stop",
+"",
+"relearning"
+]
+],
+"asked": {
+"stop": 791.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [
+[
+1,
+"went",
+"go",
+"new"
+],
+[
+2,
+"run",
+"",
+"new"
+],
+[
+3,
+"save",
+"",
+"new"
+],
+[
+4,
+"by the way",
+"",
+"learning"
+],
+[
+5,
+"give up",
+"",
+"learning"
+],
+[
+6,
+"pick up",
+"",
+"new"
+]
+],
+"asked": {
+"run": 260.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"by the way",
+"",
+"new"
+],
+[
+2,
+"wander",
+"",
+"relearning"
+],
+[
+3,
+"pick up",
+"",
+"learning"
+],
+[
+4,
+"run",
+"",
+"learning"
+],
+[
+5,
+"stop",
+"",
+"learning"
+],
+[
+6,
+"shoe",
+"",
+"learning"
+]
+],
+"asked": {
+"pick up": 490.0,
+"run": 485.0,
+"stop": 772.0,
+"shoe": 827.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"pick up",
+"",
+"learning"
+],
+[
+2,
+"by the way",
+"",
+"learning"
+],
+[
+3,
+"siege",
+"",
+"review"
+]
+],
+"asked": {
+"pick up": 159.0,
+"siege": 801.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"bury",
+"",
+"new"
+],
+[
+2,
+"wander",
+"",
+"new"
+]
+],
+"asked": {
+"wander": 743.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"give up",
+"",
+"review"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"wander",
+"",
+"learning"
+],
+[
+2,
+"run",
+"",
+"learning"
+],
+[
+3,
+"shoe",
+"",
+"learning"
+],
+[
+4,
+"give up",
+"",
+"learning"
+],
+[
+5,
+"went",
+"go",
+"new"
+],
+[
+6,
+"siege",
+"",
+"new"
+]
+],
+"asked": {
+"give up": 931.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Let's go now!",
+"cards": [
+[
+1,
+"siege",
+"",
+"learning"
+]
+],
+"asked": {
+"siege": 372.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"stop",
+"",
+"new"
+],
+[
+2,
+"run",
+"",
+"relearning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"went",
+"go",
+"relearning"
+],
+[
+2,
+"shoe",
+"",
+"new"
+],
+[
+3,
+"give up",
+"",
+"learning"
+],
+[
+4,
+"save",
+"",
+"learning"
+],
+[
+5,
+"bury",
+"",
+"review"
+],
+[
+6,
+"wander",
+"",
+"new"
+]
+],
+"asked": {
+"give up": 122.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 4
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"bury",
+"",
+"review"
+],
+[
+2,
+"shoe",
+"",
+"new"
+],
+[
+3,
+"give up",
+"",
+"new"
+],
+[
+4,
+"save",
+"",
+"new"
+],
+[
+5,
+"wander",
+"",
+"new"
+],
+[
+6,
+"stop",
+"",
+"learning"
+],
+[
+7,
+"went",
+"go",
+"review"
+]
+],
+"asked": {
+"give up": 783.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"pick up",
+"",
+"learning"
+],
+[
+2,
+"by the way",
+"",
+"new"
+],
+[
+3,
+"siege",
+"",
+"learning"
+],
+[
+4,
+"went",
+"go",
+"relearning"
+],
+[
+5,
+"bury",
+"",
+"learning"
+],
+[
+6,
+"stop",
+"",
+"learning"
+],
+[
+7,
+"shoe",
+"",
+"relearning"
+]
+],
+"asked": {
+"siege": 365.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"by the way",
+"",
+"review"
+],
+[
+2,
+"wander",
+"",
+"learning"
+],
+[
+3,
+"pick up",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 2
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"wander",
+"",
+"review"
+],
+[
+2,
+"save",
+"",
+"learning"
+],
+[
+3,
+"went",
+"go",
+"new"
+],
+[
+4,
+"stop",
+"",
+"new"
+],
+[
+5,
+"shoe",
+"",
+"learning"
+]
+],
+"asked": {
+"save": 146.0,
+"went": 274.0,
+"stop": 957.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"run",
+"",
+"relearning"
+],
+[
+2,
+"wander",
+"",
+"learning"
+],
+[
+3,
+"went",
+"go",
+"learning"
+],
+[
+4,
+"bury",
+"",
+"new"
+],
+[
+5,
+"shoe",
+"",
+"new"
+],
+[
+6,
+"give up",
+"",
+"learning"
+]
+],
+"asked": {
+"went": 422.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"by the way",
+"",
+"relearning"
+],
+[
+2,
+"pick up",
+"",
+"relearning"
+],
+[
+3,
+"wander",
+"",
+"learning"
+],
+[
+4,
+"bury",
+"",
+"new"
+]
+],
+"asked": {
+"pick up": 968.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"bury",
+"",
+"learning"
+],
+[
+2,
+"went",
+"go",
+"learning"
+],
+[
+3,
+"by the way",
+"",
+"new"
+],
+[
+4,
+"shoe",
+"",
+"review"
+],
+[
+5,
+"siege",
+"",
+"learning"
+],
+[
+6,
+"save",
+"",
+"new"
+],
+[
+7,
+"pick up",
+"",
+"learning"
+],
+[
+8,
+"run",
+"",
+"relearning"
+]
+],
+"asked": {
+"run": 908.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"went",
+"go",
+"relearning"
+],
+[
+2,
+"bury",
+"",
+"learning"
+],
+[
+3,
+"stop",
+"",
+"learning"
+],
+[
+4,
+"save",
+"",
+"relearning"
+],
+[
+5,
+"run",
+"",
+"relearning"
+],
+[
+6,
+"pick up",
+"",
+"review"
+]
+],
+"asked": {
+"went": 826.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"siege",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [
+[
+1,
+"bury",
+"",
+"learning"
+],
+[
+2,
+"siege",
+"",
+"review"
+],
+[
+3,
+"went",
+"go",
+"learning"
+],
+[
+4,
+"wander",
+"",
+"review"
+],
+[
+5,
+"pick up",
+"",
+"new"
+],
+[
+6,
+"stop",
+"",
+"learning"
+],
+[
+7,
+"shoe",
+"",
+"learning"
+]
+],
+"asked": {
+"siege": 22.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 5
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"siege",
+"",
+"review"
+],
+[
+2,
+"bury",
+"",
+"relearning"
+],
+[
+3,
+"save",
+"",
+"relearning"
+],
+[
+4,
+"shoe",
+"",
+"learning"
+],
+[
+5,
+"pick up",
+"",
+"relearning"
+],
+[
+6,
+"went",
+"go",
+"relearning"
+],
+[
+7,
+"stop",
+"",
+"new"
+],
+[
+8,
+"give up",
+"",
+"review"
+]
+],
+"asked": {
+"save": 202.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"shoe",
+"",
+"relearning"
+],
+[
+2,
+"save",
+"",
+"learning"
+],
+[
+3,
+"run",
+"",
+"relearning"
+],
+[
+4,
+"siege",
+"",
+"new"
+],
+[
+5,
+"stop",
+"",
+"relearning"
+],
+[
+6,
+"bury",
+"",
+"learning"
+],
+[
+7,
+"by the way",
+"",
+"review"
+],
+[
+8,
+"pick up",
+"",
+"learning"
+]
+],
+"asked": {
+"shoe": 933.0,
+"stop": 445.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 4
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"wander",
+"",
+"relearning"
+],
+[
+2,
+"save",
+"",
+"new"
+],
+[
+3,
+"give up",
+"",
+"learning"
+],
+[
+4,
+"pick up",
+"",
+"new"
+]
+],
+"asked": {
+"wander": 692.0,
+"save": 577.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"went",
+"go",
+"relearning"
+],
+[
+2,
+"save",
+"",
+"new"
+],
+[
+3,
+"give up",
+"",
+"review"
+],
+[
+4,
+"wander",
+"",
+"learning"
+],
+[
+5,
+"stop",
+"",
+"learning"
+],
+[
+6,
+"bury",
+"",
+"review"
+],
+[
+7,
+"siege",
+"",
+"relearning"
+],
+[
+8,
+"shoe",
+"",
+"new"
+]
+],
+"asked": {
+"save": 441.0,
+"wander": 539.0,
+"stop": 287.0,
+"siege": 110.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [
+[
+1,
+"give up",
+"",
+"new"
+],
+[
+2,
+"went",
+"go",
+"new"
+],
+[
+3,
+"stop",
+"",
+"new"
+],
+[
+4,
+"wander",
+"",
+"learning"
+],
+[
+5,
+"bury",
+"",
+"learning"
+],
+[
+6,
+"pick up",
+"",
+"relearning"
+]
+],
+"asked": {
+"went": 811.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"went",
+"go",
+"relearning"
+],
+[
+2,
+"save",
+"",
+"learning"
+],
+[
+3,
+"shoe",
+"",
+"new"
+],
+[
+4,
+"stop",
+"",
+"review"
+],
+[
+5,
+"give up",
+"",
+"review"
+],
+[
+6,
+"bury",
+"",
+"learning"
+],
+[
+7,
+"pick up",
+"",
+"review"
+]
+],
+"asked": {
+"save": 314.0,
+"shoe": 509.0,
+"give up": 517.0,
+"bury": 808.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 2
+},
+{
+"text": "They buried him at dawn.",
+"cards": [
+[
+1,
+"went",
+"go",
+"learning"
+],
+[
+2,
+"pick up",
+"",
+"review"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"bury",
+"",
+"review"
+]
+],
+"asked": {
+"bury": 604.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"siege",
+"",
+"review"
+],
+[
+2,
+"shoe",
+"",
+"new"
+]
+],
+"asked": {
+"shoe": 371.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [
+[
+1,
+"went",
+"go",
+"relearning"
+],
+[
+2,
+"siege",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"shoe",
+"",
+"review"
+],
+[
+2,
+"give up",
+"",
+"review"
+],
+[
+3,
+"pick up",
+"",
+"review"
+],
+[
+4,
+"by the way",
+"",
+"relearning"
+],
+[
+5,
+"went",
+"go",
+"learning"
+],
+[
+6,
+"run",
+"",
+"relearning"
+],
+[
+7,
+"save",
+"",
+"review"
+],
+[
+8,
+"bury",
+"",
+"new"
+]
+],
+"asked": {
+"save": 555.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "They buried him at dawn.",
+"cards": [
+[
+1,
+"bury",
+"",
+"review"
+],
+[
+2,
+"shoe",
+"",
+"new"
+],
+[
+3,
+"save",
+"",
+"relearning"
+],
+[
+4,
+"went",
+"go",
+"relearning"
+],
+[
+5,
+"siege",
+"",
+"new"
+],
+[
+6,
+"give up",
+"",
+"review"
+]
+],
+"asked": {
+"bury": 936.0,
+"save": 105.0,
+"went": 559.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"shoe",
+"",
+"review"
+],
+[
+2,
+"went",
+"go",
+"relearning"
+],
+[
+3,
+"stop",
+"",
+"relearning"
+],
+[
+4,
+"give up",
+"",
+"review"
+],
+[
+5,
+"bury",
+"",
+"relearning"
+],
+[
+6,
+"run",
+"",
+"review"
+],
+[
+7,
+"wander",
+"",
+"learning"
+]
+],
+"asked": {
+"shoe": 237.0,
+"went": 601.0,
+"stop": 535.0,
+"bury": 897.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"went",
+"go",
+"review"
+],
+[
+2,
+"by the way",
+"",
+"relearning"
+],
+[
+3,
+"bury",
+"",
+"relearning"
+],
+[
+4,
+"siege",
+"",
+"review"
+],
+[
+5,
+"save",
+"",
+"learning"
+],
+[
+6,
+"give up",
+"",
+"review"
+],
+[
+7,
+"pick up",
+"",
+"review"
+]
+],
+"asked": {
+"give up": 635.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"shoe",
+"",
+"learning"
+],
+[
+2,
+"went",
+"go",
+"relearning"
+],
+[
+3,
+"siege",
+"",
+"relearning"
+],
+[
+4,
+"bury",
+"",
+"learning"
+],
+[
+5,
+"stop",
+"",
+"learning"
+]
+],
+"asked": {
+"shoe": 692.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "Unstoppable.",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Take your shoes off.",
+"cards": [
+[
+1,
+"save",
+"",
+"new"
+],
+[
+2,
+"pick up",
+"",
+"learning"
+],
+[
+3,
+"give up",
+"",
+"learning"
+],
+[
+4,
+"by the way",
+"",
+"relearning"
+],
+[
+5,
+"wander",
+"",
+"learning"
+],
+[
+6,
+"shoe",
+"",
+"review"
+],
+[
+7,
+"run",
+"",
+"learning"
+]
+],
+"asked": {
+"by the way": 706.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "",
+"cards": [
+[
+1,
+"save",
+"",
+"review"
+]
+],
+"asked": {
+"save": 428.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [
+[
+1,
+"give up",
+"",
+"review"
+],
+[
+2,
+"save",
+"",
+"review"
+],
+[
+3,
+"bury",
+"",
+"review"
+],
+[
+4,
+"siege",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "She picked it up and left.",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Saving your game…",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"save",
+"",
+"learning"
+],
+[
+2,
+"went",
+"go",
+"new"
+],
+[
+3,
+"bury",
+"",
+"review"
+],
+[
+4,
+"wander",
+"",
+"learning"
+],
+[
+5,
+"give up",
+"",
+"relearning"
+],
+[
+6,
+"by the way",
+"",
+"review"
+],
+[
+7,
+"pick up",
+"",
+"relearning"
+]
+],
+"asked": {
+"save": 159.0,
+"wander": 871.0,
+"give up": 976.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Let's go now!",
+"cards": [
+[
+1,
+"run",
+"",
+"relearning"
+],
+[
+2,
+"went",
+"go",
+"new"
+],
+[
+3,
+"wander",
+"",
+"learning"
+],
+[
+4,
+"pick up",
+"",
+"new"
+],
+[
+5,
+"by the way",
+"",
+"review"
+],
+[
+6,
+"give up",
+"",
+"learning"
+]
+],
+"asked": {
+"went": 315.0,
+"pick up": 651.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 2
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"siege",
+"",
+"relearning"
+],
+[
+2,
+"wander",
+"",
+"new"
+],
+[
+3,
+"bury",
+"",
+"new"
+],
+[
+4,
+"run",
+"",
+"learning"
+]
+],
+"asked": {
+"run": 890.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"by the way",
+"",
+"learning"
+],
+[
+2,
+"pick up",
+"",
+"relearning"
+],
+[
+3,
+"shoe",
+"",
+"learning"
+],
+[
+4,
+"stop",
+"",
+"learning"
+],
+[
+5,
+"wander",
+"",
+"review"
+],
+[
+6,
+"give up",
+"",
+"relearning"
+]
+],
+"asked": {
+"stop": 719.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"by the way",
+"",
+"relearning"
+],
+[
+2,
+"run",
+"",
+"review"
+],
+[
+3,
+"wander",
+"",
+"relearning"
+],
+[
+4,
+"stop",
+"",
+"new"
+],
+[
+5,
+"bury",
+"",
+"learning"
+],
+[
+6,
+"give up",
+"",
+"relearning"
+],
+[
+7,
+"siege",
+"",
+"relearning"
+],
+[
+8,
+"shoe",
+"",
+"review"
+]
+],
+"asked": {
+"give up": 970.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 4
+},
+{
+"text": "Don’t stop!",
+"cards": [
+[
+1,
+"run",
+"",
+"relearning"
+],
+[
+2,
+"stop",
+"",
+"new"
+],
+[
+3,
+"by the way",
+"",
+"review"
+],
+[
+4,
+"give up",
+"",
+"new"
+]
+],
+"asked": {
+"by the way": 766.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 2
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"bury",
+"",
+"new"
+],
+[
+2,
+"pick up",
+"",
+"learning"
+],
+[
+3,
+"went",
+"go",
+"relearning"
+],
+[
+4,
+"run",
+"",
+"new"
+],
+[
+5,
+"wander",
+"",
+"review"
+],
+[
+6,
+"save",
+"",
+"review"
+],
+[
+7,
+"stop",
+"",
+"new"
+]
+],
+"asked": {
+"pick up": 398.0,
+"went": 724.0,
+"wander": 576.0,
+"save": 11.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"save",
+"",
+"new"
+],
+[
+2,
+"give up",
+"",
+"review"
+],
+[
+3,
+"pick up",
+"",
+"review"
+],
+[
+4,
+"stop",
+"",
+"learning"
+],
+[
+5,
+"wander",
+"",
+"new"
+]
+],
+"asked": {
+"stop": 121.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "They buried him at dawn.",
+"cards": [
+[
+1,
+"run",
+"",
+"learning"
+]
+],
+"asked": {
+"run": 911.0
+},
+"now": 1000.0,
+"last": 970.0,
+"want": 0
+},
+{
+"text": "They buried him at dawn.",
+"cards": [
+[
+1,
+"give up",
+"",
+"review"
+],
+[
+2,
+"went",
+"go",
+"relearning"
+],
+[
+3,
+"wander",
+"",
+"learning"
+],
+[
+4,
+"save",
+"",
+"relearning"
+],
+[
+5,
+"bury",
+"",
+"review"
+]
+],
+"asked": {
+"give up": 902.0,
+"wander": 521.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 5
+},
+{
+"text": "Stop wandering around, we're under siege!",
+"cards": [
+[
+1,
+"bury",
+"",
+"relearning"
+],
+[
+2,
+"wander",
+"",
+"new"
+],
+[
+3,
+"stop",
+"",
+"relearning"
+],
+[
+4,
+"went",
+"go",
+"relearning"
+],
+[
+5,
+"shoe",
+"",
+"new"
+],
+[
+6,
+"siege",
+"",
+"learning"
+],
+[
+7,
+"give up",
+"",
+"review"
+]
+],
+"asked": {
+"stop": 918.0,
+"siege": 209.0,
+"give up": 944.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 6
+},
+{
+"text": "Saving your game…",
+"cards": [
+[
+1,
+"went",
+"go",
+"review"
+],
+[
+2,
+"pick up",
+"",
+"new"
+],
+[
+3,
+"run",
+"",
+"learning"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "Never give up, soldier.",
+"cards": [
+[
+1,
+"stop",
+"",
+"learning"
+],
+[
+2,
+"wander",
+"",
+"learning"
+]
+],
+"asked": {
+"wander": 399.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "By the way, he's gone.",
+"cards": [
+[
+1,
+"siege",
+"",
+"new"
+],
+[
+2,
+"pick up",
+"",
+"learning"
+],
+[
+3,
+"run",
+"",
+"review"
+],
+[
+4,
+"give up",
+"",
+"relearning"
+],
+[
+5,
+"wander",
+"",
+"new"
+],
+[
+6,
+"shoe",
+"",
+"learning"
+],
+[
+7,
+"bury",
+"",
+"new"
+]
+],
+"asked": {},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+},
+{
+"text": "He runs fast",
+"cards": [
+[
+1,
+"stop",
+"",
+"relearning"
+],
+[
+2,
+"by the way",
+"",
+"learning"
+],
+[
+3,
+"give up",
+"",
+"learning"
+]
+],
+"asked": {
+"give up": 925.0
+},
+"now": 1000.0,
+"last": 0.0,
+"want": 0
+}
 ]
 }

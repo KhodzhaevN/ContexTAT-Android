@@ -14,7 +14,7 @@ here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 assets = os.path.join(here, "app", "src", "main", "assets")
 tests = os.path.join(here, "app", "src", "test", "resources")
 
-from contextat import phrasal, srs, textpick, translate  # noqa: E402
+from contextat import ingame, phrasal, srs, textpick, translate  # noqa: E402
 
 with open(os.path.join(assets, "phrasals.tsv"), "w", encoding="utf-8", newline="\n") as f:
     # наборы слов для правил поиска: «@имя · слова»; правила — phrasal._match и _is_noun
@@ -88,5 +88,17 @@ for i in range(240):
         a = a[:rng.randint(0, len(a))]
     live.append([a, b, textpick.same_text(a, b), textpick.is_growing(a, b)])
 
+# вопрос по слову прямо в субтитрах: какую карточку выбрать
+pool = [("wander", ""), ("siege", ""), ("stop", ""), ("give up", ""), ("bury", ""), ("went", "go"), ("pick up", ""), ("by the way", ""), ("save", ""), ("run", ""), ("shoe", "")]
+talk = ["Stop wandering around, we're under siege!", "They buried him at dawn.", "Never give up, soldier.", "Let's go now!", "Unstoppable.", "By the way, he's gone.",
+        "She picked it up and left.", "Saving your game…", "He runs fast", "Take your shoes off.", "Don’t stop!", ""]
+quiz = []
+for i in range(200):
+    deck = [{"id": k + 1, "term": t, "base": b, "state": rng.choice(["new", "learning", "review", "relearning"])} for k, (t, b) in enumerate(rng.sample(pool, rng.randint(0, 8)))]
+    asked = {c["term"]: float(rng.randint(0, 1000)) for c in deck if rng.random() < 0.3}
+    line, now, last = rng.choice(talk), 1000.0, rng.choice([0.0, 0.0, 0.0, 970.0])
+    got = ingame.pick(line, deck, asked, now, last)
+    quiz.append({"text": line, "cards": [[c["id"], c["term"], c["base"], c["state"]] for c in deck], "asked": asked, "now": now, "last": last, "want": got["id"] if got else 0})
+
 with open(os.path.join(tests, "core_cases.json"), "w", encoding="utf-8", newline="\n") as f:
-    json.dump({"srs": cards, "phrasal": ph, "text": text, "sentences": sent, "normalize": norm, "live": live}, f, ensure_ascii=False, indent=0)
+    json.dump({"srs": cards, "phrasal": ph, "text": text, "sentences": sent, "normalize": norm, "live": live, "ingame": quiz}, f, ensure_ascii=False, indent=0)

@@ -1,5 +1,6 @@
 package io.github.khodzhaevn.contextat
 
+import io.github.khodzhaevn.contextat.core.InGame
 import io.github.khodzhaevn.contextat.core.LiveText
 import io.github.khodzhaevn.contextat.core.Phrasals
 import io.github.khodzhaevn.contextat.core.Progress
@@ -44,7 +45,7 @@ class SameAsPcTest {
     }
 
     @Test fun phrasalVerbs() {
-        val ph = File("src/main/assets/phrasals.tsv").useLines { Phrasals(it.toList().asSequence()) }
+        val ph = phrasals()
         val a = core.getJSONArray("phrasal")
         for (i in 0 until a.length()) {
             val c = a.getJSONObject(i); val text = c.getString("text"); val tr = c.getString("tr"); val want = c.getJSONArray("groups")
@@ -72,5 +73,17 @@ class SameAsPcTest {
         for (i in 0 until a.length()) { val c = a.getJSONArray(i); val x = c.getString(0); val y = c.getString(1)
             assertEquals("та же? «$x» — «$y»", c.getBoolean(2), LiveText.same(x, y)); assertEquals("печатается? «$x» — «$y»", c.getBoolean(3), LiveText.growing(x, y)) }
         assertTrue(a.length() > 200)
+    }
+
+    private fun phrasals() = File("src/main/assets/phrasals.tsv").useLines { Phrasals(it.toList().asSequence()) }
+
+    @Test fun questionsInSubtitles() {
+        val ph = phrasals(); val a = core.getJSONArray("ingame"); var hits = 0
+        for (i in 0 until a.length()) { val o = a.getJSONObject(i)
+            val cards = o.getJSONArray("cards").let { c -> (0 until c.length()).map { k -> c.getJSONArray(k).let { InGame.Card(it.getLong(0), it.getString(1), it.getString(2), it.getString(3)) } } }
+            val asked = o.getJSONObject("asked").let { m -> m.keys().asSequence().associateWith { k -> m.getDouble(k) } }
+            val got = InGame.pick(o.getString("text"), cards, asked, o.getDouble("now"), o.getDouble("last"), ph)?.id ?: 0L
+            assertEquals(o.getString("text") + " " + cards, o.getLong("want"), got); if (got > 0) hits++ }
+        assertTrue(hits > 20)
     }
 }

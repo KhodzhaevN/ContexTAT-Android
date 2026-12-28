@@ -128,10 +128,12 @@ class Layer(c: Context, dim: Int, private val scope: CoroutineScope, private val
         addView(words)
         if (translation.isNotEmpty()) {
             addView(label(translation, size - 1, R.font.inter_regular, WordCard.MUTED).apply { setPadding(0, 5.px(), 0, 0); setLineSpacing(0f, 1.15f) })
-            addView(action("Фразу в словарь", WordCard.ACCENT) {}.apply {
+            val act = LinearLayout(context); addView(act)
+            act.addView(action("Фразу в словарь", WordCard.ACCENT) {}.apply {
                 setPadding(0, 0, 12.px(), 0); minHeight = 40.px()
                 setOnClickListener { this.text = if (context.app.savePhrase(text, translation)) "В словаре ✓" else "Уже в словаре"; setTextColor(WordCard.GOOD); isEnabled = false }
-            }, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT))
+            })
+            act.addView(action("Слушать", WordCard.MUTED) { context.app.speaker.say(text.replace('\n', ' ')) }.apply { minHeight = 40.px() })
         }
     }
 

@@ -25,6 +25,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
@@ -74,6 +75,7 @@ fun TodayScreen(onReview: () -> Unit, onSync: () -> Unit) {
             }
         }
         BubbleCard()
+        LiveCard()
         if (x != null && x.total > 0) Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Number("${x.streak}", if (x.streak == 0) "дней подряд" else "${days(x.streak)} подряд", Modifier.weight(1f))
             Number("${x.total}", plural(x.total, "слово", "слова", "слов"), Modifier.weight(1f))
@@ -95,18 +97,49 @@ private fun Number(value: String, label: String, modifier: Modifier) = Column(mo
     Text(label, style = MaterialTheme.typography.bodySmall, color = C.dim, maxLines = 1)
 }
 
-/** Главное, ради чего приложение: кнопка поверх игр и программ. */
+/** Включить кнопку перевода, а с [then] — сразу и живые субтитры: разрешения спросятся по дороге. */
 @Composable
-private fun BubbleCard() {
+private fun starter(then: String?): () -> Unit {
     val c = LocalContext.current
-    val on = BubbleService.running
     var why by remember { mutableStateOf(false) }
-    fun start() = c.startActivity(Intent(c, ConsentActivity::class.java))
+    fun start() = c.startActivity(Intent(c, ConsentActivity::class.java).putExtra("then", then))
     val overlay = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { if (Settings.canDrawOverlays(c)) start() }
     fun next() { if (Settings.canDrawOverlays(c)) start() else why = true }
     // уведомление нужно, чтобы выключить кнопку; откажут — она всё равно работает
     val notes = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { next() }
-    fun toggle(v: Boolean) { if (!v) BubbleService.stop(c) else if (Build.VERSION.SDK_INT >= 33) notes.launch(Manifest.permission.POST_NOTIFICATIONS) else next() }
+    if (why) AlertDialog(onDismissRequest = { why = false }, containerColor = C.panel,
+        title = { Text("Показ поверх других приложений") },
+        text = { Text("Android откроет настройки. Найдите ContexTAT, включите переключатель и вернитесь назад.", style = MaterialTheme.typography.bodyLarge) },
+        confirmButton = { TextButton(onClick = { why = false; overlay.launch(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:${c.packageName}"))) }) { Text("Открыть настройки") } },
+        dismissButton = { TextButton(onClick = { why = false }) { Text("Не сейчас") } })
+    return { if (Build.VERSION.SDK_INT >= 33) notes.launch(Manifest.permission.POST_NOTIFICATIONS) else next() }
+}
+
+/** Перевод субтитров на ходу: включается и отсюда, и из меню кнопки. */
+@Composable
+private fun LiveCard() {
+    val c = LocalContext.current; val on = BubbleService.subtitles; val start = starter("live")
+    fun toggle(v: Boolean) { if (v && !BubbleService.running) start() else if (v != on) BubbleService.live(c) }
+    Panel(Modifier.clip(RoundedCornerShape(20.dp)).clickable { toggle(!on) }, color = if (on) C.soft else C.card) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Icon(painterResource(R.drawable.ic_subs), contentDescription = null, tint = C.accent, modifier = Modifier.padding(8.dp).size(24.dp))
+            Text("Живые субтитры", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(horizontal = 14.dp).weight(1f))
+            Switch(checked = on, onCheckedChange = { toggle(it) })
+        }
+        if (on) Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            How("Тяните панель", "за ручку или любое место, кроме слов")
+            How("Коснитесь панели", "кнопки: пауза, прослушать, подсказки над словами, прошлые фразы")
+            How("Удерживайте панель", "рамка — откуда читать; размер, фон и ширина перевода")
+        } else Text("Перевод реплик и субтитров на ходу. Место, откуда читать, и место перевода выбираете прямо поверх игры или видео.",
+            style = MaterialTheme.typography.bodyMedium, color = C.muted, modifier = Modifier.padding(top = 12.dp))
+    }
+}
+
+/** Главное, ради чего приложение: кнопка поверх игр и программ. */
+@Composable
+private fun BubbleCard() {
+    val c = LocalContext.current; val on = BubbleService.running; val start = starter(null)
+    fun toggle(v: Boolean) { if (v) start() else BubbleService.stop(c) }
 
     Panel(Modifier.clip(RoundedCornerShape(20.dp)).clickable { toggle(!on) }, color = if (on) C.soft else C.card) {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -116,17 +149,11 @@ private fun BubbleCard() {
         }
         if (on) Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             How("Нажмите", "экран замрёт, любого слова можно коснуться")
-            How("Удерживайте", "живые субтитры: обвели место — перевод идёт сам")
+            How("Удерживайте", "меню: живые субтитры, открыть ContexTAT, убрать кнопку")
             How("Перетащите вниз", "кнопка уберётся")
-            if (BubbleService.subtitles) Text("Живые субтитры сейчас включены", style = MaterialTheme.typography.bodyMedium, color = C.good)
-        } else Text("Плавает поверх игр, книг и видео: перевод любого слова на экране и живые субтитры.",
+        } else Text("Плавает поверх игр, книг и видео: нажали — экран замер, коснулись слова — увидели перевод.",
             style = MaterialTheme.typography.bodyMedium, color = C.muted, modifier = Modifier.padding(top = 12.dp))
     }
-    if (why) AlertDialog(onDismissRequest = { why = false }, containerColor = C.panel,
-        title = { Text("Показ поверх других приложений") },
-        text = { Text("Android откроет настройки. Найдите ContexTAT, включите переключатель и вернитесь назад.", style = MaterialTheme.typography.bodyLarge) },
-        confirmButton = { TextButton(onClick = { why = false; overlay.launch(Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:${c.packageName}"))) }) { Text("Открыть настройки") } },
-        dismissButton = { TextButton(onClick = { why = false }) { Text("Не сейчас") } })
 }
 
 @Composable

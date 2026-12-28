@@ -28,6 +28,8 @@ class Phrasals(lines: Sequence<String>) {
         for (l in byForm.values) l.sortBy { -it.rest.size }      // «run out of» раньше «run out»
     }
 
+    fun has(key: String) = key in senses
+
     private fun String.parts() = split(' ').filter { it.isNotEmpty() }
 
     private class Words(val words: List<String>, val breaks: List<Boolean>)

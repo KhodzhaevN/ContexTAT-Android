@@ -142,6 +142,9 @@ class Store(context: Context) : SQLiteOpenHelper(context, "words.db", null, 1) {
             query("state='new'", tail = "ORDER BY created LIMIT $left")
     }
 
+    /** Для вопросов в субтитрах: всё, что пора повторить, и все новые слова — без дневного лимита, как на ПК. */
+    fun quizPool(): List<Word> = query("state='new' OR due<=${now()}", tail = "ORDER BY due")
+
     /** Через сколько секунд вернётся ближайшая карточка, которую учат сейчас; null — таких нет. */
     fun nextLearning(): Double? = scalar("SELECT MIN(due) FROM words WHERE state IN ('learning','relearning')").takeIf { it > 0 }?.let { it - now() }
 

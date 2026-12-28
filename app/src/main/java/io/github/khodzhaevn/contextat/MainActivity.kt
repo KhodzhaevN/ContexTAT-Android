@@ -81,6 +81,11 @@ class MainActivity : ComponentActivity() {
         app.sync.soon()
     }
 
-    override fun onStart() { super.onStart(); app.sync.soon() }
-    override fun onStop() { super.onStop(); app.sync.soon() }
+    override fun onStart() { super.onStart(); shown = true; app.sync.soon() }
+    override fun onStop() { super.onStop(); shown = false; app.sync.soon() }
+
+    companion object {
+        /** Главное окно приложения на экране. */
+        var shown = false; private set
+    }
 }

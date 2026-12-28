@@ -119,6 +119,20 @@ class Translator(context: Context) {
 
     suspend fun text(text: String): String = phrase(text).first
 
+    /** Готовый перевод фразы, если она уже встречалась. */
+    suspend fun ready(text: String): String? = withContext(Dispatchers.IO) { cached("t|${text.trim()}") }
+
+    /** Короткий перевод отдельных слов — подсказки над словами. Новые слова переводятся одним запросом. */
+    suspend fun hints(words: List<String>): Map<String, String> = withContext(Dispatchers.IO) {
+        val out = HashMap<String, String>(); val ask = ArrayList<String>()
+        for (w in words.map { it.trim().lowercase() }.distinct()) if (w.isNotEmpty()) cached("g|$w")?.let { out[w] = it } ?: ask.add(w)
+        if (ask.isEmpty()) return@withContext out
+        val (tr, model) = phrase(ask.joinToString("\n")); var lines = tr.split('\n').map { it.trim() }
+        if (lines.size != ask.size) lines = ask.map { phrase(it).first }          // сервис склеил строки
+        ask.zip(lines).forEach { (w, t) -> val v = t.trimEnd('.').lowercase(); if (v.isNotEmpty() && v != w) { out[w] = v; if (!model) keep("g|$w", v) } }
+        out
+    }
+
     private fun stem(w: String) = w.lowercase().let { if (it.length > 4) it.take(maxOf(3, it.length - 2)) else it }
 
     /** Какое из значений слова стоит в переводе всей фразы. */

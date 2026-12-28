@@ -3,21 +3,24 @@ package io.github.khodzhaevn.contextat.capture
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.PixelFormat
+import android.graphics.Point
 import android.graphics.Rect
 import android.hardware.display.DisplayManager
 import android.hardware.display.VirtualDisplay
 import android.media.Image
 import android.media.ImageReader
 import android.media.projection.MediaProjection
-import android.os.Build
 import android.os.Handler
 import android.os.HandlerThread
 import android.os.Looper
-import android.util.DisplayMetrics
-import android.view.WindowManager
+import android.view.Display
 import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withTimeoutOrNull
 import kotlin.coroutines.resume
+
+/** Размер всего экрана в его нынешнем положении. Спрашивается у самого экрана: служба без окна узнаёт о повороте с опозданием. */
+@Suppress("DEPRECATION")
+fun screenSize(c: Context): IntArray { val p = Point(); c.getSystemService(DisplayManager::class.java).getDisplay(Display.DEFAULT_DISPLAY).getRealSize(p); return intArrayOf(p.x, p.y) }
 
 /**
  * Снимок экрана по нажатию кнопки — и кадры подряд, пока включены живые субтитры.
@@ -38,13 +41,9 @@ class ScreenGrabber(private val c: Context, projection: MediaProjection) {
     }
 
     private fun measure(): Boolean {
-        val wm = c.getSystemService(WindowManager::class.java)
-        val m = DisplayMetrics()
-        @Suppress("DEPRECATION") wm.defaultDisplay.getRealMetrics(m)
-        val nw: Int; val nh: Int
-        if (Build.VERSION.SDK_INT >= 30) { val b = wm.maximumWindowMetrics.bounds; nw = b.width(); nh = b.height() } else { nw = m.widthPixels; nh = m.heightPixels }
+        val (nw, nh) = screenSize(c)
         val changed = nw != w || nh != h
-        w = nw; h = nh; dpi = m.densityDpi
+        w = nw; h = nh; dpi = c.resources.configuration.densityDpi
         return changed
     }
 

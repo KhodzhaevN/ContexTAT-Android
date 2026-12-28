@@ -58,5 +58,8 @@ class Prefs(context: Context) {
     var panelLand by str("panel_land", "")
     var liveTrain by bool("live_train", false)    // перевод скрыт, пока его не откроют
     var liveSize by int("live_size", 17)
+    var liveHints by bool("live_hints", false)    // перевод над незнакомыми словами, перевод фразы — касанием
+    var liveQuiz by bool("live_quiz", true)       // вопросы по словам, которые пора повторить
+    var liveBack by int("live_back", 0)           // насколько прозрачна панель, 0…3
     var tips by int("tips", 0)                    // сколько раз показали подсказку про кнопку
 }

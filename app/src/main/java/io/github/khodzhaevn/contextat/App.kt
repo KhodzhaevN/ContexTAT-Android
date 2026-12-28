@@ -63,6 +63,9 @@ class App : Application() {
         return if (w.length < 3) "A1" else LEVELS[(n ?: 6) - 1]
     }
 
+    /** Есть ли такое слово в английском. */
+    fun isWord(word: String): Boolean { val w = word.lowercase(); return w.length in 1..2 && w in SHORT || w.length > 2 && (w in levels || w.removeSuffix("'s") in levels || listOf("s", "es", "ed", "d", "ing", "ly", "'ll", "'re", "'ve", "'d", "n't").any { w.endsWith(it) && w.removeSuffix(it) in levels }) }
+
     /** Сохранить слово из карточки: целый фразовый глагол или само слово. true — новое. */
     fun save(info: WordInfo, phrasal: Phrasals.Found?, source: String): Boolean =
         if (phrasal != null) store.add(phrasal.phrasal, phrasal.phrasal, (listOf(phrasal.meaning) + phrasal.others).joinToString(", "), pos = "phrasal verb",
@@ -77,6 +80,7 @@ class App : Application() {
 
     companion object {
         const val CH_BUBBLE = "bubble"; const val CH_REMIND = "remind"; const val CH_UPDATE = "update"
+        private val SHORT = "a i am an as at be by do go he hi if in is it me my no of oh ok on or so to up us we ah ha hm".split(' ').toSet()
         val LEVELS = listOf("A1", "A2", "B1", "B2", "C1", "C2")
     }
 }
