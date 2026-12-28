@@ -1,0 +1,6983 @@
+{
+"srs": [
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 2,
+"now": 1798000000.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000330.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000330.0
+},
+"rating": 2,
+"now": 1798000001.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000331.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000331.0
+},
+"rating": 3,
+"now": 1798000002.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000602.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000602.0
+},
+"rating": 4,
+"now": 1798000003.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798345603.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798345603.0
+},
+"rating": 1,
+"now": 1798000004.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 5,
+"lapses": 1,
+"due": 1798000604.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 5,
+"lapses": 1,
+"due": 1798000604.0
+},
+"rating": 1,
+"now": 1798000005.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 6,
+"lapses": 1,
+"due": 1798000605.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 6,
+"lapses": 1,
+"due": 1798000605.0
+},
+"rating": 4,
+"now": 1798000006.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.3,
+"reps": 7,
+"lapses": 1,
+"due": 1798172806.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.3,
+"reps": 7,
+"lapses": 1,
+"due": 1798172806.0
+},
+"rating": 3,
+"now": 1798000007.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.6,
+"ease": 2.3,
+"reps": 8,
+"lapses": 1,
+"due": 1798397447.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.6,
+"ease": 2.3,
+"reps": 8,
+"lapses": 1,
+"due": 1798397447.0
+},
+"rating": 2,
+"now": 1798000008.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 5.6,
+"ease": 2.15,
+"reps": 9,
+"lapses": 1,
+"due": 1798483848.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 5.6,
+"ease": 2.15,
+"reps": 9,
+"lapses": 1,
+"due": 1798483848.0
+},
+"rating": 2,
+"now": 1798000009.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 6.72,
+"ease": 2.0,
+"reps": 10,
+"lapses": 1,
+"due": 1798580617.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 6.72,
+"ease": 2.0,
+"reps": 10,
+"lapses": 1,
+"due": 1798580617.0
+},
+"rating": 4,
+"now": 1798000010.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 18.7824,
+"ease": 2.15,
+"reps": 11,
+"lapses": 1,
+"due": 1799622809.36
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 18.7824,
+"ease": 2.15,
+"reps": 11,
+"lapses": 1,
+"due": 1799622809.36
+},
+"rating": 4,
+"now": 1798000011.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 56.159375999999995,
+"ease": 2.3,
+"reps": 12,
+"lapses": 1,
+"due": 1802852181.0864
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 4,
+"now": 1798000012.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798345612.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798345612.0
+},
+"rating": 2,
+"now": 1798000013.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 5.0,
+"ease": 2.35,
+"reps": 2,
+"lapses": 0,
+"due": 1798432013.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 5.0,
+"ease": 2.35,
+"reps": 2,
+"lapses": 0,
+"due": 1798432013.0
+},
+"rating": 2,
+"now": 1798000014.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 6.0,
+"ease": 2.2,
+"reps": 3,
+"lapses": 0,
+"due": 1798518414.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 6.0,
+"ease": 2.2,
+"reps": 3,
+"lapses": 0,
+"due": 1798518414.0
+},
+"rating": 2,
+"now": 1798000015.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 7.199999999999999,
+"ease": 2.0500000000000003,
+"reps": 4,
+"lapses": 0,
+"due": 1798622095.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 7.199999999999999,
+"ease": 2.0500000000000003,
+"reps": 4,
+"lapses": 0,
+"due": 1798622095.0
+},
+"rating": 4,
+"now": 1798000016.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 20.592,
+"ease": 2.2,
+"reps": 5,
+"lapses": 0,
+"due": 1799779164.8
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 20.592,
+"ease": 2.2,
+"reps": 5,
+"lapses": 0,
+"due": 1799779164.8
+},
+"rating": 1,
+"now": 1798000017.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 6.177599999999999,
+"ease": 2.0,
+"reps": 6,
+"lapses": 1,
+"due": 1798000617.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 6.177599999999999,
+"ease": 2.0,
+"reps": 6,
+"lapses": 1,
+"due": 1798000617.0
+},
+"rating": 1,
+"now": 1798000018.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 6.177599999999999,
+"ease": 2.0,
+"reps": 7,
+"lapses": 1,
+"due": 1798000618.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 6.177599999999999,
+"ease": 2.0,
+"reps": 7,
+"lapses": 1,
+"due": 1798000618.0
+},
+"rating": 2,
+"now": 1798000019.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 6.177599999999999,
+"ease": 2.0,
+"reps": 8,
+"lapses": 1,
+"due": 1798000619.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 6.177599999999999,
+"ease": 2.0,
+"reps": 8,
+"lapses": 1,
+"due": 1798000619.0
+},
+"rating": 1,
+"now": 1798000020.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 6.177599999999999,
+"ease": 2.0,
+"reps": 9,
+"lapses": 1,
+"due": 1798000620.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 6.177599999999999,
+"ease": 2.0,
+"reps": 9,
+"lapses": 1,
+"due": 1798000620.0
+},
+"rating": 3,
+"now": 1798000021.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 6.177599999999999,
+"ease": 2.0,
+"reps": 10,
+"lapses": 1,
+"due": 1798533765.64
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 6.177599999999999,
+"ease": 2.0,
+"reps": 10,
+"lapses": 1,
+"due": 1798533765.64
+},
+"rating": 1,
+"now": 1798000022.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.8532799999999996,
+"ease": 1.8,
+"reps": 11,
+"lapses": 2,
+"due": 1798000622.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.8532799999999996,
+"ease": 1.8,
+"reps": 11,
+"lapses": 2,
+"due": 1798000622.0
+},
+"rating": 3,
+"now": 1798000023.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.8532799999999996,
+"ease": 1.8,
+"reps": 12,
+"lapses": 2,
+"due": 1798160146.392
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 4,
+"now": 1798000024.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798345624.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798345624.0
+},
+"rating": 4,
+"now": 1798000025.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 13.78,
+"ease": 2.65,
+"reps": 2,
+"lapses": 0,
+"due": 1799190617.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 13.78,
+"ease": 2.65,
+"reps": 2,
+"lapses": 0,
+"due": 1799190617.0
+},
+"rating": 4,
+"now": 1798000026.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 50.1592,
+"ease": 2.8,
+"reps": 3,
+"lapses": 0,
+"due": 1802333780.88
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 50.1592,
+"ease": 2.8,
+"reps": 3,
+"lapses": 0,
+"due": 1802333780.88
+},
+"rating": 4,
+"now": 1798000027.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 192.36053199999998,
+"ease": 2.9499999999999997,
+"reps": 4,
+"lapses": 0,
+"due": 1814619976.9648
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 192.36053199999998,
+"ease": 2.9499999999999997,
+"reps": 4,
+"lapses": 0,
+"due": 1814619976.9648
+},
+"rating": 4,
+"now": 1798000028.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 775.2129439599998,
+"ease": 3.0999999999999996,
+"reps": 5,
+"lapses": 0,
+"due": 1864978426.358144
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 775.2129439599998,
+"ease": 3.0999999999999996,
+"reps": 5,
+"lapses": 0,
+"due": 1864978426.358144
+},
+"rating": 2,
+"now": 1798000029.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 930.2555327519998,
+"ease": 2.9499999999999997,
+"reps": 6,
+"lapses": 0,
+"due": 1878374107.0297728
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 930.2555327519998,
+"ease": 2.9499999999999997,
+"reps": 6,
+"lapses": 0,
+"due": 1878374107.0297728
+},
+"rating": 3,
+"now": 1798000030.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.9499999999999997,
+"reps": 7,
+"lapses": 0,
+"due": 1892608030.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.9499999999999997,
+"reps": 7,
+"lapses": 0,
+"due": 1892608030.0
+},
+"rating": 1,
+"now": 1798000031.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 328.5,
+"ease": 2.7499999999999996,
+"reps": 8,
+"lapses": 1,
+"due": 1798000631.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 328.5,
+"ease": 2.7499999999999996,
+"reps": 8,
+"lapses": 1,
+"due": 1798000631.0
+},
+"rating": 1,
+"now": 1798000032.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 328.5,
+"ease": 2.7499999999999996,
+"reps": 9,
+"lapses": 1,
+"due": 1798000632.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 328.5,
+"ease": 2.7499999999999996,
+"reps": 9,
+"lapses": 1,
+"due": 1798000632.0
+},
+"rating": 2,
+"now": 1798000033.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 328.5,
+"ease": 2.7499999999999996,
+"reps": 10,
+"lapses": 1,
+"due": 1798000633.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 328.5,
+"ease": 2.7499999999999996,
+"reps": 10,
+"lapses": 1,
+"due": 1798000633.0
+},
+"rating": 4,
+"now": 1798000034.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 492.75,
+"ease": 2.7499999999999996,
+"reps": 11,
+"lapses": 1,
+"due": 1840573634.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 492.75,
+"ease": 2.7499999999999996,
+"reps": 11,
+"lapses": 1,
+"due": 1840573634.0
+},
+"rating": 2,
+"now": 1798000035.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 591.3,
+"ease": 2.5999999999999996,
+"reps": 12,
+"lapses": 1,
+"due": 1849088355.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 3,
+"now": 1798000036.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000636.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000636.0
+},
+"rating": 4,
+"now": 1798000037.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798345637.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798345637.0
+},
+"rating": 3,
+"now": 1798000038.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798864038.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798864038.0
+},
+"rating": 4,
+"now": 1798000039.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 34.45,
+"ease": 2.65,
+"reps": 4,
+"lapses": 0,
+"due": 1800976519.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 34.45,
+"ease": 2.65,
+"reps": 4,
+"lapses": 0,
+"due": 1800976519.0
+},
+"rating": 4,
+"now": 1798000040.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 125.39800000000001,
+"ease": 2.8,
+"reps": 5,
+"lapses": 0,
+"due": 1808834427.2
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 125.39800000000001,
+"ease": 2.8,
+"reps": 5,
+"lapses": 0,
+"due": 1808834427.2
+},
+"rating": 3,
+"now": 1798000041.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 351.1144,
+"ease": 2.8,
+"reps": 6,
+"lapses": 0,
+"due": 1828336325.16
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 351.1144,
+"ease": 2.8,
+"reps": 6,
+"lapses": 0,
+"due": 1828336325.16
+},
+"rating": 4,
+"now": 1798000042.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.9499999999999997,
+"reps": 7,
+"lapses": 0,
+"due": 1892608042.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.9499999999999997,
+"reps": 7,
+"lapses": 0,
+"due": 1892608042.0
+},
+"rating": 2,
+"now": 1798000043.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.8,
+"reps": 8,
+"lapses": 0,
+"due": 1892608043.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.8,
+"reps": 8,
+"lapses": 0,
+"due": 1892608043.0
+},
+"rating": 3,
+"now": 1798000044.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.8,
+"reps": 9,
+"lapses": 0,
+"due": 1892608044.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.8,
+"reps": 9,
+"lapses": 0,
+"due": 1892608044.0
+},
+"rating": 1,
+"now": 1798000045.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 328.5,
+"ease": 2.5999999999999996,
+"reps": 10,
+"lapses": 1,
+"due": 1798000645.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 328.5,
+"ease": 2.5999999999999996,
+"reps": 10,
+"lapses": 1,
+"due": 1798000645.0
+},
+"rating": 3,
+"now": 1798000046.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 328.5,
+"ease": 2.5999999999999996,
+"reps": 11,
+"lapses": 1,
+"due": 1826382446.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 328.5,
+"ease": 2.5999999999999996,
+"reps": 11,
+"lapses": 1,
+"due": 1826382446.0
+},
+"rating": 2,
+"now": 1798000047.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 394.2,
+"ease": 2.4499999999999997,
+"reps": 12,
+"lapses": 1,
+"due": 1832058927.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 3,
+"now": 1798000048.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000648.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000648.0
+},
+"rating": 1,
+"now": 1798000049.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000109.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000109.0
+},
+"rating": 2,
+"now": 1798000050.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000380.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000380.0
+},
+"rating": 3,
+"now": 1798000051.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798000651.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798000651.0
+},
+"rating": 3,
+"now": 1798000052.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1798086452.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1798086452.0
+},
+"rating": 1,
+"now": 1798000053.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.3,
+"reps": 6,
+"lapses": 1,
+"due": 1798000653.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.3,
+"reps": 6,
+"lapses": 1,
+"due": 1798000653.0
+},
+"rating": 1,
+"now": 1798000054.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.3,
+"reps": 7,
+"lapses": 1,
+"due": 1798000654.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.3,
+"reps": 7,
+"lapses": 1,
+"due": 1798000654.0
+},
+"rating": 4,
+"now": 1798000055.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.3,
+"reps": 8,
+"lapses": 1,
+"due": 1798172855.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.3,
+"reps": 8,
+"lapses": 1,
+"due": 1798172855.0
+},
+"rating": 4,
+"now": 1798000056.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 6.369999999999999,
+"ease": 2.4499999999999997,
+"reps": 9,
+"lapses": 1,
+"due": 1798550424.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 6.369999999999999,
+"ease": 2.4499999999999997,
+"reps": 9,
+"lapses": 1,
+"due": 1798550424.0
+},
+"rating": 1,
+"now": 1798000057.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.9109999999999996,
+"ease": 2.2499999999999996,
+"reps": 10,
+"lapses": 2,
+"due": 1798000657.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.9109999999999996,
+"ease": 2.2499999999999996,
+"reps": 10,
+"lapses": 2,
+"due": 1798000657.0
+},
+"rating": 3,
+"now": 1798000058.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.9109999999999996,
+"ease": 2.2499999999999996,
+"reps": 11,
+"lapses": 2,
+"due": 1798165168.4
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.9109999999999996,
+"ease": 2.2499999999999996,
+"reps": 11,
+"lapses": 2,
+"due": 1798165168.4
+},
+"rating": 1,
+"now": 1798000059.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0499999999999994,
+"reps": 12,
+"lapses": 3,
+"due": 1798000659.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 4,
+"now": 1798000060.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798345660.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798345660.0
+},
+"rating": 2,
+"now": 1798000061.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 5.0,
+"ease": 2.35,
+"reps": 2,
+"lapses": 0,
+"due": 1798432061.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 5.0,
+"ease": 2.35,
+"reps": 2,
+"lapses": 0,
+"due": 1798432061.0
+},
+"rating": 1,
+"now": 1798000062.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.5,
+"ease": 2.15,
+"reps": 3,
+"lapses": 1,
+"due": 1798000662.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.5,
+"ease": 2.15,
+"reps": 3,
+"lapses": 1,
+"due": 1798000662.0
+},
+"rating": 3,
+"now": 1798000063.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.5,
+"ease": 2.15,
+"reps": 4,
+"lapses": 1,
+"due": 1798129663.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.5,
+"ease": 2.15,
+"reps": 4,
+"lapses": 1,
+"due": 1798129663.0
+},
+"rating": 4,
+"now": 1798000064.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.484999999999999,
+"ease": 2.3,
+"reps": 5,
+"lapses": 1,
+"due": 1798387568.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.484999999999999,
+"ease": 2.3,
+"reps": 5,
+"lapses": 1,
+"due": 1798387568.0
+},
+"rating": 4,
+"now": 1798000065.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 14.284724999999996,
+"ease": 2.4499999999999997,
+"reps": 6,
+"lapses": 1,
+"due": 1799234265.24
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 14.284724999999996,
+"ease": 2.4499999999999997,
+"reps": 6,
+"lapses": 1,
+"due": 1799234265.24
+},
+"rating": 1,
+"now": 1798000066.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 4.2854174999999985,
+"ease": 2.2499999999999996,
+"reps": 7,
+"lapses": 2,
+"due": 1798000666.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 4.2854174999999985,
+"ease": 2.2499999999999996,
+"reps": 7,
+"lapses": 2,
+"due": 1798000666.0
+},
+"rating": 1,
+"now": 1798000067.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 4.2854174999999985,
+"ease": 2.2499999999999996,
+"reps": 8,
+"lapses": 2,
+"due": 1798000667.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 4.2854174999999985,
+"ease": 2.2499999999999996,
+"reps": 8,
+"lapses": 2,
+"due": 1798000667.0
+},
+"rating": 1,
+"now": 1798000068.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 4.2854174999999985,
+"ease": 2.2499999999999996,
+"reps": 9,
+"lapses": 2,
+"due": 1798000668.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 4.2854174999999985,
+"ease": 2.2499999999999996,
+"reps": 9,
+"lapses": 2,
+"due": 1798000668.0
+},
+"rating": 4,
+"now": 1798000069.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 6.428126249999998,
+"ease": 2.2499999999999996,
+"reps": 10,
+"lapses": 2,
+"due": 1798555459.108
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 6.428126249999998,
+"ease": 2.2499999999999996,
+"reps": 10,
+"lapses": 2,
+"due": 1798555459.108
+},
+"rating": 3,
+"now": 1798000070.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 14.463284062499993,
+"ease": 2.2499999999999996,
+"reps": 11,
+"lapses": 2,
+"due": 1799249697.743
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 14.463284062499993,
+"ease": 2.2499999999999996,
+"reps": 11,
+"lapses": 2,
+"due": 1799249697.743
+},
+"rating": 3,
+"now": 1798000071.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 32.54238914062498,
+"ease": 2.2499999999999996,
+"reps": 12,
+"lapses": 2,
+"due": 1800811733.42175
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 2,
+"now": 1798000072.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000402.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000402.0
+},
+"rating": 1,
+"now": 1798000073.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000133.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000133.0
+},
+"rating": 3,
+"now": 1798000074.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000674.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000674.0
+},
+"rating": 1,
+"now": 1798000075.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798000135.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798000135.0
+},
+"rating": 1,
+"now": 1798000076.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1798000136.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1798000136.0
+},
+"rating": 1,
+"now": 1798000077.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 6,
+"lapses": 0,
+"due": 1798000137.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 6,
+"lapses": 0,
+"due": 1798000137.0
+},
+"rating": 1,
+"now": 1798000078.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 7,
+"lapses": 0,
+"due": 1798000138.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 7,
+"lapses": 0,
+"due": 1798000138.0
+},
+"rating": 2,
+"now": 1798000079.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 8,
+"lapses": 0,
+"due": 1798000409.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 8,
+"lapses": 0,
+"due": 1798000409.0
+},
+"rating": 4,
+"now": 1798000080.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 9,
+"lapses": 0,
+"due": 1798345680.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 9,
+"lapses": 0,
+"due": 1798345680.0
+},
+"rating": 3,
+"now": 1798000081.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 10,
+"lapses": 0,
+"due": 1798864081.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 10,
+"lapses": 0,
+"due": 1798864081.0
+},
+"rating": 3,
+"now": 1798000082.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 25.0,
+"ease": 2.5,
+"reps": 11,
+"lapses": 0,
+"due": 1800160082.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 25.0,
+"ease": 2.5,
+"reps": 11,
+"lapses": 0,
+"due": 1800160082.0
+},
+"rating": 2,
+"now": 1798000083.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 30.0,
+"ease": 2.35,
+"reps": 12,
+"lapses": 0,
+"due": 1800592083.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 1,
+"now": 1798000084.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000144.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000144.0
+},
+"rating": 3,
+"now": 1798000085.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000685.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000685.0
+},
+"rating": 3,
+"now": 1798000086.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798086486.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798086486.0
+},
+"rating": 3,
+"now": 1798000087.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.5,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798216087.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.5,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798216087.0
+},
+"rating": 2,
+"now": 1798000088.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 3.5,
+"ease": 2.35,
+"reps": 5,
+"lapses": 0,
+"due": 1798302488.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 3.5,
+"ease": 2.35,
+"reps": 5,
+"lapses": 0,
+"due": 1798302488.0
+},
+"rating": 4,
+"now": 1798000089.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 11.375,
+"ease": 2.5,
+"reps": 6,
+"lapses": 0,
+"due": 1798982889.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 11.375,
+"ease": 2.5,
+"reps": 6,
+"lapses": 0,
+"due": 1798982889.0
+},
+"rating": 4,
+"now": 1798000090.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 39.186875,
+"ease": 2.65,
+"reps": 7,
+"lapses": 0,
+"due": 1801385836.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 39.186875,
+"ease": 2.65,
+"reps": 7,
+"lapses": 0,
+"due": 1801385836.0
+},
+"rating": 4,
+"now": 1798000091.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 142.640225,
+"ease": 2.8,
+"reps": 8,
+"lapses": 0,
+"due": 1810324206.44
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 142.640225,
+"ease": 2.8,
+"reps": 8,
+"lapses": 0,
+"due": 1810324206.44
+},
+"rating": 4,
+"now": 1798000092.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 547.0252628749998,
+"ease": 2.9499999999999997,
+"reps": 9,
+"lapses": 0,
+"due": 1845263074.7124
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 547.0252628749998,
+"ease": 2.9499999999999997,
+"reps": 9,
+"lapses": 0,
+"due": 1845263074.7124
+},
+"rating": 1,
+"now": 1798000093.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 164.10757886249993,
+"ease": 2.7499999999999996,
+"reps": 10,
+"lapses": 1,
+"due": 1798000693.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 164.10757886249993,
+"ease": 2.7499999999999996,
+"reps": 10,
+"lapses": 1,
+"due": 1798000693.0
+},
+"rating": 3,
+"now": 1798000094.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 164.10757886249993,
+"ease": 2.7499999999999996,
+"reps": 11,
+"lapses": 1,
+"due": 1812178988.81372
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 164.10757886249993,
+"ease": 2.7499999999999996,
+"reps": 11,
+"lapses": 1,
+"due": 1812178988.81372
+},
+"rating": 4,
+"now": 1798000095.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 618.6855723116247,
+"ease": 2.8999999999999995,
+"reps": 12,
+"lapses": 1,
+"due": 1851454528.4477243
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 2,
+"now": 1798000096.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000426.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000426.0
+},
+"rating": 3,
+"now": 1798000097.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000697.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000697.0
+},
+"rating": 4,
+"now": 1798000098.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798345698.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798345698.0
+},
+"rating": 3,
+"now": 1798000099.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798864099.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798864099.0
+},
+"rating": 3,
+"now": 1798000100.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 25.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1800160100.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 25.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1800160100.0
+},
+"rating": 3,
+"now": 1798000101.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 62.5,
+"ease": 2.5,
+"reps": 6,
+"lapses": 0,
+"due": 1803400101.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 62.5,
+"ease": 2.5,
+"reps": 6,
+"lapses": 0,
+"due": 1803400101.0
+},
+"rating": 1,
+"now": 1798000102.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 18.75,
+"ease": 2.3,
+"reps": 7,
+"lapses": 1,
+"due": 1798000702.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 18.75,
+"ease": 2.3,
+"reps": 7,
+"lapses": 1,
+"due": 1798000702.0
+},
+"rating": 4,
+"now": 1798000103.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 28.125,
+"ease": 2.3,
+"reps": 8,
+"lapses": 1,
+"due": 1800430103.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 28.125,
+"ease": 2.3,
+"reps": 8,
+"lapses": 1,
+"due": 1800430103.0
+},
+"rating": 3,
+"now": 1798000104.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 64.6875,
+"ease": 2.3,
+"reps": 9,
+"lapses": 1,
+"due": 1803589104.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 64.6875,
+"ease": 2.3,
+"reps": 9,
+"lapses": 1,
+"due": 1803589104.0
+},
+"rating": 1,
+"now": 1798000105.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 19.40625,
+"ease": 2.0999999999999996,
+"reps": 10,
+"lapses": 2,
+"due": 1798000705.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 19.40625,
+"ease": 2.0999999999999996,
+"reps": 10,
+"lapses": 2,
+"due": 1798000705.0
+},
+"rating": 4,
+"now": 1798000106.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 29.109375,
+"ease": 2.0999999999999996,
+"reps": 11,
+"lapses": 2,
+"due": 1800515156.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 29.109375,
+"ease": 2.0999999999999996,
+"reps": 11,
+"lapses": 2,
+"due": 1800515156.0
+},
+"rating": 2,
+"now": 1798000107.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 34.93125,
+"ease": 1.9499999999999997,
+"reps": 12,
+"lapses": 2,
+"due": 1801018167.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 1,
+"now": 1798000108.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000168.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000168.0
+},
+"rating": 3,
+"now": 1798000109.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000709.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000709.0
+},
+"rating": 4,
+"now": 1798000110.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798345710.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798345710.0
+},
+"rating": 3,
+"now": 1798000111.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798864111.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798864111.0
+},
+"rating": 3,
+"now": 1798000112.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 25.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1800160112.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 25.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1800160112.0
+},
+"rating": 3,
+"now": 1798000113.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 62.5,
+"ease": 2.5,
+"reps": 6,
+"lapses": 0,
+"due": 1803400113.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 62.5,
+"ease": 2.5,
+"reps": 6,
+"lapses": 0,
+"due": 1803400113.0
+},
+"rating": 4,
+"now": 1798000114.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 215.3125,
+"ease": 2.65,
+"reps": 7,
+"lapses": 0,
+"due": 1816603114.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 215.3125,
+"ease": 2.65,
+"reps": 7,
+"lapses": 0,
+"due": 1816603114.0
+},
+"rating": 1,
+"now": 1798000115.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 64.59375,
+"ease": 2.4499999999999997,
+"reps": 8,
+"lapses": 1,
+"due": 1798000715.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 64.59375,
+"ease": 2.4499999999999997,
+"reps": 8,
+"lapses": 1,
+"due": 1798000715.0
+},
+"rating": 1,
+"now": 1798000116.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 64.59375,
+"ease": 2.4499999999999997,
+"reps": 9,
+"lapses": 1,
+"due": 1798000716.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 64.59375,
+"ease": 2.4499999999999997,
+"reps": 9,
+"lapses": 1,
+"due": 1798000716.0
+},
+"rating": 1,
+"now": 1798000117.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 64.59375,
+"ease": 2.4499999999999997,
+"reps": 10,
+"lapses": 1,
+"due": 1798000717.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 64.59375,
+"ease": 2.4499999999999997,
+"reps": 10,
+"lapses": 1,
+"due": 1798000717.0
+},
+"rating": 3,
+"now": 1798000118.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 64.59375,
+"ease": 2.4499999999999997,
+"reps": 11,
+"lapses": 1,
+"due": 1803581018.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 64.59375,
+"ease": 2.4499999999999997,
+"reps": 11,
+"lapses": 1,
+"due": 1803581018.0
+},
+"rating": 3,
+"now": 1798000119.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 158.2546875,
+"ease": 2.4499999999999997,
+"reps": 12,
+"lapses": 1,
+"due": 1811673324.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 4,
+"now": 1798000120.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798345720.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798345720.0
+},
+"rating": 3,
+"now": 1798000121.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798864121.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798864121.0
+},
+"rating": 3,
+"now": 1798000122.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 25.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1800160122.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 25.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1800160122.0
+},
+"rating": 2,
+"now": 1798000123.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 30.0,
+"ease": 2.35,
+"reps": 4,
+"lapses": 0,
+"due": 1800592123.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 30.0,
+"ease": 2.35,
+"reps": 4,
+"lapses": 0,
+"due": 1800592123.0
+},
+"rating": 3,
+"now": 1798000124.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 70.5,
+"ease": 2.35,
+"reps": 5,
+"lapses": 0,
+"due": 1804091324.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 70.5,
+"ease": 2.35,
+"reps": 5,
+"lapses": 0,
+"due": 1804091324.0
+},
+"rating": 2,
+"now": 1798000125.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 84.6,
+"ease": 2.2,
+"reps": 6,
+"lapses": 0,
+"due": 1805309565.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 84.6,
+"ease": 2.2,
+"reps": 6,
+"lapses": 0,
+"due": 1805309565.0
+},
+"rating": 3,
+"now": 1798000126.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 186.12,
+"ease": 2.2,
+"reps": 7,
+"lapses": 0,
+"due": 1814080894.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 186.12,
+"ease": 2.2,
+"reps": 7,
+"lapses": 0,
+"due": 1814080894.0
+},
+"rating": 3,
+"now": 1798000127.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 409.46400000000006,
+"ease": 2.2,
+"reps": 8,
+"lapses": 0,
+"due": 1833377816.6
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 409.46400000000006,
+"ease": 2.2,
+"reps": 8,
+"lapses": 0,
+"due": 1833377816.6
+},
+"rating": 3,
+"now": 1798000128.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 900.8208000000002,
+"ease": 2.2,
+"reps": 9,
+"lapses": 0,
+"due": 1875831045.1200001
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 900.8208000000002,
+"ease": 2.2,
+"reps": 9,
+"lapses": 0,
+"due": 1875831045.1200001
+},
+"rating": 3,
+"now": 1798000129.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.2,
+"reps": 10,
+"lapses": 0,
+"due": 1892608129.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.2,
+"reps": 10,
+"lapses": 0,
+"due": 1892608129.0
+},
+"rating": 4,
+"now": 1798000130.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.35,
+"reps": 11,
+"lapses": 0,
+"due": 1892608130.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.35,
+"reps": 11,
+"lapses": 0,
+"due": 1892608130.0
+},
+"rating": 1,
+"now": 1798000131.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 328.5,
+"ease": 2.15,
+"reps": 12,
+"lapses": 1,
+"due": 1798000731.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 1,
+"now": 1798000132.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000192.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000192.0
+},
+"rating": 2,
+"now": 1798000133.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000463.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000463.0
+},
+"rating": 3,
+"now": 1798000134.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000734.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000734.0
+},
+"rating": 2,
+"now": 1798000135.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798000735.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798000735.0
+},
+"rating": 3,
+"now": 1798000136.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1798086536.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1798086536.0
+},
+"rating": 2,
+"now": 1798000137.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.35,
+"reps": 6,
+"lapses": 0,
+"due": 1798172937.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.35,
+"reps": 6,
+"lapses": 0,
+"due": 1798172937.0
+},
+"rating": 3,
+"now": 1798000138.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.7,
+"ease": 2.35,
+"reps": 7,
+"lapses": 0,
+"due": 1798406218.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.7,
+"ease": 2.35,
+"reps": 7,
+"lapses": 0,
+"due": 1798406218.0
+},
+"rating": 2,
+"now": 1798000139.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 5.7,
+"ease": 2.2,
+"reps": 8,
+"lapses": 0,
+"due": 1798492619.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 5.7,
+"ease": 2.2,
+"reps": 8,
+"lapses": 0,
+"due": 1798492619.0
+},
+"rating": 4,
+"now": 1798000140.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 17.413500000000003,
+"ease": 2.35,
+"reps": 9,
+"lapses": 0,
+"due": 1799504666.4
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 17.413500000000003,
+"ease": 2.35,
+"reps": 9,
+"lapses": 0,
+"due": 1799504666.4
+},
+"rating": 1,
+"now": 1798000141.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 5.224050000000001,
+"ease": 2.15,
+"reps": 10,
+"lapses": 1,
+"due": 1798000741.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 5.224050000000001,
+"ease": 2.15,
+"reps": 10,
+"lapses": 1,
+"due": 1798000741.0
+},
+"rating": 1,
+"now": 1798000142.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 5.224050000000001,
+"ease": 2.15,
+"reps": 11,
+"lapses": 1,
+"due": 1798000742.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 5.224050000000001,
+"ease": 2.15,
+"reps": 11,
+"lapses": 1,
+"due": 1798000742.0
+},
+"rating": 3,
+"now": 1798000143.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 5.224050000000001,
+"ease": 2.15,
+"reps": 12,
+"lapses": 1,
+"due": 1798451500.92
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 3,
+"now": 1798000144.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000744.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000744.0
+},
+"rating": 2,
+"now": 1798000145.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000745.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000745.0
+},
+"rating": 4,
+"now": 1798000146.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798345746.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798345746.0
+},
+"rating": 2,
+"now": 1798000147.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 5.0,
+"ease": 2.35,
+"reps": 4,
+"lapses": 0,
+"due": 1798432147.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 5.0,
+"ease": 2.35,
+"reps": 4,
+"lapses": 0,
+"due": 1798432147.0
+},
+"rating": 1,
+"now": 1798000148.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.5,
+"ease": 2.15,
+"reps": 5,
+"lapses": 1,
+"due": 1798000748.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.5,
+"ease": 2.15,
+"reps": 5,
+"lapses": 1,
+"due": 1798000748.0
+},
+"rating": 3,
+"now": 1798000149.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.5,
+"ease": 2.15,
+"reps": 6,
+"lapses": 1,
+"due": 1798129749.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.5,
+"ease": 2.15,
+"reps": 6,
+"lapses": 1,
+"due": 1798129749.0
+},
+"rating": 2,
+"now": 1798000150.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.5,
+"ease": 2.0,
+"reps": 7,
+"lapses": 1,
+"due": 1798216150.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.5,
+"ease": 2.0,
+"reps": 7,
+"lapses": 1,
+"due": 1798216150.0
+},
+"rating": 4,
+"now": 1798000151.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 6.9875,
+"ease": 2.15,
+"reps": 8,
+"lapses": 1,
+"due": 1798603871.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 6.9875,
+"ease": 2.15,
+"reps": 8,
+"lapses": 1,
+"due": 1798603871.0
+},
+"rating": 3,
+"now": 1798000152.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 15.023124999999999,
+"ease": 2.15,
+"reps": 9,
+"lapses": 1,
+"due": 1799298150.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 15.023124999999999,
+"ease": 2.15,
+"reps": 9,
+"lapses": 1,
+"due": 1799298150.0
+},
+"rating": 2,
+"now": 1798000153.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 18.027749999999997,
+"ease": 2.0,
+"reps": 10,
+"lapses": 1,
+"due": 1799557750.6
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 18.027749999999997,
+"ease": 2.0,
+"reps": 10,
+"lapses": 1,
+"due": 1799557750.6
+},
+"rating": 1,
+"now": 1798000154.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 5.408324999999999,
+"ease": 1.8,
+"reps": 11,
+"lapses": 2,
+"due": 1798000754.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 5.408324999999999,
+"ease": 1.8,
+"reps": 11,
+"lapses": 2,
+"due": 1798000754.0
+},
+"rating": 1,
+"now": 1798000155.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 5.408324999999999,
+"ease": 1.8,
+"reps": 12,
+"lapses": 2,
+"due": 1798000755.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 2,
+"now": 1798000156.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000486.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000486.0
+},
+"rating": 3,
+"now": 1798000157.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000757.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000757.0
+},
+"rating": 2,
+"now": 1798000158.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000758.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000758.0
+},
+"rating": 3,
+"now": 1798000159.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798086559.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798086559.0
+},
+"rating": 3,
+"now": 1798000160.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.5,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1798216160.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.5,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1798216160.0
+},
+"rating": 1,
+"now": 1798000161.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.3,
+"reps": 6,
+"lapses": 1,
+"due": 1798000761.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.3,
+"reps": 6,
+"lapses": 1,
+"due": 1798000761.0
+},
+"rating": 3,
+"now": 1798000162.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.3,
+"reps": 7,
+"lapses": 1,
+"due": 1798086562.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.3,
+"reps": 7,
+"lapses": 1,
+"due": 1798086562.0
+},
+"rating": 2,
+"now": 1798000163.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.15,
+"reps": 8,
+"lapses": 1,
+"due": 1798172963.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.15,
+"reps": 8,
+"lapses": 1,
+"due": 1798172963.0
+},
+"rating": 4,
+"now": 1798000164.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 5.9799999999999995,
+"ease": 2.3,
+"reps": 9,
+"lapses": 1,
+"due": 1798516836.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 5.9799999999999995,
+"ease": 2.3,
+"reps": 9,
+"lapses": 1,
+"due": 1798516836.0
+},
+"rating": 3,
+"now": 1798000165.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 13.753999999999998,
+"ease": 2.3,
+"reps": 10,
+"lapses": 1,
+"due": 1799188510.6
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 13.753999999999998,
+"ease": 2.3,
+"reps": 10,
+"lapses": 1,
+"due": 1799188510.6
+},
+"rating": 3,
+"now": 1798000166.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 31.634199999999993,
+"ease": 2.3,
+"reps": 11,
+"lapses": 1,
+"due": 1800733360.88
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 31.634199999999993,
+"ease": 2.3,
+"reps": 11,
+"lapses": 1,
+"due": 1800733360.88
+},
+"rating": 4,
+"now": 1798000167.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 100.75492699999998,
+"ease": 2.4499999999999997,
+"reps": 12,
+"lapses": 1,
+"due": 1806705392.6928
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 3,
+"now": 1798000168.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000768.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000768.0
+},
+"rating": 4,
+"now": 1798000169.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798345769.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798345769.0
+},
+"rating": 3,
+"now": 1798000170.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798864170.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798864170.0
+},
+"rating": 4,
+"now": 1798000171.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 34.45,
+"ease": 2.65,
+"reps": 4,
+"lapses": 0,
+"due": 1800976651.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 34.45,
+"ease": 2.65,
+"reps": 4,
+"lapses": 0,
+"due": 1800976651.0
+},
+"rating": 4,
+"now": 1798000172.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 125.39800000000001,
+"ease": 2.8,
+"reps": 5,
+"lapses": 0,
+"due": 1808834559.2
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 125.39800000000001,
+"ease": 2.8,
+"reps": 5,
+"lapses": 0,
+"due": 1808834559.2
+},
+"rating": 1,
+"now": 1798000173.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 37.6194,
+"ease": 2.5999999999999996,
+"reps": 6,
+"lapses": 1,
+"due": 1798000773.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 37.6194,
+"ease": 2.5999999999999996,
+"reps": 6,
+"lapses": 1,
+"due": 1798000773.0
+},
+"rating": 4,
+"now": 1798000174.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 56.4291,
+"ease": 2.5999999999999996,
+"reps": 7,
+"lapses": 1,
+"due": 1802875648.24
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 56.4291,
+"ease": 2.5999999999999996,
+"reps": 7,
+"lapses": 1,
+"due": 1802875648.24
+},
+"rating": 2,
+"now": 1798000175.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 67.71491999999999,
+"ease": 2.4499999999999997,
+"reps": 8,
+"lapses": 1,
+"due": 1803850744.088
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 67.71491999999999,
+"ease": 2.4499999999999997,
+"reps": 8,
+"lapses": 1,
+"due": 1803850744.088
+},
+"rating": 2,
+"now": 1798000176.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 81.25790399999998,
+"ease": 2.3,
+"reps": 9,
+"lapses": 1,
+"due": 1805020858.9056
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 81.25790399999998,
+"ease": 2.3,
+"reps": 9,
+"lapses": 1,
+"due": 1805020858.9056
+},
+"rating": 1,
+"now": 1798000177.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 24.377371199999995,
+"ease": 2.0999999999999996,
+"reps": 10,
+"lapses": 2,
+"due": 1798000777.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 24.377371199999995,
+"ease": 2.0999999999999996,
+"reps": 10,
+"lapses": 2,
+"due": 1798000777.0
+},
+"rating": 4,
+"now": 1798000178.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 36.56605679999999,
+"ease": 2.0999999999999996,
+"reps": 11,
+"lapses": 2,
+"due": 1801159485.30752
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 36.56605679999999,
+"ease": 2.0999999999999996,
+"reps": 11,
+"lapses": 2,
+"due": 1801159485.30752
+},
+"rating": 4,
+"now": 1798000179.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 106.95571613999995,
+"ease": 2.2499999999999996,
+"reps": 12,
+"lapses": 2,
+"due": 1807241152.874496
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 2,
+"now": 1798000180.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000510.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000510.0
+},
+"rating": 1,
+"now": 1798000181.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000241.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000241.0
+},
+"rating": 4,
+"now": 1798000182.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798345782.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798345782.0
+},
+"rating": 3,
+"now": 1798000183.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798864183.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798864183.0
+},
+"rating": 3,
+"now": 1798000184.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 25.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1800160184.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 25.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1800160184.0
+},
+"rating": 2,
+"now": 1798000185.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 30.0,
+"ease": 2.35,
+"reps": 6,
+"lapses": 0,
+"due": 1800592185.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 30.0,
+"ease": 2.35,
+"reps": 6,
+"lapses": 0,
+"due": 1800592185.0
+},
+"rating": 1,
+"now": 1798000186.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 9.0,
+"ease": 2.15,
+"reps": 7,
+"lapses": 1,
+"due": 1798000786.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 9.0,
+"ease": 2.15,
+"reps": 7,
+"lapses": 1,
+"due": 1798000786.0
+},
+"rating": 3,
+"now": 1798000187.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 9.0,
+"ease": 2.15,
+"reps": 8,
+"lapses": 1,
+"due": 1798777787.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 9.0,
+"ease": 2.15,
+"reps": 8,
+"lapses": 1,
+"due": 1798777787.0
+},
+"rating": 1,
+"now": 1798000188.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 2.6999999999999997,
+"ease": 1.95,
+"reps": 9,
+"lapses": 2,
+"due": 1798000788.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 2.6999999999999997,
+"ease": 1.95,
+"reps": 9,
+"lapses": 2,
+"due": 1798000788.0
+},
+"rating": 2,
+"now": 1798000189.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 2.6999999999999997,
+"ease": 1.95,
+"reps": 10,
+"lapses": 2,
+"due": 1798000789.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 2.6999999999999997,
+"ease": 1.95,
+"reps": 10,
+"lapses": 2,
+"due": 1798000789.0
+},
+"rating": 1,
+"now": 1798000190.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 2.6999999999999997,
+"ease": 1.95,
+"reps": 11,
+"lapses": 2,
+"due": 1798000790.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 2.6999999999999997,
+"ease": 1.95,
+"reps": 11,
+"lapses": 2,
+"due": 1798000790.0
+},
+"rating": 1,
+"now": 1798000191.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 2.6999999999999997,
+"ease": 1.95,
+"reps": 12,
+"lapses": 2,
+"due": 1798000791.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 2,
+"now": 1798000192.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000522.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000522.0
+},
+"rating": 4,
+"now": 1798000193.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798345793.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798345793.0
+},
+"rating": 1,
+"now": 1798000194.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 3,
+"lapses": 1,
+"due": 1798000794.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 3,
+"lapses": 1,
+"due": 1798000794.0
+},
+"rating": 1,
+"now": 1798000195.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 4,
+"lapses": 1,
+"due": 1798000795.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 4,
+"lapses": 1,
+"due": 1798000795.0
+},
+"rating": 4,
+"now": 1798000196.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.3,
+"reps": 5,
+"lapses": 1,
+"due": 1798172996.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.3,
+"reps": 5,
+"lapses": 1,
+"due": 1798172996.0
+},
+"rating": 1,
+"now": 1798000197.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 6,
+"lapses": 2,
+"due": 1798000797.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 6,
+"lapses": 2,
+"due": 1798000797.0
+},
+"rating": 2,
+"now": 1798000198.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 7,
+"lapses": 2,
+"due": 1798000798.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 7,
+"lapses": 2,
+"due": 1798000798.0
+},
+"rating": 3,
+"now": 1798000199.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 8,
+"lapses": 2,
+"due": 1798086599.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 8,
+"lapses": 2,
+"due": 1798086599.0
+},
+"rating": 2,
+"now": 1798000200.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 1.9499999999999997,
+"reps": 9,
+"lapses": 2,
+"due": 1798173000.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 1.9499999999999997,
+"reps": 9,
+"lapses": 2,
+"due": 1798173000.0
+},
+"rating": 1,
+"now": 1798000201.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 1.7499999999999998,
+"reps": 10,
+"lapses": 3,
+"due": 1798000801.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 1.7499999999999998,
+"reps": 10,
+"lapses": 3,
+"due": 1798000801.0
+},
+"rating": 4,
+"now": 1798000202.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 1.7499999999999998,
+"reps": 11,
+"lapses": 3,
+"due": 1798173002.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 1.7499999999999998,
+"reps": 11,
+"lapses": 3,
+"due": 1798173002.0
+},
+"rating": 1,
+"now": 1798000203.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 1.5499999999999998,
+"reps": 12,
+"lapses": 4,
+"due": 1798000803.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 1,
+"now": 1798000204.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000264.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000264.0
+},
+"rating": 3,
+"now": 1798000205.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000805.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000805.0
+},
+"rating": 2,
+"now": 1798000206.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000806.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000806.0
+},
+"rating": 3,
+"now": 1798000207.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798086607.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798086607.0
+},
+"rating": 4,
+"now": 1798000208.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 3.445,
+"ease": 2.65,
+"reps": 5,
+"lapses": 0,
+"due": 1798297856.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 3.445,
+"ease": 2.65,
+"reps": 5,
+"lapses": 0,
+"due": 1798297856.0
+},
+"rating": 1,
+"now": 1798000209.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0334999999999999,
+"ease": 2.4499999999999997,
+"reps": 6,
+"lapses": 1,
+"due": 1798000809.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0334999999999999,
+"ease": 2.4499999999999997,
+"reps": 6,
+"lapses": 1,
+"due": 1798000809.0
+},
+"rating": 3,
+"now": 1798000210.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.0334999999999999,
+"ease": 2.4499999999999997,
+"reps": 7,
+"lapses": 1,
+"due": 1798089504.4
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.0334999999999999,
+"ease": 2.4499999999999997,
+"reps": 7,
+"lapses": 1,
+"due": 1798089504.4
+},
+"rating": 2,
+"now": 1798000211.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.0335,
+"ease": 2.3,
+"reps": 8,
+"lapses": 1,
+"due": 1798175905.4
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.0335,
+"ease": 2.3,
+"reps": 8,
+"lapses": 1,
+"due": 1798175905.4
+},
+"rating": 2,
+"now": 1798000212.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 3.0335,
+"ease": 2.15,
+"reps": 9,
+"lapses": 1,
+"due": 1798262306.4
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 3.0335,
+"ease": 2.15,
+"reps": 9,
+"lapses": 1,
+"due": 1798262306.4
+},
+"rating": 1,
+"now": 1798000213.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 1.95,
+"reps": 10,
+"lapses": 2,
+"due": 1798000813.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 1.95,
+"reps": 10,
+"lapses": 2,
+"due": 1798000813.0
+},
+"rating": 1,
+"now": 1798000214.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 1.95,
+"reps": 11,
+"lapses": 2,
+"due": 1798000814.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 1.95,
+"reps": 11,
+"lapses": 2,
+"due": 1798000814.0
+},
+"rating": 2,
+"now": 1798000215.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 1.95,
+"reps": 12,
+"lapses": 2,
+"due": 1798000815.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 2,
+"now": 1798000216.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000546.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000546.0
+},
+"rating": 3,
+"now": 1798000217.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000817.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000817.0
+},
+"rating": 2,
+"now": 1798000218.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000818.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798000818.0
+},
+"rating": 1,
+"now": 1798000219.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798000279.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 4,
+"lapses": 0,
+"due": 1798000279.0
+},
+"rating": 4,
+"now": 1798000220.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1798345820.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1798345820.0
+},
+"rating": 4,
+"now": 1798000221.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 13.78,
+"ease": 2.65,
+"reps": 6,
+"lapses": 0,
+"due": 1799190813.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 13.78,
+"ease": 2.65,
+"reps": 6,
+"lapses": 0,
+"due": 1799190813.0
+},
+"rating": 1,
+"now": 1798000222.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 4.1339999999999995,
+"ease": 2.4499999999999997,
+"reps": 7,
+"lapses": 1,
+"due": 1798000822.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 4.1339999999999995,
+"ease": 2.4499999999999997,
+"reps": 7,
+"lapses": 1,
+"due": 1798000822.0
+},
+"rating": 3,
+"now": 1798000223.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.1339999999999995,
+"ease": 2.4499999999999997,
+"reps": 8,
+"lapses": 1,
+"due": 1798357400.6
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.1339999999999995,
+"ease": 2.4499999999999997,
+"reps": 8,
+"lapses": 1,
+"due": 1798357400.6
+},
+"rating": 2,
+"now": 1798000224.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 5.1339999999999995,
+"ease": 2.3,
+"reps": 9,
+"lapses": 1,
+"due": 1798443801.6
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 5.1339999999999995,
+"ease": 2.3,
+"reps": 9,
+"lapses": 1,
+"due": 1798443801.6
+},
+"rating": 3,
+"now": 1798000225.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 11.808199999999998,
+"ease": 2.3,
+"reps": 10,
+"lapses": 1,
+"due": 1799020453.48
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 11.808199999999998,
+"ease": 2.3,
+"reps": 10,
+"lapses": 1,
+"due": 1799020453.48
+},
+"rating": 4,
+"now": 1798000226.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 37.60911699999999,
+"ease": 2.4499999999999997,
+"reps": 11,
+"lapses": 1,
+"due": 1801249653.7088
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 37.60911699999999,
+"ease": 2.4499999999999997,
+"reps": 11,
+"lapses": 1,
+"due": 1801249653.7088
+},
+"rating": 1,
+"now": 1798000227.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 11.282735099999996,
+"ease": 2.2499999999999996,
+"reps": 12,
+"lapses": 2,
+"due": 1798000827.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 4,
+"now": 1798000228.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798345828.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798345828.0
+},
+"rating": 3,
+"now": 1798000229.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798864229.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798864229.0
+},
+"rating": 1,
+"now": 1798000230.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 3,
+"lapses": 1,
+"due": 1798000830.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 3,
+"lapses": 1,
+"due": 1798000830.0
+},
+"rating": 1,
+"now": 1798000231.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 4,
+"lapses": 1,
+"due": 1798000831.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 4,
+"lapses": 1,
+"due": 1798000831.0
+},
+"rating": 2,
+"now": 1798000232.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 5,
+"lapses": 1,
+"due": 1798000832.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 5,
+"lapses": 1,
+"due": 1798000832.0
+},
+"rating": 1,
+"now": 1798000233.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 6,
+"lapses": 1,
+"due": 1798000833.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 6,
+"lapses": 1,
+"due": 1798000833.0
+},
+"rating": 1,
+"now": 1798000234.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 7,
+"lapses": 1,
+"due": 1798000834.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 7,
+"lapses": 1,
+"due": 1798000834.0
+},
+"rating": 1,
+"now": 1798000235.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 8,
+"lapses": 1,
+"due": 1798000835.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 8,
+"lapses": 1,
+"due": 1798000835.0
+},
+"rating": 1,
+"now": 1798000236.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 9,
+"lapses": 1,
+"due": 1798000836.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0,
+"ease": 2.3,
+"reps": 9,
+"lapses": 1,
+"due": 1798000836.0
+},
+"rating": 4,
+"now": 1798000237.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.5,
+"ease": 2.3,
+"reps": 10,
+"lapses": 1,
+"due": 1798389037.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.5,
+"ease": 2.3,
+"reps": 10,
+"lapses": 1,
+"due": 1798389037.0
+},
+"rating": 1,
+"now": 1798000238.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.3499999999999999,
+"ease": 2.0999999999999996,
+"reps": 11,
+"lapses": 2,
+"due": 1798000838.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.3499999999999999,
+"ease": 2.0999999999999996,
+"reps": 11,
+"lapses": 2,
+"due": 1798000838.0
+},
+"rating": 1,
+"now": 1798000239.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.3499999999999999,
+"ease": 2.0999999999999996,
+"reps": 12,
+"lapses": 2,
+"due": 1798000839.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 4,
+"now": 1798000240.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798345840.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798345840.0
+},
+"rating": 3,
+"now": 1798000241.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798864241.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 10.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798864241.0
+},
+"rating": 2,
+"now": 1798000242.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 12.0,
+"ease": 2.35,
+"reps": 3,
+"lapses": 0,
+"due": 1799037042.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 12.0,
+"ease": 2.35,
+"reps": 3,
+"lapses": 0,
+"due": 1799037042.0
+},
+"rating": 3,
+"now": 1798000243.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 28.200000000000003,
+"ease": 2.35,
+"reps": 4,
+"lapses": 0,
+"due": 1800436723.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 28.200000000000003,
+"ease": 2.35,
+"reps": 4,
+"lapses": 0,
+"due": 1800436723.0
+},
+"rating": 1,
+"now": 1798000244.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 8.46,
+"ease": 2.15,
+"reps": 5,
+"lapses": 1,
+"due": 1798000844.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 8.46,
+"ease": 2.15,
+"reps": 5,
+"lapses": 1,
+"due": 1798000844.0
+},
+"rating": 3,
+"now": 1798000245.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 8.46,
+"ease": 2.15,
+"reps": 6,
+"lapses": 1,
+"due": 1798731189.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 8.46,
+"ease": 2.15,
+"reps": 6,
+"lapses": 1,
+"due": 1798731189.0
+},
+"rating": 4,
+"now": 1798000246.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 25.295400000000004,
+"ease": 2.3,
+"reps": 7,
+"lapses": 1,
+"due": 1800185768.56
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 25.295400000000004,
+"ease": 2.3,
+"reps": 7,
+"lapses": 1,
+"due": 1800185768.56
+},
+"rating": 4,
+"now": 1798000247.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 80.565849,
+"ease": 2.4499999999999997,
+"reps": 8,
+"lapses": 1,
+"due": 1804961136.3536
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 80.565849,
+"ease": 2.4499999999999997,
+"reps": 8,
+"lapses": 1,
+"due": 1804961136.3536
+},
+"rating": 3,
+"now": 1798000248.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 197.38633004999997,
+"ease": 2.4499999999999997,
+"reps": 9,
+"lapses": 1,
+"due": 1815054426.91632
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 197.38633004999997,
+"ease": 2.4499999999999997,
+"reps": 9,
+"lapses": 1,
+"due": 1815054426.91632
+},
+"rating": 3,
+"now": 1798000249.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 483.59650862249987,
+"ease": 2.4499999999999997,
+"reps": 10,
+"lapses": 1,
+"due": 1839782987.344984
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 483.59650862249987,
+"ease": 2.4499999999999997,
+"reps": 10,
+"lapses": 1,
+"due": 1839782987.344984
+},
+"rating": 3,
+"now": 1798000250.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.4499999999999997,
+"reps": 11,
+"lapses": 1,
+"due": 1892608250.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.4499999999999997,
+"reps": 11,
+"lapses": 1,
+"due": 1892608250.0
+},
+"rating": 2,
+"now": 1798000251.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1095,
+"ease": 2.3,
+"reps": 12,
+"lapses": 1,
+"due": 1892608251.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 3,
+"now": 1798000252.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000852.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000852.0
+},
+"rating": 4,
+"now": 1798000253.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798345853.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798345853.0
+},
+"rating": 1,
+"now": 1798000254.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 3,
+"lapses": 1,
+"due": 1798000854.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 3,
+"lapses": 1,
+"due": 1798000854.0
+},
+"rating": 2,
+"now": 1798000255.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 4,
+"lapses": 1,
+"due": 1798000855.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 4,
+"lapses": 1,
+"due": 1798000855.0
+},
+"rating": 1,
+"now": 1798000256.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 5,
+"lapses": 1,
+"due": 1798000856.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 5,
+"lapses": 1,
+"due": 1798000856.0
+},
+"rating": 4,
+"now": 1798000257.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.3,
+"reps": 6,
+"lapses": 1,
+"due": 1798173057.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.3,
+"reps": 6,
+"lapses": 1,
+"due": 1798173057.0
+},
+"rating": 1,
+"now": 1798000258.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 7,
+"lapses": 2,
+"due": 1798000858.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 7,
+"lapses": 2,
+"due": 1798000858.0
+},
+"rating": 2,
+"now": 1798000259.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 8,
+"lapses": 2,
+"due": 1798000859.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 8,
+"lapses": 2,
+"due": 1798000859.0
+},
+"rating": 1,
+"now": 1798000260.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 9,
+"lapses": 2,
+"due": 1798000860.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 9,
+"lapses": 2,
+"due": 1798000860.0
+},
+"rating": 3,
+"now": 1798000261.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 10,
+"lapses": 2,
+"due": 1798086661.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 10,
+"lapses": 2,
+"due": 1798086661.0
+},
+"rating": 4,
+"now": 1798000262.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 3.0,
+"ease": 2.2499999999999996,
+"reps": 11,
+"lapses": 2,
+"due": 1798259462.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 3.0,
+"ease": 2.2499999999999996,
+"reps": 11,
+"lapses": 2,
+"due": 1798259462.0
+},
+"rating": 4,
+"now": 1798000263.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 9.359999999999998,
+"ease": 2.3999999999999995,
+"reps": 12,
+"lapses": 2,
+"due": 1798808967.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 1,
+"now": 1798000264.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000324.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000324.0
+},
+"rating": 4,
+"now": 1798000265.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798345865.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798345865.0
+},
+"rating": 1,
+"now": 1798000266.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 3,
+"lapses": 1,
+"due": 1798000866.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 3,
+"lapses": 1,
+"due": 1798000866.0
+},
+"rating": 3,
+"now": 1798000267.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 4,
+"lapses": 1,
+"due": 1798103947.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 4,
+"lapses": 1,
+"due": 1798103947.0
+},
+"rating": 4,
+"now": 1798000268.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 3.8219999999999996,
+"ease": 2.4499999999999997,
+"reps": 5,
+"lapses": 1,
+"due": 1798330488.8
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 3.8219999999999996,
+"ease": 2.4499999999999997,
+"reps": 5,
+"lapses": 1,
+"due": 1798330488.8
+},
+"rating": 3,
+"now": 1798000269.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 9.363899999999997,
+"ease": 2.4499999999999997,
+"reps": 6,
+"lapses": 1,
+"due": 1798809309.96
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 9.363899999999997,
+"ease": 2.4499999999999997,
+"reps": 6,
+"lapses": 1,
+"due": 1798809309.96
+},
+"rating": 4,
+"now": 1798000270.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 31.64998199999999,
+"ease": 2.5999999999999996,
+"reps": 7,
+"lapses": 1,
+"due": 1800734828.4448
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 31.64998199999999,
+"ease": 2.5999999999999996,
+"reps": 7,
+"lapses": 1,
+"due": 1800734828.4448
+},
+"rating": 4,
+"now": 1798000271.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 113.14868564999996,
+"ease": 2.7499999999999996,
+"reps": 8,
+"lapses": 1,
+"due": 1807776317.44016
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 113.14868564999996,
+"ease": 2.7499999999999996,
+"reps": 8,
+"lapses": 1,
+"due": 1807776317.44016
+},
+"rating": 4,
+"now": 1798000272.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 426.5705449004998,
+"ease": 2.8999999999999995,
+"reps": 9,
+"lapses": 1,
+"due": 1834855967.0794032
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 426.5705449004998,
+"ease": 2.8999999999999995,
+"reps": 9,
+"lapses": 1,
+"due": 1834855967.0794032
+},
+"rating": 1,
+"now": 1798000273.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 127.97116347014993,
+"ease": 2.6999999999999993,
+"reps": 10,
+"lapses": 2,
+"due": 1798000873.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 127.97116347014993,
+"ease": 2.6999999999999993,
+"reps": 10,
+"lapses": 2,
+"due": 1798000873.0
+},
+"rating": 2,
+"now": 1798000274.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 127.97116347014993,
+"ease": 2.6999999999999993,
+"reps": 11,
+"lapses": 2,
+"due": 1798000874.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 127.97116347014993,
+"ease": 2.6999999999999993,
+"reps": 11,
+"lapses": 2,
+"due": 1798000874.0
+},
+"rating": 2,
+"now": 1798000275.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 127.97116347014993,
+"ease": 2.6999999999999993,
+"reps": 12,
+"lapses": 2,
+"due": 1798000875.0
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 3,
+"now": 1798000276.0,
+"next": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000876.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 1,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000876.0
+},
+"rating": 1,
+"now": 1798000277.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000337.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798000337.0
+},
+"rating": 4,
+"now": 1798000278.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798345878.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 3,
+"lapses": 0,
+"due": 1798345878.0
+},
+"rating": 2,
+"now": 1798000279.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 5.0,
+"ease": 2.35,
+"reps": 4,
+"lapses": 0,
+"due": 1798432279.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 5.0,
+"ease": 2.35,
+"reps": 4,
+"lapses": 0,
+"due": 1798432279.0
+},
+"rating": 4,
+"now": 1798000280.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 16.25,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1799404280.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 16.25,
+"ease": 2.5,
+"reps": 5,
+"lapses": 0,
+"due": 1799404280.0
+},
+"rating": 2,
+"now": 1798000281.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 19.5,
+"ease": 2.35,
+"reps": 6,
+"lapses": 0,
+"due": 1799685081.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 19.5,
+"ease": 2.35,
+"reps": 6,
+"lapses": 0,
+"due": 1799685081.0
+},
+"rating": 1,
+"now": 1798000282.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 5.85,
+"ease": 2.15,
+"reps": 7,
+"lapses": 1,
+"due": 1798000882.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 5.85,
+"ease": 2.15,
+"reps": 7,
+"lapses": 1,
+"due": 1798000882.0
+},
+"rating": 3,
+"now": 1798000283.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 5.85,
+"ease": 2.15,
+"reps": 8,
+"lapses": 1,
+"due": 1798505723.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 5.85,
+"ease": 2.15,
+"reps": 8,
+"lapses": 1,
+"due": 1798505723.0
+},
+"rating": 3,
+"now": 1798000284.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 12.577499999999999,
+"ease": 2.15,
+"reps": 9,
+"lapses": 1,
+"due": 1799086980.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 12.577499999999999,
+"ease": 2.15,
+"reps": 9,
+"lapses": 1,
+"due": 1799086980.0
+},
+"rating": 3,
+"now": 1798000285.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 27.041624999999996,
+"ease": 2.15,
+"reps": 10,
+"lapses": 1,
+"due": 1800336681.4
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 27.041624999999996,
+"ease": 2.15,
+"reps": 10,
+"lapses": 1,
+"due": 1800336681.4
+},
+"rating": 1,
+"now": 1798000286.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 8.112487499999999,
+"ease": 1.95,
+"reps": 11,
+"lapses": 2,
+"due": 1798000886.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 8.112487499999999,
+"ease": 1.95,
+"reps": 11,
+"lapses": 2,
+"due": 1798000886.0
+},
+"rating": 4,
+"now": 1798000287.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 12.168731249999997,
+"ease": 1.95,
+"reps": 12,
+"lapses": 2,
+"due": 1799051665.38
+}
+},
+{
+"card": {
+"state": "new",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 0,
+"lapses": 0,
+"due": 0.0
+},
+"rating": 1,
+"now": 1798000288.0,
+"next": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000348.0
+}
+},
+{
+"card": {
+"state": "learning",
+"step": 0,
+"interval": 0.0,
+"ease": 2.5,
+"reps": 1,
+"lapses": 0,
+"due": 1798000348.0
+},
+"rating": 4,
+"now": 1798000289.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798345889.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 2.5,
+"reps": 2,
+"lapses": 0,
+"due": 1798345889.0
+},
+"rating": 1,
+"now": 1798000290.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 3,
+"lapses": 1,
+"due": 1798000890.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 3,
+"lapses": 1,
+"due": 1798000890.0
+},
+"rating": 3,
+"now": 1798000291.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 4,
+"lapses": 1,
+"due": 1798103971.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 1.2,
+"ease": 2.3,
+"reps": 4,
+"lapses": 1,
+"due": 1798103971.0
+},
+"rating": 1,
+"now": 1798000292.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 5,
+"lapses": 2,
+"due": 1798000892.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 5,
+"lapses": 2,
+"due": 1798000892.0
+},
+"rating": 1,
+"now": 1798000293.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 6,
+"lapses": 2,
+"due": 1798000893.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 1.0,
+"ease": 2.0999999999999996,
+"reps": 6,
+"lapses": 2,
+"due": 1798000893.0
+},
+"rating": 4,
+"now": 1798000294.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.0999999999999996,
+"reps": 7,
+"lapses": 2,
+"due": 1798173094.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 2.0,
+"ease": 2.0999999999999996,
+"reps": 7,
+"lapses": 2,
+"due": 1798173094.0
+},
+"rating": 2,
+"now": 1798000295.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 3.0,
+"ease": 1.9499999999999997,
+"reps": 8,
+"lapses": 2,
+"due": 1798259495.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 3.0,
+"ease": 1.9499999999999997,
+"reps": 8,
+"lapses": 2,
+"due": 1798259495.0
+},
+"rating": 2,
+"now": 1798000296.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 1.7999999999999998,
+"reps": 9,
+"lapses": 2,
+"due": 1798345896.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 4.0,
+"ease": 1.7999999999999998,
+"reps": 9,
+"lapses": 2,
+"due": 1798345896.0
+},
+"rating": 4,
+"now": 1798000297.0,
+"next": {
+"state": "review",
+"step": 0,
+"interval": 10.139999999999999,
+"ease": 1.9499999999999997,
+"reps": 10,
+"lapses": 2,
+"due": 1798876393.0
+}
+},
+{
+"card": {
+"state": "review",
+"step": 0,
+"interval": 10.139999999999999,
+"ease": 1.9499999999999997,
+"reps": 10,
+"lapses": 2,
+"due": 1798876393.0
+},
+"rating": 1,
+"now": 1798000298.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0419999999999994,
+"ease": 1.7499999999999998,
+"reps": 11,
+"lapses": 3,
+"due": 1798000898.0
+}
+},
+{
+"card": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0419999999999994,
+"ease": 1.7499999999999998,
+"reps": 11,
+"lapses": 3,
+"due": 1798000898.0
+},
+"rating": 1,
+"now": 1798000299.0,
+"next": {
+"state": "relearning",
+"step": 0,
+"interval": 3.0419999999999994,
+"ease": 1.7499999999999998,
+"reps": 12,
+"lapses": 3,
+"due": 1798000899.0
+}
+}
+],
+"phrasal": [
+{
+"text": "He gave up smoking.",
+"tr": "Он бросил курить.",
+"groups": [
+[
+"give up",
+[
+1,
+2
+],
+"бросить",
+[
+"бросить",
+"сдаться"
+]
+]
+]
+},
+{
+"text": "Give up now!",
+"tr": "",
+"groups": [
+[
+"give up",
+[
+0,
+1
+],
+"сдаться",
+[
+"сдаться",
+"бросить"
+]
+]
+]
+},
+{
+"text": "The plane took off at noon.",
+"tr": "Самолёт взлетел в полдень.",
+"groups": [
+[
+"take off",
+[
+2,
+3
+],
+"взлететь",
+[
+"взлететь",
+"снять",
+"уйти, смыться"
+]
+]
+]
+},
+{
+"text": "Take your shoes off.",
+"tr": "Снимите обувь.",
+"groups": [
+[
+"take off",
+[
+0,
+3
+],
+"снять",
+[
+"снять",
+"взлететь",
+"уйти, смыться"
+]
+]
+]
+},
+{
+"text": "Pick the box up and run.",
+"tr": "",
+"groups": [
+[
+"pick up",
+[
+0,
+3
+],
+"поднять, подобрать",
+[
+"поднять, подобрать",
+"забрать, заехать за",
+"нахвататься, выучить",
+"ускориться"
+]
+]
+]
+},
+{
+"text": "We ran out of food.",
+"tr": "",
+"groups": [
+[
+"run out of",
+[
+1,
+2,
+3
+],
+"кончиться (о запасе)",
+[
+"кончиться (о запасе)"
+]
+]
+]
+},
+{
+"text": "I look forward to it.",
+"tr": "",
+"groups": [
+[
+"look forward to",
+[
+1,
+2,
+3
+],
+"ждать с нетерпением",
+[
+"ждать с нетерпением"
+]
+]
+]
+},
+{
+"text": "She looked up at the sky.",
+"tr": "",
+"groups": []
+},
+{
+"text": "Turn it down, please.",
+"tr": "",
+"groups": [
+[
+"turn down",
+[
+0,
+2
+],
+"отказать, отклонить",
+[
+"отказать, отклонить",
+"убавить"
+]
+]
+]
+},
+{
+"text": "Come on!",
+"tr": "",
+"groups": [
+[
+"come on",
+[
+0,
+1
+],
+"давай!",
+[
+"давай!",
+"ну же"
+]
+]
+]
+},
+{
+"text": "They broke up last year",
+"tr": "",
+"groups": [
+[
+"break up",
+[
+1,
+2
+],
+"расстаться",
+[
+"расстаться",
+"разбить"
+]
+]
+]
+},
+{
+"text": "He ran into the old castle.",
+"tr": "",
+"groups": [
+[
+"run into",
+[
+1,
+2
+],
+"наткнуться на, встретить",
+[
+"наткнуться на, встретить",
+"врезаться в",
+"столкнуться с (проблемой)"
+]
+]
+]
+},
+{
+"text": "Wake up early.",
+"tr": "",
+"groups": [
+[
+"wake up",
+[
+0,
+1
+],
+"проснуться",
+[
+"проснуться",
+"разбудить"
+]
+]
+]
+},
+{
+"text": "don't put up with this",
+"tr": "",
+"groups": [
+[
+"put up with",
+[
+1,
+2,
+3
+],
+"терпеть, мириться",
+[
+"терпеть, мириться"
+]
+]
+]
+},
+{
+"text": "Get out of here!",
+"tr": "",
+"groups": [
+[
+"get out",
+[
+0,
+1
+],
+"выйти, выбраться",
+[
+"выйти, выбраться",
+"убирайся"
+]
+]
+]
+},
+{
+"text": "The bomb went off.",
+"tr": "",
+"groups": [
+[
+"go off",
+[
+2,
+3
+],
+"сработать, взорваться",
+[
+"сработать, взорваться",
+"уйти"
+]
+]
+]
+}
+],
+"text": "Hello, Mr. Fox! \"Where is the castle?\" he asked. It's far… Don't go.",
+"sentences": [
+[
+0,
+"Hello",
+"Hello, Mr."
+],
+[
+1,
+"Mr",
+"Hello, Mr."
+],
+[
+2,
+"Fox",
+"Fox!"
+],
+[
+3,
+"Where",
+"\"Where is the castle?\""
+],
+[
+4,
+"is",
+"\"Where is the castle?\""
+],
+[
+5,
+"the",
+"\"Where is the castle?\""
+],
+[
+6,
+"castle",
+"\"Where is the castle?\""
+],
+[
+7,
+"he",
+"he asked."
+],
+[
+8,
+"asked",
+"he asked."
+],
+[
+9,
+"It's",
+"It's far…"
+],
+[
+10,
+"far",
+"It's far…"
+],
+[
+11,
+"Don't",
+"Don't go."
+]
+],
+"normalize": [
+[
+"Castles",
+"castles"
+],
+[
+"don't",
+"don t"
+],
+[
+"give up",
+"give up"
+],
+[
+"co-op!",
+"co op"
+],
+[
+"Éclair",
+"éclair"
+],
+[
+"  Two  words ",
+"two words"
+],
+[
+"It’s",
+"it s"
+],
+[
+"42 cats",
+"42 cats"
+]
+]
+}

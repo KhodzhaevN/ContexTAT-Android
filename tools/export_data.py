@@ -1,0 +1,58 @@
+"""Данные для Android из программы для ПК: фразовые глаголы со значениями и уровни слов.
+
+Запуск рядом с репозиторием ContexTAT: python tools/export_data.py ../ContexTAT
+"""
+import json
+import os
+import random
+import re
+import sys
+
+pc = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else "../ContexTAT")
+sys.path.insert(0, pc)
+here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+assets = os.path.join(here, "app", "src", "main", "assets")
+tests = os.path.join(here, "app", "src", "test", "resources")
+
+from contextat import phrasal, srs, textpick, translate  # noqa: E402
+
+with open(os.path.join(assets, "phrasals.tsv"), "w", encoding="utf-8", newline="\n") as f:
+    # глагол целиком · разделяемый · формы глагола · значения: перевод|корни|соседи, через «;;»
+    for key, ru in phrasal.PHRASALS.items():
+        forms = " ".join(sorted(phrasal._forms(key.split()[0])))
+        senses = ";;".join("|".join(s) for s in phrasal._senses(key))
+        f.write("\t".join((key, "1" if ru.startswith("*") else "0", forms, senses)) + "\n")
+
+from wordfreq import top_n_list, zipf_frequency  # noqa: E402
+
+LV = {"A1": 1, "A2": 2, "B1": 3, "B2": 4, "C1": 5}
+with open(os.path.join(assets, "levels.tsv"), "w", encoding="utf-8", newline="\n") as f:
+    n = 0
+    for w in top_n_list("en", 30000):
+        if re.fullmatch(r"[a-z][a-z'-]*", w) and zipf_frequency(w, "en") >= 3.3:
+            f.write(f"{w}\t{LV[translate.level(w)]}\n")
+            n += 1
+print("слов с уровнями:", n)
+
+# примеры, на которых проверяется, что телефон считает так же, как компьютер
+rng = random.Random(3)
+cards = []
+c = srs.new_state()
+for i in range(300):
+    if i % 12 == 0:
+        c = srs.new_state()
+    r, now = rng.randint(1, 4), 1_798_000_000.0 + i
+    n2 = srs.schedule(c, r, now)
+    cards.append({"card": c, "rating": r, "now": now, "next": n2})
+    c = n2
+lines = ["He gave up smoking.", "Give up now!", "The plane took off at noon.", "Take your shoes off.", "Pick the box up and run.",
+         "We ran out of food.", "I look forward to it.", "She looked up at the sky.", "Turn it down, please.", "Come on!", "They broke up last year",
+         "He ran into the old castle.", "Wake up early.", "don't put up with this", "Get out of here!", "The bomb went off."]
+trs = {"The plane took off at noon.": "Самолёт взлетел в полдень.", "Take your shoes off.": "Снимите обувь.", "He gave up smoking.": "Он бросил курить."}
+ph = [{"text": t, "tr": trs.get(t, ""), "groups": [[k, idx, phrasal.sense(t, idx[0], trs.get(t, "")), phrasal.ordered(t, idx[0], trs.get(t, ""))]
+                                                   for k, idx in phrasal.groups(t)]} for t in lines]
+text = "Hello, Mr. Fox! \"Where is the castle?\" he asked. It's far… Don't go."
+sent = [[i, *textpick.sentence_of_token(text, i)] for i in range(12)]
+norm = [[s, textpick.normalize(s)] for s in ("Castles", "don't", "give up", "co-op!", "Éclair", "  Two  words ", "It’s", "42 cats")]
+with open(os.path.join(tests, "core_cases.json"), "w", encoding="utf-8", newline="\n") as f:
+    json.dump({"srs": cards, "phrasal": ph, "text": text, "sentences": sent, "normalize": norm}, f, ensure_ascii=False, indent=0)

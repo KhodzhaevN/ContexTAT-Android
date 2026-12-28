@@ -1,0 +1,70 @@
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'org.jetbrains.kotlin.plugin.compose'
+}
+
+android {
+    namespace 'io.github.khodzhaevn.contextat'
+    compileSdk = 36
+
+    // Сборка на GitHub подписывается постоянным ключом (секрет KEYSTORE_B64): новая версия ставится поверх старой
+    // и словарь остаётся. Без секрета — временным ключом этого компьютера.
+    signingConfigs {
+        debug {
+            def ks = System.getenv('CONTEXTAT_KEYSTORE')
+            if (ks && file(ks).exists()) {
+                storeFile file(ks)
+                storePassword 'android'
+                keyAlias 'contextat'
+                keyPassword 'android'
+            }
+        }
+    }
+
+    defaultConfig {
+        applicationId 'io.github.khodzhaevn.contextat'
+        minSdk 26
+        targetSdk 36
+        def build = (System.getenv('GITHUB_RUN_NUMBER') ?: '0').toInteger()
+        versionCode 1 + build
+        versionName "1.0.${build}"
+        
+    }
+
+    splits {
+        abi { enable true; reset(); include 'arm64-v8a', 'armeabi-v7a', 'x86_64'; universalApk false }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildFeatures { compose = true; buildConfig = true }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget.set(JvmTarget.JVM_17)
+        freeCompilerArgs.add('-opt-in=androidx.compose.material3.ExperimentalMaterial3Api')
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.18.0'
+    implementation 'androidx.activity:activity-compose:1.13.0'
+    implementation platform('androidx.compose:compose-bom:2026.05.00')
+    implementation 'androidx.compose.ui:ui'
+    implementation 'androidx.compose.material3:material3:1.4.0'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2'
+    // распознавание текста и перевод работают на телефоне, без интернета
+    implementation 'com.google.mlkit:text-recognition:16.0.1'
+    implementation 'com.google.mlkit:translate:17.0.3'
+    // сканер QR-кода от Google: доступ к камере приложению не нужен
+    implementation 'com.google.android.gms:play-services-code-scanner:16.1.0'
+
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20250517'
+}

@@ -1,0 +1,227 @@
+add up	1	add added adding adds	сходиться|сход сойд смысл вяж|story numbers doesn't don't -obj;;складывать|склад слож сумм подсч|costs bill all +obj
+ask for	0	ask asked asking asks	просить||
+ask out	1	ask asked asking asks	пригласить на свидание||
+back down	0	back backed backing backs	отступить, сдаться||
+back off	0	back backed backing backs	отстать, отойти||
+back up	1	back backed backing backs	поддержать|поддерж прикр подстрах|me us him her them;;сделать копию|копи резерв|files data disk computer save;;отойти назад|назад отойд отступ отъ сдай|slowly away -obj
+beat up	1	beat beaten beating beats	избить||
+blow up	1	blew blow blowing blown blows	взорвать(ся)|взорв взрыв подорв|bomb bridge building car ship;;надуть|наду|balloon balloons tire
+break down	0	break breaking breaks broke broken	сломаться|слом полом|car engine machine truck bus;;разрыдаться|разрыд распла слез слёз|tears cried crying she he;;выломать|вылом выбит выбей снес|door gate wall +obj
+break in	0	break breaking breaks broke broken	вломиться||
+break into	0	break breaking breaks broke broken	вломиться в||
+break out	0	break breaking breaks broke broken	сбежать|сбеж побег бежать вырв|prison jail cell dungeon of;;вспыхнуть|вспых нача разраз|war fire fight riot plague disease
+break up	1	break breaking breaks broke broken	расстаться|расст разош порв брос|with boyfriend girlfriend we they;;разбить|разби раздел разог|fight party stone ice +obj
+bring about	1	bring bringing brings brought	вызвать, привести к||
+bring back	1	bring bringing brings brought	вернуть, принести обратно||
+bring down	1	bring bringing brings brought	свергнуть, сбить||
+bring up	1	bring bringing brings brought	поднять тему|подня подним упомя заговор завод завел завёл|subject topic question issue that it;;воспитать|воспит вырас раст|child children kids son sons daughter daughters parents
+burn down	1	burn burned burning burns burnt	сгореть дотла||
+call back	1	call called calling calls	перезвонить||
+call off	1	call called calling calls	отменить||
+calm down	1	calm calmed calming calms	успокоиться||
+carry on	0	carried carries carry carrying	продолжать||
+carry out	1	carried carries carry carrying	выполнить||
+catch up	0	catch catches catching caught	догнать||
+catch up with	0	catch catches catching caught	догнать||
+check in	0	check checked checking checks	заселиться, отметиться||
+check out	1	check checked checking checks	проверить|провер осмотр глян посмотр взгля|this it place noise +obj;;выписаться|выпис съех|hotel inn room -obj
+cheer up	1	cheer cheered cheering cheers	взбодрить(ся)||
+chill out	0	chill chilled chilling chills	расслабиться||
+clean up	1	clean cleaned cleaning cleans	прибрать||
+come across	0	came come comes coming	наткнуться на||
+come along	0	came come comes coming	пойти вместе||
+come back	0	came come comes coming	вернуться||
+come in	0	came come comes coming	войти||
+come on	0	came come comes coming	давай!|дава пошл быстр скор|;;ну же|ну|
+come out	0	came come comes coming	выйти|выйд выйт выход вышл вышел|hiding house room hands;;раскрыться|раскр всплы выясн|truth secret story;;появиться (о книге, игре)|релиз появ|game movie book album year
+come over	0	came come comes coming	зайти в гости||
+come up	0	came come comes coming	возникнуть, подойти||
+come up with	0	came come comes coming	придумать||
+count on	0	count counted counting counts	рассчитывать на||
+cut off	1	cut cuts cutting	отрезать||
+deal with	0	deal dealing deals dealt	разобраться с||
+do over	1	did do does doing done	переделать||
+dress up	0	dress dressed dresses dressing	нарядиться||
+drop by	0	drop dropped dropping drops	заскочить||
+drop off	1	drop dropped dropping drops	подбросить|подброс высад отвез завез довез довёз|me at home school station +obj;;задремать|задрем засну усну|asleep sleep chair
+drop out	0	drop dropped dropping drops	бросить (учёбу)||
+end up	0	end ended ending ends	в итоге оказаться||
+fall apart	0	fall fallen falling falls fell	развалиться||
+fall behind	0	fall fallen falling falls fell	отстать||
+fall down	0	fall fallen falling falls fell	упасть||
+fall for	0	fall fallen falling falls fell	влюбиться|влюб|her him girl boy guy;;купиться на|купи пове попа клюн|trick trap lie it that
+fall off	0	fall fallen falling falls fell	упасть с||
+fall out	0	fall fallen falling falls fell	поссориться|поссор рассор поруг|with friends brother we they;;выпасть|выпад выпа|window teeth tooth hair of
+figure out	1	figure figured figures figuring	понять, разобраться||
+fill in	1	fill filled filling fills	заполнить||
+fill out	1	fill filled filling fills	заполнить||
+fill up	1	fill filled filling fills	наполнить||
+find out	1	find finding finds found	узнать, выяснить||
+follow up	0	follow followed following follows	довести до конца||
+get along	0	get gets getting got gotten	ладить||
+get along with	0	get gets getting got gotten	ладить с||
+get around	0	get gets getting got gotten	обойти|обойд обойт обош обход|guards wall rule law problem +obj;;передвигаться|передвиг перемещ доби езд ходи|city town by car -obj
+get away	0	get gets getting got gotten	сбежать||
+get away with	0	get gets getting got gotten	сойти с рук||
+get back	0	get gets getting got gotten	вернуться||
+get by	0	get gets getting got gotten	справляться||
+get down	0	get gets getting got gotten	пригнуться|пригн ложи лечь|shoot shooting now -obj;;спуститься|спус слез слаз|ladder stairs roof tree from there
+get in	0	get gets getting got gotten	сесть (в машину), войти||
+get into	0	get gets getting got gotten	попасть в|попа забр прон влез войт|castle room trouble car house;;увлечься|увле|music games reading sport
+get off	0	get gets getting got gotten	слезть, выйти|слез сойд сойт выйд выйт|bus train horse stop;;отстать, убрать руки|отста убер отвал|me
+get on	0	get gets getting got gotten	сесть (в транспорт)||
+get out	0	get gets getting got gotten	выйти, выбраться|выйд выйт выбр уйт|of here we must alive how;;убирайся|убирай вон пошёл пошел проваливай|! my -obj
+get over	0	get gets getting got gotten	оправиться от||
+get rid of	0	get gets getting got gotten	избавиться от||
+get through	0	get gets getting got gotten	пережить|переж справ преодол|this night winter hard it;;пройти сквозь|пройд пройт пробр проби|door gate wall crowd forest;;дозвониться|дозвон|phone call line
+get up	0	get gets getting got gotten	встать||
+give away	1	gave give given gives giving	раздать|разда отда подар|money books free clothes +obj;;выдать|выда|secret position us location
+give back	1	gave give given gives giving	вернуть||
+give in	0	gave give given gives giving	уступить, сдаться||
+give out	1	gave give given gives giving	раздать|разда выда|food flyers papers +obj;;отказать, иссякнуть|отказ исся конч слом|legs engine strength supplies -obj
+give up	1	gave give given gives giving	сдаться|сда опуск|don't never now -obj;;бросить|брос отказ перест|smoking drinking trying hope job +obj
+go after	0	go goes going gone went	погнаться за||
+go ahead	0	go goes going gone went	давай, продолжай||
+go along with	0	go goes going gone went	согласиться с||
+go away	0	go goes going gone went	уйти, уходи||
+go back	0	go goes going gone went	вернуться||
+go by	0	go goes going gone went	проходить (о времени)||
+go down	0	go goes going gone went	спуститься|спус сойд|stairs ladder basement cellar there;;упасть, снизиться|упа сниз паде|price prices temperature;;зайти (о солнце)|заход сел зайд|sun
+go off	0	go goes going gone went	сработать, взорваться|сработ взорв зазвон зазвен|alarm bomb gun trap;;уйти|уйд уйт ушел ушёл ушл отправ|alone hunting together
+go on	0	go goes going gone went	продолжать|продолж дальше|with keep talking walking;;происходить|происх твор случ|what what's here something
+go out	0	go goes going gone went	выйти|выйд выйт вышл вышел выход|tonight night outside alone;;погаснуть|погас потух|light lights fire candle candles torch lamp;;встречаться|встреч|with girlfriend boyfriend dating
+go over	1	go goes going gone went	просмотреть, повторить||
+go through	0	go goes going gone went	пройти через|пройд пройт прош проход|door gate forest tunnel portal;;пережить|переж перен испыт|hell lot pain much hard war;;просмотреть|просм проверь перебр рыть рыл|papers files bag things notes
+go up	0	go goes going gone went	подняться||
+grow up	0	grew grow growing grown grows	вырасти||
+hand in	1	hand handed handing hands	сдать||
+hand out	1	hand handed handing hands	раздать||
+hand over	1	hand handed handing hands	передать, отдать||
+hang on	0	hang hanging hangs hung	подожди|подож погод минут секунд|second minute moment wait;;держись|держ|tight rope
+hang out	0	hang hanging hangs hung	тусоваться||
+hang up	1	hang hanging hangs hung	повесить трубку||
+hold back	1	held hold holding holds	сдерживать||
+hold on	0	held hold holding holds	подожди|подож погод минут секунд стой|second minute moment wait;;держись|держ|tight rope hand to
+hold up	1	held hold holding holds	задержать|задерж|traffic late +obj;;ограбить|ограб|bank store shop gun;;поднять|подня подним|hand hands sign torch;;выдержать|выдерж|bridge wall well
+hurry up	0	hurried hurries hurry hurrying	поторопиться||
+keep away	0	keep keeping keeps kept	держаться подальше||
+keep on	0	keep keeping keeps kept	продолжать||
+keep up	1	keep keeping keeps kept	не отставать||
+keep up with	0	keep keeping keeps kept	не отставать от||
+kick out	1	kick kicked kicking kicks	выгнать||
+knock down	1	knock knocked knocking knocks	сбить с ног|сби свал повал|him her me man guard;;снести|снес снос разруш лом|building wall house door
+knock out	1	knock knocked knocking knocks	вырубить||
+lay off	1	laid lay laying lays	уволить||
+leave behind	1	leave leaves leaving left	оставить позади||
+let down	1	let lets letting	подвести||
+let go	1	let lets letting	отпустить||
+let in	1	let lets letting	впустить||
+let out	1	let lets letting	выпустить||
+lie down	0	lain lay lie lies lying	прилечь||
+light up	1	light lighting lights lit	осветить||
+line up	0	line lined lines lining	выстроиться||
+lock up	1	lock locked locking locks	запереть||
+log in	0	log logged logging logs	войти (в систему)||
+look after	0	look looked looking looks	присматривать за||
+look around	0	look looked looking looks	осмотреться||
+look back	0	look looked looking looks	оглянуться||
+look for	0	look looked looking looks	искать||
+look forward to	0	look looked looking looks	ждать с нетерпением||
+look into	0	look looked looking looks	разобраться в||
+look out	0	look looked looking looks	берегись!||
+look up	1	look looked looking looks	найти (в словаре)|найд найт поищ искал|word dictionary online name number internet;;поднять глаза|подня подним глаз взгля голов|she he from -obj
+look up to	0	look looked looking looks	уважать||
+make out	1	made make makes making	разобрать, разглядеть|разобр разгля различ расслыш|shape figure words letters see +obj;;целоваться|целов целу|kissing with couple
+make up	1	made make makes making	выдумать|выдум придум сочин|story excuse lie stories name +obj;;помириться|помир мирит|fight friends kiss with;;составлять|состав|percent half most
+make up for	0	made make makes making	загладить||
+mess up	1	mess messed messes messing	испортить, напортачить||
+mix up	1	mix mixed mixes mixing	перепутать||
+move on	0	move moved moves moving	двигаться дальше||
+move out	0	move moved moves moving	съехать||
+pass away	0	pass passed passes passing	скончаться||
+pass out	0	pass passed passes passing	потерять сознание||
+pay back	1	paid pay paying pays	вернуть долг|верн отда долг|money loan debt;;отомстить|отом распл поплат|for revenge
+pick out	1	pick picked picking picks	выбрать||
+pick up	1	pick picked picking picks	поднять, подобрать|подн подним подоб подбер бер взя возьм|sword coin box weapon ground floor +obj;;забрать, заехать за|забр забер заед заех захва|from school airport station kids car at;;нахвататься, выучить|выуч науч нахват|language words spanish french english skill;;ускориться|ускор набир усил|speed wind pace
+point out	1	point pointed pointing points	указать||
+pull off	1	pull pulled pulling pulls	провернуть||
+pull out	1	pull pulled pulling pulls	вытащить|вытащ доста выну вытя|knife sword gun tooth +obj;;отступить, выйти|отступ выйт вывод вывес|troops army forces deal
+pull over	0	pull pulled pulling pulls	остановиться у обочины||
+pull up	0	pull pulled pulling pulls	подъехать||
+put away	1	put puts putting	убрать||
+put down	1	put puts putting	положить|полож опуст брос постав|gun weapon sword book phone +obj;;унизить|униж униз|always people front;;подавить|подав|rebellion riot revolt uprising
+put off	1	put puts putting	отложить||
+put on	1	put puts putting	надеть|наде наден одеть оден|coat armor armour helmet mask hat shoes clothes dress ring gloves;;включить|включ постав|music song light tv film movie
+put out	1	put puts putting	потушить||
+put through	1	put puts putting	соединить|соедин|phone call line manager;;подвергнуть|подверг застав прош|hell pain torture this
+put up	1	put puts putting	поставить, повесить|постав повес развес|tent poster fence wall sign picture +obj;;приютить|приют посел|night us guests
+put up with	0	put puts putting	терпеть, мириться||
+run after	0	ran run running runs	гнаться за||
+run away	0	ran run running runs	убежать||
+run into	0	ran run running runs	наткнуться на, встретить|наткн встрет столкн|friend old someone him her;;врезаться в|вреза|wall tree car pole;;столкнуться с (проблемой)|проблем трудн|trouble problem problems difficulties
+run out	0	ran run running runs	закончиться|конч законч истек истёк вышл|time money food water ammo luck supplies;;выбежать|выбеж|door house room street into she he
+run out of	0	ran run running runs	кончиться (о запасе)||
+run over	1	ran run running runs	задавить||
+set off	1	set sets setting	отправиться|отправ выех выдв тронул|at dawn early morning journey for -obj;;запустить, взорвать|запуст взорв привел привёл включ сработ|alarm bomb trap fireworks +obj
+set up	1	set sets setting	устроить, настроить||
+settle down	0	settle settled settles settling	остепениться||
+show off	0	show showed showing shown shows	выпендриваться||
+show up	0	show showed showing shown shows	появиться, прийти||
+shut down	1	shut shuts shutting	выключить, закрыть||
+shut up	0	shut shuts shutting	заткнись||
+sign up	0	sign signed signing signs	записаться||
+sit down	0	sat sit sits sitting	сесть||
+slow down	1	slow slowed slowing slows	замедлить(ся)||
+sort out	1	sort sorted sorting sorts	разобраться, уладить||
+speak up	0	speak speaking speaks spoke spoken	говорить громче||
+stand by	0	stand standing stands stood	быть наготове||
+stand for	0	stand standing stands stood	означать|означ значит расшифр|letters what does abbreviation name;;терпеть|терп мир потерп|won't not nonsense this
+stand out	0	stand standing stands stood	выделяться||
+stand up	0	stand standing stands stood	встать||
+stand up for	0	stand standing stands stood	заступиться за||
+stay away	0	stay stayed staying stays	держаться подальше||
+stay up	0	stay stayed staying stays	не ложиться спать||
+step back	0	step stepped stepping steps	отступить||
+stick around	0	stick sticking sticks stuck	побыть рядом||
+stick to	0	stick sticking sticks stuck	придерживаться||
+take after	0	take taken takes taking took	быть похожим на||
+take apart	1	take taken takes taking took	разобрать||
+take away	1	take taken takes taking took	забрать, отнять||
+take back	1	take taken takes taking took	забрать назад||
+take care of	0	take taken takes taking took	позаботиться о||
+take down	1	take taken takes taking took	снять, убрать|сня сним убер убра|poster sign picture flag tent;;уничтожить, свалить|уничт свал сраз одол побед|guard guards dragon enemy boss him them;;записать|запис|notes name number address
+take off	1	take taken takes taking took	снять|сня сним разд|coat hat shoes boots mask clothes helmet armor jacket glasses +obj;;взлететь|взлет взлёт вылет|plane aircraft flight helicopter jet rocket ship airport -obj;;уйти, смыться|ушел ушёл ушл смы удра умч|suddenly without
+take on	1	take taken takes taking took	взяться за||
+take out	1	take taken takes taking took	вынуть, достать|выну вынь доста выта вынес|knife key map phone wallet trash +obj;;уничтожить|уничт убр устран|guard guards sniper enemy target tower;;пригласить|приглас свод вывел вывест|dinner lunch date
+take over	1	take taken takes taking took	захватить|захват завоев|city world kingdom castle army country;;взять на себя, сменить|возьм взя смен прин|shift job business company for me
+take up	1	take taken takes taking took	заняться|заня увле|tennis painting guitar hobby running yoga;;занять (место, время)|заним займ места врем|space room time much
+tear down	1	tear tearing tears tore torn	снести||
+tear up	1	tear tearing tears tore torn	разорвать||
+think over	1	think thinking thinks thought	обдумать||
+throw away	1	threw throw throwing thrown throws	выбросить||
+throw out	1	threw throw throwing thrown throws	выбросить||
+throw up	0	threw throw throwing thrown throws	стошнить||
+tidy up	1	tidied tidies tidy tidying	прибрать||
+track down	1	track tracked tracking tracks	выследить||
+try on	1	tried tries try trying	примерить||
+try out	1	tried tries try trying	опробовать||
+turn around	0	turn turned turning turns	развернуться||
+turn back	0	turn turned turning turns	повернуть назад||
+turn down	1	turn turned turning turns	отказать, отклонить|отказ откл отверг|offer job proposal invitation request him her me;;убавить|убав тише сдела|music volume radio tv heat sound light
+turn in	1	turn turned turning turns	сдать|сда|homework report badge weapon quest +obj;;лечь спать|спать лечь лягу лож|night late tired bed early -obj
+turn into	0	turn turned turning turns	превратиться в||
+turn off	1	turn turned turning turns	выключить||
+turn on	1	turn turned turning turns	включить||
+turn out	0	turn turned turning turns	оказаться||
+turn up	1	turn turned turning turns	появиться|появ прийт приш объяв наш|late party finally -obj;;прибавить|приба громч увелич|music volume radio heat sound
+use up	1	use used uses using	израсходовать||
+wait for	0	wait waited waiting waits	ждать||
+wake up	1	wake wakes waking woke woken	проснуться|просн просып очн|-obj;;разбудить|разбуд буд|him her me them baby +obj
+walk away	0	walk walked walking walks	уйти||
+warm up	1	warm warmed warming warms	разогреть(ся)||
+watch out	0	watch watched watches watching	осторожно!||
+wear off	0	wear wearing wears wore worn	пройти, ослабеть||
+wear out	1	wear wearing wears wore worn	вымотать|вымот измот уста утом|me him her tired;;износить|износ протёр протер|shoes boots clothes tires
+wipe out	1	wipe wiped wipes wiping	уничтожить||
+work out	1	work worked working works	получиться, сложиться|получ слож налад|everything things fine -obj;;тренироваться|тренир спортз заним|gym muscles every day;;решить, вычислить|реш вычис разоб поня|how problem answer plan what puzzle yourself +obj
+write down	1	write writes writing written wrote	записать||
