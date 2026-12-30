@@ -12,14 +12,17 @@ import org.json.JSONObject
 
 /**
  * Дверь для читалки EchoReaderTAT на этом же телефоне: она отдаёт слова из книг и свои ответы в карточках,
- * а обратно получает прогресс этих слов. Другим приложениям не отвечает.
+ * а обратно получает прогресс этих слов. Ещё она может попросить слова, сохранённые здесь, в играх и на компьютере:
+ * тогда они встретятся читателю и в книгах. Другим приложениям не отвечает.
  */
 class ReaderProvider : ContentProvider() {
     override fun onCreate() = true
 
     override fun call(method: String, arg: String?, extras: Bundle?): Bundle? {
-        if (method != "words" || callingPackage !in READERS) return null
+        if (callingPackage !in READERS) return null
         val app = context?.applicationContext as? App ?: return null
+        if (method == "mine") return mine(app, extras?.getLong("after") ?: 0L)
+        if (method != "words") return null
         val list = JSONArray(extras?.getString("words") ?: return null)
         val out = JSONObject()
         for (i in 0 until list.length()) {
@@ -30,6 +33,19 @@ class ReaderProvider : ContentProvider() {
             out.put(o.optString("term"), JSONObject().put("srs", w.p.srs).put("state", w.p.state).put("interval", w.p.interval).put("due", w.p.due).put("tr", w.translation))
         }
         app.prefs.readerAt = System.currentTimeMillis()
+        return Bundle().apply { putString("words", out.toString()) }
+    }
+
+    /**
+     * Слова, появившиеся на телефоне после слова номер [after], частями по 200: вызов между приложениями вмещает мегабайт.
+     * Номер, а не время: слово с компьютера приходит позже, чем было сохранено.
+     */
+    private fun mine(app: App, after: Long): Bundle {
+        val out = JSONArray(); val all = app.store.all().sortedBy { it.id }
+        val from = if (after > (all.lastOrNull()?.id ?: 0L)) 0L else after                 // словарь начат заново
+        for (w in all.filter { it.id > from && it.translation.isNotBlank() }.take(200))
+            out.put(JSONObject().put("id", w.id).put("term", w.term).put("tr", w.translation).put("ex", w.context.take(300)).put("source", w.source).put("created", w.created)
+                .put("srs", w.p.srs).put("state", w.p.state).put("interval", w.p.interval).put("due", w.p.due))
         return Bundle().apply { putString("words", out.toString()) }
     }
 
